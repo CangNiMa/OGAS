@@ -1,0 +1,52 @@
+﻿# 铁路火车 PM 的州基建增量（state_infrastructure_add，按基建降序）
+pm_diesel_trains_principle_transport_3_state_infrastructure_add = 55
+pm_diesel_trains_state_infrastructure_add = 40
+pm_electric_trains_principle_transport_3_state_infrastructure_add = 40
+pm_electric_trains_state_infrastructure_add = 30
+pm_steam_trains_principle_transport_3_state_infrastructure_add = 30
+pm_steam_trains_state_infrastructure_add = 25
+pm_early_trains_state_infrastructure_add = 20
+
+# 建造部门各 PM 的国家建造力（country_construction_add）
+cnm_construct_power_pm_wooden_buildings = 2
+cnm_construct_power_pm_iron_frame_buildings = 5
+cnm_construct_power_pm_steel_frame_buildings = 10
+cnm_construct_power_pm_arc_welded_buildings = 15
+
+# 建造部门单位利润（利润预测 / 建造力）
+building_construction_sector_unit_profit_pm_wooden_buildings = {
+    value = pmg_base_building_construction_sector_pm_wooden_buildings_profit_prediction
+    divide = level
+    divide = cnm_construct_power_pm_wooden_buildings
+}
+building_construction_sector_unit_profit_pm_iron_frame_buildings = {
+    value = pmg_base_building_construction_sector_pm_iron_frame_buildings_profit_prediction
+    divide = level
+    divide = cnm_construct_power_pm_iron_frame_buildings
+}
+building_construction_sector_unit_profit_pm_steel_frame_buildings = {
+    value = pmg_base_building_construction_sector_pm_steel_frame_buildings_profit_prediction
+    divide = level
+    divide = cnm_construct_power_pm_steel_frame_buildings
+}
+building_construction_sector_unit_profit_pm_arc_welded_buildings = {
+    value = pmg_base_building_construction_sector_pm_arc_welded_buildings_profit_prediction
+    divide = level
+    divide = cnm_construct_power_pm_arc_welded_buildings
+}
+state_unit_profit_prediction_pm_wooden_buildings = {
+    value = pmg_base_building_construction_sector_pm_wooden_buildings_profit_prediction
+    divide = cnm_construct_power_pm_wooden_buildings
+}
+state_unit_profit_prediction_pm_iron_frame_buildings = {
+    value = pmg_base_building_construction_sector_pm_iron_frame_buildings_profit_prediction
+    divide = cnm_construct_power_pm_iron_frame_buildings
+}
+state_unit_profit_prediction_pm_steel_frame_buildings = {
+    value = pmg_base_building_construction_sector_pm_steel_frame_buildings_profit_prediction
+    divide = cnm_construct_power_pm_steel_frame_buildings
+}
+state_unit_profit_prediction_pm_arc_welded_buildings = {
+    value = pmg_base_building_construction_sector_pm_arc_welded_buildings_profit_prediction
+    divide = cnm_construct_power_pm_arc_welded_buildings
+}

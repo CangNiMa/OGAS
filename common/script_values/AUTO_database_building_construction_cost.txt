@@ -37,6 +37,12 @@
     }
     if = {
         limit = {
+            is_building_type = building_copper_mine
+        }
+        value = construction_cost_medium
+    }
+    if = {
+        limit = {
             is_building_type = building_cotton_plantation
         }
         value = construction_cost_low
@@ -82,12 +88,6 @@
             is_building_type = building_glassworks
         }
         value = construction_cost_high
-    }
-    if = {
-        limit = {
-            is_building_type = building_gold_mine
-        }
-        value = construction_cost_medium
     }
     if = {
         limit = {
@@ -148,12 +148,6 @@
             is_building_type = building_paper_mill
         }
         value = construction_cost_high
-    }
-    if = {
-        limit = {
-            is_building_type = building_railway
-        }
-        value = construction_cost_very_high
     }
     if = {
         limit = {

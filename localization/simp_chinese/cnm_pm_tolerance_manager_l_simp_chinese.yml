@@ -1,0 +1,7 @@
+﻿l_simp_chinese:
+ je_OGAS_pm_tolerance_manager: "OGAS $concept_production_method$ $OPTIONS$"
+ je_OGAS_pm_tolerance_manager_reason: "选择哪些$concept_production_method$组交给OGAS自动切换，以及每组需要多大的预期利润优势才会切换。\n倍率就是OGAS要求的利润优势：倍率越大，要求的优势越大，切换越少、过程越舒缓；倍率越小，越容易切换、越激烈。\n$OPTION_OFF$：不自动切换\n$MUSIC_PLAYER_DENSITY_RELAXED$（1.50）：要求的利润优势最大，极少切换\n$MUSIC_PLAYER_DENSITY_BALANCED$（1.35）：均衡\n$MUSIC_PLAYER_DENSITY_INTENSE$（1.20）：要求的利润优势最小，切换最频繁\n点击按钮按此顺序循环：关闭 → 舒缓（1.50） → 平衡（1.35） → 激烈（1.20） → 关闭"
+ switch_all_pm_tolerance_manager: "所有$concept_production_method$调高一档"
+ switch_all_pm_tolerance_manager_desc: "将每个组沿循环前进一档：$OPTION_OFF$ → $MUSIC_PLAYER_DENSITY_RELAXED$（1.50） → $MUSIC_PLAYER_DENSITY_BALANCED$（1.35） → $MUSIC_PLAYER_DENSITY_INTENSE$（1.20） → $OPTION_OFF$。你单独调过的组保持其相对位置。"
+ default_all_pm_tolerance_manager: "$OPTION_DEFAULT$"
+ default_all_pm_tolerance_manager_desc: "$OPTION_DEFAULT$"

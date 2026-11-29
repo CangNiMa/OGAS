@@ -83,6 +83,22 @@ cnm_state_can_building_construction_sector = {
 		}
 	}
 }
+cnm_state_can_building_power_plant = {
+	or = {
+		not = {
+			any_scope_building = {
+				is_building_type = building_power_plant
+			}
+		}
+		and = {
+			any_scope_building = {
+				is_building_type = building_power_plant
+				can_queue_building_levels = 1
+				cnm_base_auto_expand_rule = yes
+			}
+		}
+	}
+}
 cnm_state_building_construction_sector_unit_profit_predict = {
 	if = {
 		limit = {
@@ -105,6 +121,20 @@ cnm_state_can_building_railway = {
 		has_technology_researched = railways
 	}
 	cnm_state_available_workers > 5000
+	or = {
+		not = {
+			any_scope_building = {
+				is_building_type = building_railway
+			}
+		}
+		and = {
+			any_scope_building = {
+				is_building_type = building_railway
+				can_queue_building_levels = 1
+				cnm_base_auto_expand_rule = yes
+			}
+		}
+	}
 }
 cnm_state_can_pm_diesel_trains_principle_transport_3 = {
 	owner = {

@@ -1,6 +1,12 @@
-﻿default_all_construct_building = {
-	name = "default_all_construct_building"
-	desc = "default_all_construct_building_desc"
+﻿default_all_building_weight = {
+	name = "default_all_building_weight"
+	desc = "default_all_building_weight_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		cnm_default_building_manager = yes

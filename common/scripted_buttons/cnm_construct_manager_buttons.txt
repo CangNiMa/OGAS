@@ -1,6 +1,12 @@
 ﻿construct_manager = {
 	name = "construct_manager"
 	desc = "construct_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		ordered_scope_building = {
@@ -15,31 +21,16 @@
 		}
 	}
 }
-add_best_building_construction_sector = {
-	name = "add_best_building_construction_sector"
-	desc = "add_best_building_construction_sector_desc"
-
-	effect = {
-		if = {
-			limit = {
-				any_scope_state = {
-					#20260110添加，不做全局建造部门预测，只做升级了
-					has_active_building = building_construction_sector
-					cnm_state_can_building_construction_sector = yes
-					cnm_base_state_can_build_rule = yes
-				}
-			}
-			cnm_find_best_building_construction_sector = yes
-		}
-		else = {
-			post_notification = OGAS_construct_fail_notification
-		}
-	}
-}
 
 active_auto_construct_manager = {
 	name = "active_auto_construct_manager"
 	desc = "active_auto_construct_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -63,61 +54,15 @@ active_auto_construct_manager = {
 	}
 }
 
-active_auto_railway_manager = {
-	name = "active_auto_railway_manager"
-	desc = "active_auto_railway_manager_desc"
-
-	effect = {
-		if = {
-			limit = {
-				root.var:cnm_auto_railway_manager = 0
-			}
-			set_variable = {
-				name = cnm_auto_railway_manager
-				value = 1
-			}
-		}
-		else_if = {
-			limit = {
-				root.var:cnm_auto_railway_manager = 1
-			}
-			set_variable = {
-				name = cnm_auto_railway_manager
-				value = 0
-			}
-		}
-	}
-}
-
-active_auto_construction_sector_manager = {
-	name = "active_auto_construction_sector_manager"
-	desc = "active_auto_construction_sector_manager_desc"
-
-	effect = {
-		if = {
-			limit = {
-				root.var:cnm_auto_construction_sector_manager = 0
-			}
-			set_variable = {
-				name = cnm_auto_construction_sector_manager
-				value = 1
-			}
-		}
-		else_if = {
-			limit = {
-				root.var:cnm_auto_construction_sector_manager = 1
-			}
-			set_variable = {
-				name = cnm_auto_construction_sector_manager
-				value = 0
-			}
-		}
-	}
-}
-
 active_ban_construct_power_low = {
 	name = "active_ban_construct_power_low"
 	desc = "active_ban_construct_power_low_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -143,6 +88,12 @@ active_ban_construct_power_low = {
 active_ban_unemployed_low = {
 	name = "active_ban_unemployed_low"
 	desc = "active_ban_unemployed_low_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -169,6 +120,12 @@ active_ban_unemployed_low = {
 active_ban_available_workers_low = {
 	name = "active_ban_available_workers_low"
 	desc = "active_ban_available_workers_low_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -194,6 +151,12 @@ active_ban_available_workers_low = {
 active_ban_no_incorporated = {
 	name = "active_ban_no_incorporated"
 	desc = "active_ban_no_incorporated_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -219,6 +182,12 @@ active_ban_no_incorporated = {
 active_use_state_construction_mult = {
 	name = "active_use_state_construction_mult"
 	desc = "active_use_state_construction_mult_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -245,6 +214,12 @@ active_use_state_construction_mult = {
 reset_construct_manager = {
 	name = "reset_construct_manager"
 	desc = "reset_construct_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 
 	effect = {
@@ -256,6 +231,12 @@ reset_construct_manager = {
 OGAS_building_unit_add = {
 	name = "OGAS_building_unit_add"
 	desc = "OGAS_building_unit_add_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		change_variable = {
@@ -267,6 +248,12 @@ OGAS_building_unit_add = {
 OGAS_building_unit_sub = {
 	name = "OGAS_building_unit_sub"
 	desc = "OGAS_building_unit_sub_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		if = {
@@ -284,6 +271,12 @@ OGAS_building_unit_sub = {
 OGAS_building_queue_add = {
 	name = "OGAS_building_queue_add"
 	desc = "OGAS_building_queue_add_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		change_variable = {
@@ -295,6 +288,12 @@ OGAS_building_queue_add = {
 OGAS_building_queue_sub = {
 	name = "OGAS_building_queue_sub"
 	desc = "OGAS_building_queue_sub_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
 
 	effect = {
 		change_variable = {

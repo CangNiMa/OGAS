@@ -1,0 +1,18 @@
+﻿je_cnm_utility_manager = {
+    icon = "gfx/interface/icons/event_icons/event_industry.dds"
+    group = je_group_internal_affairs
+
+    scripted_button = active_auto_railway_pm_manager
+    scripted_button = active_auto_railway_expand_manager
+    scripted_button = active_auto_power_plant_pm_manager
+    scripted_button = active_auto_power_plant_expand_manager
+    scripted_button = add_best_construction_sector
+    scripted_button = active_auto_construction_sector_manager
+    scripted_button = active_auto_construction_sector_pm_manager
+
+    activation_description = {
+        always = yes
+    }
+    should_be_pinned_by_default_uninvolved_or_context = yes
+    weight = 10000
+}

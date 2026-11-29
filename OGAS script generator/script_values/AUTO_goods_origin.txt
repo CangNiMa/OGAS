@@ -673,6 +673,341 @@ market_oil_consumption_if_no_pmg_canning = {
     }
 }
 
+pmg_distillery_groceries_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_distillery
+        }
+        value = pm_disabled_distillery_groceries
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_pot_stills
+        }
+        value = pm_pot_stills_groceries
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_patent_stills
+        }
+        value = pm_patent_stills_groceries
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_groceries_production_if_no_pmg_distillery = {
+	value = state.sg:groceries.state_goods_production
+    if = {
+        limit = {
+            pmg_distillery_groceries_current > 0.0
+        }
+	subtract = pmg_distillery_groceries_current
+    }
+}
+
+state_groceries_consumption_if_no_pmg_distillery = {
+	value = state.sg:groceries.state_goods_consumption
+    if = {
+        limit = {
+            pmg_distillery_groceries_current < 0.0
+        }
+	add = pmg_distillery_groceries_current
+    }
+}
+
+market_groceries_production_if_no_pmg_distillery = {
+	value = market.mg:groceries.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_distillery_groceries_current > 0.0
+        }
+	subtract = pmg_distillery_groceries_current
+        multiply = state.market_access
+    }
+}
+
+market_groceries_consumption_if_no_pmg_distillery = {
+	value = market.mg:groceries.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_distillery_groceries_current < 0.0
+        }
+	add = pmg_distillery_groceries_current
+        multiply = state.market_access
+    }
+}
+
+pmg_distillery_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_distillery
+        }
+        value = pm_disabled_distillery_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_pot_stills
+        }
+        value = pm_pot_stills_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_patent_stills
+        }
+        value = pm_patent_stills_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_distillery = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_distillery_copper_current > 0.0
+        }
+	subtract = pmg_distillery_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_distillery = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_distillery_copper_current < 0.0
+        }
+	add = pmg_distillery_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_distillery = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_distillery_copper_current > 0.0
+        }
+	subtract = pmg_distillery_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_distillery = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_distillery_copper_current < 0.0
+        }
+	add = pmg_distillery_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_distillery_glass_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_distillery
+        }
+        value = pm_disabled_distillery_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_pot_stills
+        }
+        value = pm_pot_stills_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_patent_stills
+        }
+        value = pm_patent_stills_glass
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_glass_production_if_no_pmg_distillery = {
+	value = state.sg:glass.state_goods_production
+    if = {
+        limit = {
+            pmg_distillery_glass_current > 0.0
+        }
+	subtract = pmg_distillery_glass_current
+    }
+}
+
+state_glass_consumption_if_no_pmg_distillery = {
+	value = state.sg:glass.state_goods_consumption
+    if = {
+        limit = {
+            pmg_distillery_glass_current < 0.0
+        }
+	add = pmg_distillery_glass_current
+    }
+}
+
+market_glass_production_if_no_pmg_distillery = {
+	value = market.mg:glass.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_distillery_glass_current > 0.0
+        }
+	subtract = pmg_distillery_glass_current
+        multiply = state.market_access
+    }
+}
+
+market_glass_consumption_if_no_pmg_distillery = {
+	value = market.mg:glass.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_distillery_glass_current < 0.0
+        }
+	add = pmg_distillery_glass_current
+        multiply = state.market_access
+    }
+}
+
+pmg_distillery_liquor_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_distillery
+        }
+        value = pm_disabled_distillery_liquor
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_pot_stills
+        }
+        value = pm_pot_stills_liquor
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_patent_stills
+        }
+        value = pm_patent_stills_liquor
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_liquor_production_if_no_pmg_distillery = {
+	value = state.sg:liquor.state_goods_production
+    if = {
+        limit = {
+            pmg_distillery_liquor_current > 0.0
+        }
+	subtract = pmg_distillery_liquor_current
+    }
+}
+
+state_liquor_consumption_if_no_pmg_distillery = {
+	value = state.sg:liquor.state_goods_consumption
+    if = {
+        limit = {
+            pmg_distillery_liquor_current < 0.0
+        }
+	add = pmg_distillery_liquor_current
+    }
+}
+
+market_liquor_production_if_no_pmg_distillery = {
+	value = market.mg:liquor.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_distillery_liquor_current > 0.0
+        }
+	subtract = pmg_distillery_liquor_current
+        multiply = state.market_access
+    }
+}
+
+market_liquor_consumption_if_no_pmg_distillery = {
+	value = market.mg:liquor.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_distillery_liquor_current < 0.0
+        }
+	add = pmg_distillery_liquor_current
+        multiply = state.market_access
+    }
+}
+
+pmg_distillery_sugar_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_distillery
+        }
+        value = pm_disabled_distillery_sugar
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_pot_stills
+        }
+        value = pm_pot_stills_sugar
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_patent_stills
+        }
+        value = pm_patent_stills_sugar
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_sugar_production_if_no_pmg_distillery = {
+	value = state.sg:sugar.state_goods_production
+    if = {
+        limit = {
+            pmg_distillery_sugar_current > 0.0
+        }
+	subtract = pmg_distillery_sugar_current
+    }
+}
+
+state_sugar_consumption_if_no_pmg_distillery = {
+	value = state.sg:sugar.state_goods_consumption
+    if = {
+        limit = {
+            pmg_distillery_sugar_current < 0.0
+        }
+	add = pmg_distillery_sugar_current
+    }
+}
+
+market_sugar_production_if_no_pmg_distillery = {
+	value = market.mg:sugar.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_distillery_sugar_current > 0.0
+        }
+	subtract = pmg_distillery_sugar_current
+        multiply = state.market_access
+    }
+}
+
+market_sugar_consumption_if_no_pmg_distillery = {
+	value = market.mg:sugar.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_distillery_sugar_current < 0.0
+        }
+	add = pmg_distillery_sugar_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_textile_mill_fabric_current = {
     if = {
         limit = {
@@ -1038,6 +1373,414 @@ market_electricity_consumption_if_no_pmg_base_building_textile_mill = {
     }
 }
 
+pmg_base_building_textile_mill_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_handsewn_clothes
+        }
+        value = pm_handsewn_clothes_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_dye_workshops
+        }
+        value = pm_dye_workshops_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_sewing_machines
+        }
+        value = pm_sewing_machines_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_electric_sewing_machines
+        }
+        value = pm_electric_sewing_machines_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_base_building_textile_mill = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_textile_mill_copper_current > 0.0
+        }
+	subtract = pmg_base_building_textile_mill_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_base_building_textile_mill = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_textile_mill_copper_current < 0.0
+        }
+	add = pmg_base_building_textile_mill_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_base_building_textile_mill = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_textile_mill_copper_current > 0.0
+        }
+	subtract = pmg_base_building_textile_mill_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_base_building_textile_mill = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_textile_mill_copper_current < 0.0
+        }
+	add = pmg_base_building_textile_mill_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_textile_mill_fabric_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxury_clothes
+        }
+        value = pm_no_luxury_clothes_fabric
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_craftsman_sewing
+        }
+        value = pm_craftsman_sewing_fabric
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_elastics
+        }
+        value = pm_elastics_fabric
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_fabric_production_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:fabric.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_fabric_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_fabric_current
+    }
+}
+
+state_fabric_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:fabric.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_fabric_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_fabric_current
+    }
+}
+
+market_fabric_production_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:fabric.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_fabric_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_fabric_current
+        multiply = state.market_access
+    }
+}
+
+market_fabric_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:fabric.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_fabric_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_fabric_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_textile_mill_clothes_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxury_clothes
+        }
+        value = pm_no_luxury_clothes_clothes
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_craftsman_sewing
+        }
+        value = pm_craftsman_sewing_clothes
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_elastics
+        }
+        value = pm_elastics_clothes
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_clothes_production_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:clothes.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_clothes_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_clothes_current
+    }
+}
+
+state_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:clothes.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_clothes_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_clothes_current
+    }
+}
+
+market_clothes_production_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:clothes.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_clothes_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_clothes_current
+        multiply = state.market_access
+    }
+}
+
+market_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:clothes.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_clothes_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_clothes_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_textile_mill_silk_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxury_clothes
+        }
+        value = pm_no_luxury_clothes_silk
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_craftsman_sewing
+        }
+        value = pm_craftsman_sewing_silk
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_elastics
+        }
+        value = pm_elastics_silk
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_silk_production_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:silk.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_silk_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_silk_current
+    }
+}
+
+state_silk_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:silk.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_silk_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_silk_current
+    }
+}
+
+market_silk_production_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:silk.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_silk_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_silk_current
+        multiply = state.market_access
+    }
+}
+
+market_silk_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:silk.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_silk_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_silk_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_textile_mill_luxury_clothes_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxury_clothes
+        }
+        value = pm_no_luxury_clothes_luxury_clothes
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_craftsman_sewing
+        }
+        value = pm_craftsman_sewing_luxury_clothes
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_elastics
+        }
+        value = pm_elastics_luxury_clothes
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_luxury_clothes_production_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:luxury_clothes.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_luxury_clothes_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_luxury_clothes_current
+    }
+}
+
+state_luxury_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:luxury_clothes.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_luxury_clothes_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_luxury_clothes_current
+    }
+}
+
+market_luxury_clothes_production_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:luxury_clothes.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_luxury_clothes_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_luxury_clothes_current
+        multiply = state.market_access
+    }
+}
+
+market_luxury_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:luxury_clothes.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_luxury_clothes_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_luxury_clothes_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_textile_mill_rubber_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxury_clothes
+        }
+        value = pm_no_luxury_clothes_rubber
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_craftsman_sewing
+        }
+        value = pm_craftsman_sewing_rubber
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_elastics
+        }
+        value = pm_elastics_rubber
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_rubber_production_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:rubber.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_rubber_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_rubber_current
+    }
+}
+
+state_rubber_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = state.sg:rubber.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_rubber_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_rubber_current
+    }
+}
+
+market_rubber_production_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:rubber.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_rubber_current > 0.0
+        }
+	subtract = pmg_luxury_building_textile_mill_rubber_current
+        multiply = state.market_access
+    }
+}
+
+market_rubber_consumption_if_no_pmg_luxury_building_textile_mill = {
+	value = market.mg:rubber.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_textile_mill_rubber_current < 0.0
+        }
+	add = pmg_luxury_building_textile_mill_rubber_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_furniture_manufactory_fabric_current = {
     if = {
         limit = {
@@ -1302,6 +2045,341 @@ market_tools_consumption_if_no_pmg_base_building_furniture_manufactory = {
             pmg_base_building_furniture_manufactory_tools_current < 0.0
         }
 	add = pmg_base_building_furniture_manufactory_tools_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_furniture_manufactory_wood_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxuries
+        }
+        value = pm_no_luxuries_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_luxury_furniture
+        }
+        value = pm_luxury_furniture_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_precision_tools
+        }
+        value = pm_precision_tools_wood
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_wood_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:wood.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_wood_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_wood_current
+    }
+}
+
+state_wood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:wood.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_wood_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_wood_current
+    }
+}
+
+market_wood_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:wood.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_wood_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_wood_current
+        multiply = state.market_access
+    }
+}
+
+market_wood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:wood.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_wood_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_wood_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_furniture_manufactory_furniture_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxuries
+        }
+        value = pm_no_luxuries_furniture
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_luxury_furniture
+        }
+        value = pm_luxury_furniture_furniture
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_precision_tools
+        }
+        value = pm_precision_tools_furniture
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:furniture.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_furniture_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_furniture_current
+    }
+}
+
+state_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:furniture.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_furniture_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_furniture_current
+    }
+}
+
+market_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:furniture.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_furniture_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_furniture_current
+        multiply = state.market_access
+    }
+}
+
+market_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:furniture.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_furniture_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_furniture_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_furniture_manufactory_hardwood_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxuries
+        }
+        value = pm_no_luxuries_hardwood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_luxury_furniture
+        }
+        value = pm_luxury_furniture_hardwood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_precision_tools
+        }
+        value = pm_precision_tools_hardwood
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_hardwood_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:hardwood.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_hardwood_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_hardwood_current
+    }
+}
+
+state_hardwood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:hardwood.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_hardwood_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_hardwood_current
+    }
+}
+
+market_hardwood_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:hardwood.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_hardwood_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_hardwood_current
+        multiply = state.market_access
+    }
+}
+
+market_hardwood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:hardwood.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_hardwood_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_hardwood_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_furniture_manufactory_luxury_furniture_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxuries
+        }
+        value = pm_no_luxuries_luxury_furniture
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_luxury_furniture
+        }
+        value = pm_luxury_furniture_luxury_furniture
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_precision_tools
+        }
+        value = pm_precision_tools_luxury_furniture
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_luxury_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:luxury_furniture.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_luxury_furniture_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
+    }
+}
+
+state_luxury_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:luxury_furniture.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_luxury_furniture_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
+    }
+}
+
+market_luxury_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:luxury_furniture.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_luxury_furniture_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
+        multiply = state.market_access
+    }
+}
+
+market_luxury_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:luxury_furniture.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_luxury_furniture_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_furniture_manufactory_tools_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_luxuries
+        }
+        value = pm_no_luxuries_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_luxury_furniture
+        }
+        value = pm_luxury_furniture_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_precision_tools
+        }
+        value = pm_precision_tools_tools
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_tools_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:tools.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_tools_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_tools_current
+    }
+}
+
+state_tools_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = state.sg:tools.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_tools_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_tools_current
+    }
+}
+
+market_tools_production_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:tools.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_tools_current > 0.0
+        }
+	subtract = pmg_luxury_building_furniture_manufactory_tools_current
+        multiply = state.market_access
+    }
+}
+
+market_tools_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
+	value = market.mg:tools.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_furniture_manufactory_tools_current < 0.0
+        }
+	add = pmg_luxury_building_furniture_manufactory_tools_current
         multiply = state.market_access
     }
 }
@@ -1594,6 +2672,207 @@ market_oil_consumption_if_no_pmg_base_building_glassworks = {
             pmg_base_building_glassworks_oil_current < 0.0
         }
 	add = pmg_base_building_glassworks_oil_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_glassworks_dye_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_ceramics
+        }
+        value = pm_disabled_ceramics_dye
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_ceramics
+        }
+        value = pm_ceramics_dye
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_bone_china
+        }
+        value = pm_bone_china_dye
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_dye_production_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:dye.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_dye_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_dye_current
+    }
+}
+
+state_dye_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:dye.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_dye_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_dye_current
+    }
+}
+
+market_dye_production_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:dye.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_dye_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_dye_current
+        multiply = state.market_access
+    }
+}
+
+market_dye_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:dye.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_dye_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_dye_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_glassworks_glass_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_ceramics
+        }
+        value = pm_disabled_ceramics_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_ceramics
+        }
+        value = pm_ceramics_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_bone_china
+        }
+        value = pm_bone_china_glass
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_glass_production_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:glass.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_glass_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_glass_current
+    }
+}
+
+state_glass_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:glass.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_glass_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_glass_current
+    }
+}
+
+market_glass_production_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:glass.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_glass_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_glass_current
+        multiply = state.market_access
+    }
+}
+
+market_glass_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:glass.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_glass_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_glass_current
+        multiply = state.market_access
+    }
+}
+
+pmg_luxury_building_glassworks_porcelain_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_disabled_ceramics
+        }
+        value = pm_disabled_ceramics_porcelain
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_ceramics
+        }
+        value = pm_ceramics_porcelain
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_bone_china
+        }
+        value = pm_bone_china_porcelain
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_porcelain_production_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:porcelain.state_goods_production
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_porcelain_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_porcelain_current
+    }
+}
+
+state_porcelain_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = state.sg:porcelain.state_goods_consumption
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_porcelain_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_porcelain_current
+    }
+}
+
+market_porcelain_production_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:porcelain.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_porcelain_current > 0.0
+        }
+	subtract = pmg_luxury_building_glassworks_porcelain_current
+        multiply = state.market_access
+    }
+}
+
+market_porcelain_consumption_if_no_pmg_luxury_building_glassworks = {
+	value = market.mg:porcelain.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_luxury_building_glassworks_porcelain_current < 0.0
+        }
+	add = pmg_luxury_building_glassworks_porcelain_current
         multiply = state.market_access
     }
 }
@@ -2864,6 +4143,171 @@ market_electricity_consumption_if_no_pmg_explosives_building_chemical_plant = {
     }
 }
 
+pmg_synthetic_dyes_dye_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_dye_production
+        }
+        value = pm_dye_production_dye
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_dye_production_if_no_pmg_synthetic_dyes = {
+	value = state.sg:dye.state_goods_production
+    if = {
+        limit = {
+            pmg_synthetic_dyes_dye_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_dye_current
+    }
+}
+
+state_dye_consumption_if_no_pmg_synthetic_dyes = {
+	value = state.sg:dye.state_goods_consumption
+    if = {
+        limit = {
+            pmg_synthetic_dyes_dye_current < 0.0
+        }
+	add = pmg_synthetic_dyes_dye_current
+    }
+}
+
+market_dye_production_if_no_pmg_synthetic_dyes = {
+	value = market.mg:dye.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_dye_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_dye_current
+        multiply = state.market_access
+    }
+}
+
+market_dye_consumption_if_no_pmg_synthetic_dyes = {
+	value = market.mg:dye.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_dye_current < 0.0
+        }
+	add = pmg_synthetic_dyes_dye_current
+        multiply = state.market_access
+    }
+}
+
+pmg_synthetic_dyes_sulfur_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_dye_production
+        }
+        value = pm_dye_production_sulfur
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_sulfur_production_if_no_pmg_synthetic_dyes = {
+	value = state.sg:sulfur.state_goods_production
+    if = {
+        limit = {
+            pmg_synthetic_dyes_sulfur_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_sulfur_current
+    }
+}
+
+state_sulfur_consumption_if_no_pmg_synthetic_dyes = {
+	value = state.sg:sulfur.state_goods_consumption
+    if = {
+        limit = {
+            pmg_synthetic_dyes_sulfur_current < 0.0
+        }
+	add = pmg_synthetic_dyes_sulfur_current
+    }
+}
+
+market_sulfur_production_if_no_pmg_synthetic_dyes = {
+	value = market.mg:sulfur.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_sulfur_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_sulfur_current
+        multiply = state.market_access
+    }
+}
+
+market_sulfur_consumption_if_no_pmg_synthetic_dyes = {
+	value = market.mg:sulfur.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_sulfur_current < 0.0
+        }
+	add = pmg_synthetic_dyes_sulfur_current
+        multiply = state.market_access
+    }
+}
+
+pmg_synthetic_dyes_fertilizer_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_dye_production
+        }
+        value = pm_dye_production_fertilizer
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_fertilizer_production_if_no_pmg_synthetic_dyes = {
+	value = state.sg:fertilizer.state_goods_production
+    if = {
+        limit = {
+            pmg_synthetic_dyes_fertilizer_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_fertilizer_current
+    }
+}
+
+state_fertilizer_consumption_if_no_pmg_synthetic_dyes = {
+	value = state.sg:fertilizer.state_goods_consumption
+    if = {
+        limit = {
+            pmg_synthetic_dyes_fertilizer_current < 0.0
+        }
+	add = pmg_synthetic_dyes_fertilizer_current
+    }
+}
+
+market_fertilizer_production_if_no_pmg_synthetic_dyes = {
+	value = market.mg:fertilizer.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_fertilizer_current > 0.0
+        }
+	subtract = pmg_synthetic_dyes_fertilizer_current
+        multiply = state.market_access
+    }
+}
+
+market_fertilizer_consumption_if_no_pmg_synthetic_dyes = {
+	value = market.mg:fertilizer.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_synthetic_dyes_fertilizer_current < 0.0
+        }
+	add = pmg_synthetic_dyes_fertilizer_current
+        multiply = state.market_access
+    }
+}
+
 pmg_synthetic_silk_wood_current = {
     if = {
         limit = {
@@ -3536,6 +4980,73 @@ market_electricity_consumption_if_no_pmg_base_building_motor_industry = {
             pmg_base_building_motor_industry_electricity_current < 0.0
         }
 	add = pmg_base_building_motor_industry_electricity_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_motor_industry_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_steam_engines
+        }
+        value = pm_steam_engines_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_electric_engines
+        }
+        value = pm_electric_engines_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_diesel_engines
+        }
+        value = pm_diesel_engines_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_base_building_motor_industry = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_motor_industry_copper_current > 0.0
+        }
+	subtract = pmg_base_building_motor_industry_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_base_building_motor_industry = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_motor_industry_copper_current < 0.0
+        }
+	add = pmg_base_building_motor_industry_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_base_building_motor_industry = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_motor_industry_copper_current > 0.0
+        }
+	subtract = pmg_base_building_motor_industry_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_base_building_motor_industry = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_motor_industry_copper_current < 0.0
+        }
+	add = pmg_base_building_motor_industry_copper_current
         multiply = state.market_access
     }
 }
@@ -4935,6 +6446,281 @@ market_automobiles_consumption_if_no_pmg_tanks = {
     }
 }
 
+pmg_telephones_category_iron_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_telephones
+        }
+        value = pm_telephones_iron
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_iron_production_if_no_pmg_telephones_category = {
+	value = state.sg:iron.state_goods_production
+    if = {
+        limit = {
+            pmg_telephones_category_iron_current > 0.0
+        }
+	subtract = pmg_telephones_category_iron_current
+    }
+}
+
+state_iron_consumption_if_no_pmg_telephones_category = {
+	value = state.sg:iron.state_goods_consumption
+    if = {
+        limit = {
+            pmg_telephones_category_iron_current < 0.0
+        }
+	add = pmg_telephones_category_iron_current
+    }
+}
+
+market_iron_production_if_no_pmg_telephones_category = {
+	value = market.mg:iron.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_telephones_category_iron_current > 0.0
+        }
+	subtract = pmg_telephones_category_iron_current
+        multiply = state.market_access
+    }
+}
+
+market_iron_consumption_if_no_pmg_telephones_category = {
+	value = market.mg:iron.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_telephones_category_iron_current < 0.0
+        }
+	add = pmg_telephones_category_iron_current
+        multiply = state.market_access
+    }
+}
+
+pmg_telephones_category_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_telephones
+        }
+        value = pm_telephones_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_telephones_category = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_telephones_category_copper_current > 0.0
+        }
+	subtract = pmg_telephones_category_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_telephones_category = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_telephones_category_copper_current < 0.0
+        }
+	add = pmg_telephones_category_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_telephones_category = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_telephones_category_copper_current > 0.0
+        }
+	subtract = pmg_telephones_category_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_telephones_category = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_telephones_category_copper_current < 0.0
+        }
+	add = pmg_telephones_category_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_telephones_category_rubber_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_telephones
+        }
+        value = pm_telephones_rubber
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_rubber_production_if_no_pmg_telephones_category = {
+	value = state.sg:rubber.state_goods_production
+    if = {
+        limit = {
+            pmg_telephones_category_rubber_current > 0.0
+        }
+	subtract = pmg_telephones_category_rubber_current
+    }
+}
+
+state_rubber_consumption_if_no_pmg_telephones_category = {
+	value = state.sg:rubber.state_goods_consumption
+    if = {
+        limit = {
+            pmg_telephones_category_rubber_current < 0.0
+        }
+	add = pmg_telephones_category_rubber_current
+    }
+}
+
+market_rubber_production_if_no_pmg_telephones_category = {
+	value = market.mg:rubber.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_telephones_category_rubber_current > 0.0
+        }
+	subtract = pmg_telephones_category_rubber_current
+        multiply = state.market_access
+    }
+}
+
+market_rubber_consumption_if_no_pmg_telephones_category = {
+	value = market.mg:rubber.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_telephones_category_rubber_current < 0.0
+        }
+	add = pmg_telephones_category_rubber_current
+        multiply = state.market_access
+    }
+}
+
+pmg_telephones_category_tools_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_telephones
+        }
+        value = pm_telephones_tools
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_tools_production_if_no_pmg_telephones_category = {
+	value = state.sg:tools.state_goods_production
+    if = {
+        limit = {
+            pmg_telephones_category_tools_current > 0.0
+        }
+	subtract = pmg_telephones_category_tools_current
+    }
+}
+
+state_tools_consumption_if_no_pmg_telephones_category = {
+	value = state.sg:tools.state_goods_consumption
+    if = {
+        limit = {
+            pmg_telephones_category_tools_current < 0.0
+        }
+	add = pmg_telephones_category_tools_current
+    }
+}
+
+market_tools_production_if_no_pmg_telephones_category = {
+	value = market.mg:tools.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_telephones_category_tools_current > 0.0
+        }
+	subtract = pmg_telephones_category_tools_current
+        multiply = state.market_access
+    }
+}
+
+market_tools_consumption_if_no_pmg_telephones_category = {
+	value = market.mg:tools.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_telephones_category_tools_current < 0.0
+        }
+	add = pmg_telephones_category_tools_current
+        multiply = state.market_access
+    }
+}
+
+pmg_telephones_category_telephones_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_telephones
+        }
+        value = pm_telephones_telephones
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_telephones_production_if_no_pmg_telephones_category = {
+	value = state.sg:telephones.state_goods_production
+    if = {
+        limit = {
+            pmg_telephones_category_telephones_current > 0.0
+        }
+	subtract = pmg_telephones_category_telephones_current
+    }
+}
+
+state_telephones_consumption_if_no_pmg_telephones_category = {
+	value = state.sg:telephones.state_goods_consumption
+    if = {
+        limit = {
+            pmg_telephones_category_telephones_current < 0.0
+        }
+	add = pmg_telephones_category_telephones_current
+    }
+}
+
+market_telephones_production_if_no_pmg_telephones_category = {
+	value = market.mg:telephones.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_telephones_category_telephones_current > 0.0
+        }
+	subtract = pmg_telephones_category_telephones_current
+        multiply = state.market_access
+    }
+}
+
+market_telephones_consumption_if_no_pmg_telephones_category = {
+	value = market.mg:telephones.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_telephones_category_telephones_current < 0.0
+        }
+	add = pmg_telephones_category_telephones_current
+        multiply = state.market_access
+    }
+}
+
 pmg_radios_category_electricity_current = {
     if = {
         limit = {
@@ -5565,6 +7351,12 @@ pmg_base_building_wheat_farm_grain_current = {
     }
     else_if = {
         limit = {
+            has_active_production_method = pm_herring_meal_farming
+        }
+        value = pm_herring_meal_farming_grain
+    }
+    else_if = {
+        limit = {
             has_active_production_method = pm_soil_enriching_farming
         }
         value = pm_soil_enriching_farming_grain
@@ -5629,12 +7421,97 @@ market_grain_consumption_if_no_pmg_base_building_wheat_farm = {
     }
 }
 
+pmg_base_building_wheat_farm_fish_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_simple_farming
+        }
+        value = pm_simple_farming_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_herring_meal_farming
+        }
+        value = pm_herring_meal_farming_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_soil_enriching_farming
+        }
+        value = pm_soil_enriching_farming_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_fertilization
+        }
+        value = pm_fertilization_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_chemical_fertilizer
+        }
+        value = pm_chemical_fertilizer_fish
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_fish_production_if_no_pmg_base_building_wheat_farm = {
+	value = state.sg:fish.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_wheat_farm_fish_current > 0.0
+        }
+	subtract = pmg_base_building_wheat_farm_fish_current
+    }
+}
+
+state_fish_consumption_if_no_pmg_base_building_wheat_farm = {
+	value = state.sg:fish.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_wheat_farm_fish_current < 0.0
+        }
+	add = pmg_base_building_wheat_farm_fish_current
+    }
+}
+
+market_fish_production_if_no_pmg_base_building_wheat_farm = {
+	value = market.mg:fish.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_wheat_farm_fish_current > 0.0
+        }
+	subtract = pmg_base_building_wheat_farm_fish_current
+        multiply = state.market_access
+    }
+}
+
+market_fish_consumption_if_no_pmg_base_building_wheat_farm = {
+	value = market.mg:fish.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_wheat_farm_fish_current < 0.0
+        }
+	add = pmg_base_building_wheat_farm_fish_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_wheat_farm_fertilizer_current = {
     if = {
         limit = {
             has_active_production_method = pm_simple_farming
         }
         value = pm_simple_farming_fertilizer
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_herring_meal_farming
+        }
+        value = pm_herring_meal_farming_fertilizer
     }
     else_if = {
         limit = {
@@ -5912,6 +7789,12 @@ pmg_base_building_rice_farm_grain_current = {
     }
     else_if = {
         limit = {
+            has_active_production_method = pm_herring_meal_farming_building_rice_farm
+        }
+        value = pm_herring_meal_farming_building_rice_farm_grain
+    }
+    else_if = {
+        limit = {
             has_active_production_method = pm_soil_enriching_farming_building_rice_farm
         }
         value = pm_soil_enriching_farming_building_rice_farm_grain
@@ -5976,12 +7859,97 @@ market_grain_consumption_if_no_pmg_base_building_rice_farm = {
     }
 }
 
+pmg_base_building_rice_farm_fish_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_simple_farming_building_rice_farm
+        }
+        value = pm_simple_farming_building_rice_farm_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_herring_meal_farming_building_rice_farm
+        }
+        value = pm_herring_meal_farming_building_rice_farm_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_soil_enriching_farming_building_rice_farm
+        }
+        value = pm_soil_enriching_farming_building_rice_farm_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_fertilization_building_rice_farm
+        }
+        value = pm_fertilization_building_rice_farm_fish
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_chemical_fertilizer_building_rice_farm
+        }
+        value = pm_chemical_fertilizer_building_rice_farm_fish
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_fish_production_if_no_pmg_base_building_rice_farm = {
+	value = state.sg:fish.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_rice_farm_fish_current > 0.0
+        }
+	subtract = pmg_base_building_rice_farm_fish_current
+    }
+}
+
+state_fish_consumption_if_no_pmg_base_building_rice_farm = {
+	value = state.sg:fish.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_rice_farm_fish_current < 0.0
+        }
+	add = pmg_base_building_rice_farm_fish_current
+    }
+}
+
+market_fish_production_if_no_pmg_base_building_rice_farm = {
+	value = market.mg:fish.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_rice_farm_fish_current > 0.0
+        }
+	subtract = pmg_base_building_rice_farm_fish_current
+        multiply = state.market_access
+    }
+}
+
+market_fish_consumption_if_no_pmg_base_building_rice_farm = {
+	value = market.mg:fish.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_rice_farm_fish_current < 0.0
+        }
+	add = pmg_base_building_rice_farm_fish_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_rice_farm_fertilizer_current = {
     if = {
         limit = {
             has_active_production_method = pm_simple_farming_building_rice_farm
         }
         value = pm_simple_farming_building_rice_farm_fertilizer
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_herring_meal_farming_building_rice_farm
+        }
+        value = pm_herring_meal_farming_building_rice_farm_fertilizer
     }
     else_if = {
         limit = {
@@ -9063,30 +11031,30 @@ market_explosives_consumption_if_no_pmg_explosives_building_sulfur_mine = {
     }
 }
 
-pmg_mining_equipment_building_gold_mine_tools_current = {
+pmg_mining_equipment_building_copper_mine_copper_current = {
     if = {
         limit = {
-            has_active_production_method = pm_picks_and_shovels_building_gold_mine
+            has_active_production_method = pm_picks_and_shovels_building_copper_mine
         }
-        value = pm_picks_and_shovels_building_gold_mine_tools
+        value = pm_picks_and_shovels_building_copper_mine_copper
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_atmospheric_engine_pump_building_gold_mine
+            has_active_production_method = pm_atmospheric_engine_pump_building_copper_mine
         }
-        value = pm_atmospheric_engine_pump_building_gold_mine_tools
+        value = pm_atmospheric_engine_pump_building_copper_mine_copper
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_condensing_engine_pump_building_gold_mine
+            has_active_production_method = pm_condensing_engine_pump_building_copper_mine
         }
-        value = pm_condensing_engine_pump_building_gold_mine_tools
+        value = pm_condensing_engine_pump_building_copper_mine_copper
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_diesel_pump_building_gold_mine
+            has_active_production_method = pm_diesel_pump_building_copper_mine
         }
-        value = pm_diesel_pump_building_gold_mine_tools
+        value = pm_diesel_pump_building_copper_mine_copper
     }
     else = {
         value = 0.0
@@ -9094,72 +11062,145 @@ pmg_mining_equipment_building_gold_mine_tools_current = {
     multiply = building_work_efficiency
 }
 
-state_tools_production_if_no_pmg_mining_equipment_building_gold_mine = {
+state_copper_production_if_no_pmg_mining_equipment_building_copper_mine = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_mining_equipment_building_copper_mine_copper_current > 0.0
+        }
+	subtract = pmg_mining_equipment_building_copper_mine_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_mining_equipment_building_copper_mine_copper_current < 0.0
+        }
+	add = pmg_mining_equipment_building_copper_mine_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_mining_equipment_building_copper_mine = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_mining_equipment_building_copper_mine_copper_current > 0.0
+        }
+	subtract = pmg_mining_equipment_building_copper_mine_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_mining_equipment_building_copper_mine_copper_current < 0.0
+        }
+	add = pmg_mining_equipment_building_copper_mine_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_mining_equipment_building_copper_mine_tools_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_picks_and_shovels_building_copper_mine
+        }
+        value = pm_picks_and_shovels_building_copper_mine_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_atmospheric_engine_pump_building_copper_mine
+        }
+        value = pm_atmospheric_engine_pump_building_copper_mine_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_condensing_engine_pump_building_copper_mine
+        }
+        value = pm_condensing_engine_pump_building_copper_mine_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_diesel_pump_building_copper_mine
+        }
+        value = pm_diesel_pump_building_copper_mine_tools
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_tools_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:tools.state_goods_production
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_tools_current > 0.0
+            pmg_mining_equipment_building_copper_mine_tools_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_tools_current
+	subtract = pmg_mining_equipment_building_copper_mine_tools_current
     }
 }
 
-state_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+state_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:tools.state_goods_consumption
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_tools_current < 0.0
+            pmg_mining_equipment_building_copper_mine_tools_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_tools_current
+	add = pmg_mining_equipment_building_copper_mine_tools_current
     }
 }
 
-market_tools_production_if_no_pmg_mining_equipment_building_gold_mine = {
+market_tools_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:tools.market_goods_sell_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_tools_current > 0.0
+            pmg_mining_equipment_building_copper_mine_tools_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_tools_current
+	subtract = pmg_mining_equipment_building_copper_mine_tools_current
         multiply = state.market_access
     }
 }
 
-market_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+market_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:tools.market_goods_buy_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_tools_current < 0.0
+            pmg_mining_equipment_building_copper_mine_tools_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_tools_current
+	add = pmg_mining_equipment_building_copper_mine_tools_current
         multiply = state.market_access
     }
 }
 
-pmg_mining_equipment_building_gold_mine_gold_current = {
+pmg_mining_equipment_building_copper_mine_coal_current = {
     if = {
         limit = {
-            has_active_production_method = pm_picks_and_shovels_building_gold_mine
+            has_active_production_method = pm_picks_and_shovels_building_copper_mine
         }
-        value = pm_picks_and_shovels_building_gold_mine_gold
+        value = pm_picks_and_shovels_building_copper_mine_coal
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_atmospheric_engine_pump_building_gold_mine
+            has_active_production_method = pm_atmospheric_engine_pump_building_copper_mine
         }
-        value = pm_atmospheric_engine_pump_building_gold_mine_gold
+        value = pm_atmospheric_engine_pump_building_copper_mine_coal
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_condensing_engine_pump_building_gold_mine
+            has_active_production_method = pm_condensing_engine_pump_building_copper_mine
         }
-        value = pm_condensing_engine_pump_building_gold_mine_gold
+        value = pm_condensing_engine_pump_building_copper_mine_coal
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_diesel_pump_building_gold_mine
+            has_active_production_method = pm_diesel_pump_building_copper_mine
         }
-        value = pm_diesel_pump_building_gold_mine_gold
+        value = pm_diesel_pump_building_copper_mine_coal
     }
     else = {
         value = 0.0
@@ -9167,145 +11208,72 @@ pmg_mining_equipment_building_gold_mine_gold_current = {
     multiply = building_work_efficiency
 }
 
-state_gold_production_if_no_pmg_mining_equipment_building_gold_mine = {
-	value = state.sg:gold.state_goods_production
-    if = {
-        limit = {
-            pmg_mining_equipment_building_gold_mine_gold_current > 0.0
-        }
-	subtract = pmg_mining_equipment_building_gold_mine_gold_current
-    }
-}
-
-state_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
-	value = state.sg:gold.state_goods_consumption
-    if = {
-        limit = {
-            pmg_mining_equipment_building_gold_mine_gold_current < 0.0
-        }
-	add = pmg_mining_equipment_building_gold_mine_gold_current
-    }
-}
-
-market_gold_production_if_no_pmg_mining_equipment_building_gold_mine = {
-	value = market.mg:gold.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_mining_equipment_building_gold_mine_gold_current > 0.0
-        }
-	subtract = pmg_mining_equipment_building_gold_mine_gold_current
-        multiply = state.market_access
-    }
-}
-
-market_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
-	value = market.mg:gold.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_mining_equipment_building_gold_mine_gold_current < 0.0
-        }
-	add = pmg_mining_equipment_building_gold_mine_gold_current
-        multiply = state.market_access
-    }
-}
-
-pmg_mining_equipment_building_gold_mine_coal_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_picks_and_shovels_building_gold_mine
-        }
-        value = pm_picks_and_shovels_building_gold_mine_coal
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_atmospheric_engine_pump_building_gold_mine
-        }
-        value = pm_atmospheric_engine_pump_building_gold_mine_coal
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_condensing_engine_pump_building_gold_mine
-        }
-        value = pm_condensing_engine_pump_building_gold_mine_coal
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_diesel_pump_building_gold_mine
-        }
-        value = pm_diesel_pump_building_gold_mine_coal
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_coal_production_if_no_pmg_mining_equipment_building_gold_mine = {
+state_coal_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:coal.state_goods_production
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_coal_current > 0.0
+            pmg_mining_equipment_building_copper_mine_coal_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_coal_current
+	subtract = pmg_mining_equipment_building_copper_mine_coal_current
     }
 }
 
-state_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+state_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:coal.state_goods_consumption
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_coal_current < 0.0
+            pmg_mining_equipment_building_copper_mine_coal_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_coal_current
+	add = pmg_mining_equipment_building_copper_mine_coal_current
     }
 }
 
-market_coal_production_if_no_pmg_mining_equipment_building_gold_mine = {
+market_coal_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:coal.market_goods_sell_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_coal_current > 0.0
+            pmg_mining_equipment_building_copper_mine_coal_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_coal_current
+	subtract = pmg_mining_equipment_building_copper_mine_coal_current
         multiply = state.market_access
     }
 }
 
-market_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+market_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:coal.market_goods_buy_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_coal_current < 0.0
+            pmg_mining_equipment_building_copper_mine_coal_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_coal_current
+	add = pmg_mining_equipment_building_copper_mine_coal_current
         multiply = state.market_access
     }
 }
 
-pmg_mining_equipment_building_gold_mine_oil_current = {
+pmg_mining_equipment_building_copper_mine_oil_current = {
     if = {
         limit = {
-            has_active_production_method = pm_picks_and_shovels_building_gold_mine
+            has_active_production_method = pm_picks_and_shovels_building_copper_mine
         }
-        value = pm_picks_and_shovels_building_gold_mine_oil
+        value = pm_picks_and_shovels_building_copper_mine_oil
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_atmospheric_engine_pump_building_gold_mine
+            has_active_production_method = pm_atmospheric_engine_pump_building_copper_mine
         }
-        value = pm_atmospheric_engine_pump_building_gold_mine_oil
+        value = pm_atmospheric_engine_pump_building_copper_mine_oil
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_condensing_engine_pump_building_gold_mine
+            has_active_production_method = pm_condensing_engine_pump_building_copper_mine
         }
-        value = pm_condensing_engine_pump_building_gold_mine_oil
+        value = pm_condensing_engine_pump_building_copper_mine_oil
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_diesel_pump_building_gold_mine
+            has_active_production_method = pm_diesel_pump_building_copper_mine
         }
-        value = pm_diesel_pump_building_gold_mine_oil
+        value = pm_diesel_pump_building_copper_mine_oil
     }
     else = {
         value = 0.0
@@ -9313,49 +11281,116 @@ pmg_mining_equipment_building_gold_mine_oil_current = {
     multiply = building_work_efficiency
 }
 
-state_oil_production_if_no_pmg_mining_equipment_building_gold_mine = {
+state_oil_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:oil.state_goods_production
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_oil_current > 0.0
+            pmg_mining_equipment_building_copper_mine_oil_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_oil_current
+	subtract = pmg_mining_equipment_building_copper_mine_oil_current
     }
 }
 
-state_oil_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+state_oil_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = state.sg:oil.state_goods_consumption
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_oil_current < 0.0
+            pmg_mining_equipment_building_copper_mine_oil_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_oil_current
+	add = pmg_mining_equipment_building_copper_mine_oil_current
     }
 }
 
-market_oil_production_if_no_pmg_mining_equipment_building_gold_mine = {
+market_oil_production_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:oil.market_goods_sell_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_oil_current > 0.0
+            pmg_mining_equipment_building_copper_mine_oil_current > 0.0
         }
-	subtract = pmg_mining_equipment_building_gold_mine_oil_current
+	subtract = pmg_mining_equipment_building_copper_mine_oil_current
         multiply = state.market_access
     }
 }
 
-market_oil_consumption_if_no_pmg_mining_equipment_building_gold_mine = {
+market_oil_consumption_if_no_pmg_mining_equipment_building_copper_mine = {
 	value = market.mg:oil.market_goods_buy_orders
     if = {
         limit = {
-            pmg_mining_equipment_building_gold_mine_oil_current < 0.0
+            pmg_mining_equipment_building_copper_mine_oil_current < 0.0
         }
-	add = pmg_mining_equipment_building_gold_mine_oil_current
+	add = pmg_mining_equipment_building_copper_mine_oil_current
         multiply = state.market_access
     }
 }
 
-pmg_explosives_building_gold_mine_explosives_current = {
+pmg_explosives_building_copper_mine_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_explosives
+        }
+        value = pm_no_explosives_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_nitroglycerin_building_copper_mine
+        }
+        value = pm_nitroglycerin_building_copper_mine_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_dynamite_building_copper_mine
+        }
+        value = pm_dynamite_building_copper_mine_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_explosives_building_copper_mine = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_explosives_building_copper_mine_copper_current > 0.0
+        }
+	subtract = pmg_explosives_building_copper_mine_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_explosives_building_copper_mine = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_explosives_building_copper_mine_copper_current < 0.0
+        }
+	add = pmg_explosives_building_copper_mine_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_explosives_building_copper_mine = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_explosives_building_copper_mine_copper_current > 0.0
+        }
+	subtract = pmg_explosives_building_copper_mine_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_explosives_building_copper_mine = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_explosives_building_copper_mine_copper_current < 0.0
+        }
+	add = pmg_explosives_building_copper_mine_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_explosives_building_copper_mine_explosives_current = {
     if = {
         limit = {
             has_active_production_method = pm_no_explosives
@@ -9364,15 +11399,15 @@ pmg_explosives_building_gold_mine_explosives_current = {
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_nitroglycerin_building_gold_mine
+            has_active_production_method = pm_nitroglycerin_building_copper_mine
         }
-        value = pm_nitroglycerin_building_gold_mine_explosives
+        value = pm_nitroglycerin_building_copper_mine_explosives
     }
     else_if = {
         limit = {
-            has_active_production_method = pm_dynamite_building_gold_mine
+            has_active_production_method = pm_dynamite_building_copper_mine
         }
-        value = pm_dynamite_building_gold_mine_explosives
+        value = pm_dynamite_building_copper_mine_explosives
     }
     else = {
         value = 0.0
@@ -9380,111 +11415,44 @@ pmg_explosives_building_gold_mine_explosives_current = {
     multiply = building_work_efficiency
 }
 
-state_explosives_production_if_no_pmg_explosives_building_gold_mine = {
+state_explosives_production_if_no_pmg_explosives_building_copper_mine = {
 	value = state.sg:explosives.state_goods_production
     if = {
         limit = {
-            pmg_explosives_building_gold_mine_explosives_current > 0.0
+            pmg_explosives_building_copper_mine_explosives_current > 0.0
         }
-	subtract = pmg_explosives_building_gold_mine_explosives_current
+	subtract = pmg_explosives_building_copper_mine_explosives_current
     }
 }
 
-state_explosives_consumption_if_no_pmg_explosives_building_gold_mine = {
+state_explosives_consumption_if_no_pmg_explosives_building_copper_mine = {
 	value = state.sg:explosives.state_goods_consumption
     if = {
         limit = {
-            pmg_explosives_building_gold_mine_explosives_current < 0.0
+            pmg_explosives_building_copper_mine_explosives_current < 0.0
         }
-	add = pmg_explosives_building_gold_mine_explosives_current
+	add = pmg_explosives_building_copper_mine_explosives_current
     }
 }
 
-market_explosives_production_if_no_pmg_explosives_building_gold_mine = {
+market_explosives_production_if_no_pmg_explosives_building_copper_mine = {
 	value = market.mg:explosives.market_goods_sell_orders
     if = {
         limit = {
-            pmg_explosives_building_gold_mine_explosives_current > 0.0
+            pmg_explosives_building_copper_mine_explosives_current > 0.0
         }
-	subtract = pmg_explosives_building_gold_mine_explosives_current
+	subtract = pmg_explosives_building_copper_mine_explosives_current
         multiply = state.market_access
     }
 }
 
-market_explosives_consumption_if_no_pmg_explosives_building_gold_mine = {
+market_explosives_consumption_if_no_pmg_explosives_building_copper_mine = {
 	value = market.mg:explosives.market_goods_buy_orders
     if = {
         limit = {
-            pmg_explosives_building_gold_mine_explosives_current < 0.0
+            pmg_explosives_building_copper_mine_explosives_current < 0.0
         }
-	add = pmg_explosives_building_gold_mine_explosives_current
-        multiply = state.market_access
-    }
-}
-
-pmg_explosives_building_gold_mine_gold_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_explosives
-        }
-        value = pm_no_explosives_gold
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_nitroglycerin_building_gold_mine
-        }
-        value = pm_nitroglycerin_building_gold_mine_gold
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_dynamite_building_gold_mine
-        }
-        value = pm_dynamite_building_gold_mine_gold
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_gold_production_if_no_pmg_explosives_building_gold_mine = {
-	value = state.sg:gold.state_goods_production
-    if = {
-        limit = {
-            pmg_explosives_building_gold_mine_gold_current > 0.0
-        }
-	subtract = pmg_explosives_building_gold_mine_gold_current
-    }
-}
-
-state_gold_consumption_if_no_pmg_explosives_building_gold_mine = {
-	value = state.sg:gold.state_goods_consumption
-    if = {
-        limit = {
-            pmg_explosives_building_gold_mine_gold_current < 0.0
-        }
-	add = pmg_explosives_building_gold_mine_gold_current
-    }
-}
-
-market_gold_production_if_no_pmg_explosives_building_gold_mine = {
-	value = market.mg:gold.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_explosives_building_gold_mine_gold_current > 0.0
-        }
-	subtract = pmg_explosives_building_gold_mine_gold_current
-        multiply = state.market_access
-    }
-}
-
-market_gold_consumption_if_no_pmg_explosives_building_gold_mine = {
-	value = market.mg:gold.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_explosives_building_gold_mine_gold_current < 0.0
-        }
-	add = pmg_explosives_building_gold_mine_gold_current
+	add = pmg_explosives_building_copper_mine_explosives_current
         multiply = state.market_access
     }
 }
@@ -10684,6 +12652,152 @@ market_electricity_consumption_if_no_pmg_manufacture_tobacco = {
     }
 }
 
+pmg_working_conditions_tobacco_tobacco_current = {
+    if = {
+        limit = {
+            has_active_production_method = worker_exploitation_tobacco
+        }
+        value = worker_exploitation_tobacco_tobacco
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = default_labour_tobacco
+        }
+        value = default_labour_tobacco_tobacco
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = lectors_tobacco
+        }
+        value = lectors_tobacco_tobacco
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = radio_stations_tobacco
+        }
+        value = radio_stations_tobacco_tobacco
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_tobacco_production_if_no_pmg_working_conditions_tobacco = {
+	value = state.sg:tobacco.state_goods_production
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_tobacco_current > 0.0
+        }
+	subtract = pmg_working_conditions_tobacco_tobacco_current
+    }
+}
+
+state_tobacco_consumption_if_no_pmg_working_conditions_tobacco = {
+	value = state.sg:tobacco.state_goods_consumption
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_tobacco_current < 0.0
+        }
+	add = pmg_working_conditions_tobacco_tobacco_current
+    }
+}
+
+market_tobacco_production_if_no_pmg_working_conditions_tobacco = {
+	value = market.mg:tobacco.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_tobacco_current > 0.0
+        }
+	subtract = pmg_working_conditions_tobacco_tobacco_current
+        multiply = state.market_access
+    }
+}
+
+market_tobacco_consumption_if_no_pmg_working_conditions_tobacco = {
+	value = market.mg:tobacco.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_tobacco_current < 0.0
+        }
+	add = pmg_working_conditions_tobacco_tobacco_current
+        multiply = state.market_access
+    }
+}
+
+pmg_working_conditions_tobacco_radios_current = {
+    if = {
+        limit = {
+            has_active_production_method = worker_exploitation_tobacco
+        }
+        value = worker_exploitation_tobacco_radios
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = default_labour_tobacco
+        }
+        value = default_labour_tobacco_radios
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = lectors_tobacco
+        }
+        value = lectors_tobacco_radios
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = radio_stations_tobacco
+        }
+        value = radio_stations_tobacco_radios
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_radios_production_if_no_pmg_working_conditions_tobacco = {
+	value = state.sg:radios.state_goods_production
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_radios_current > 0.0
+        }
+	subtract = pmg_working_conditions_tobacco_radios_current
+    }
+}
+
+state_radios_consumption_if_no_pmg_working_conditions_tobacco = {
+	value = state.sg:radios.state_goods_consumption
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_radios_current < 0.0
+        }
+	add = pmg_working_conditions_tobacco_radios_current
+    }
+}
+
+market_radios_production_if_no_pmg_working_conditions_tobacco = {
+	value = market.mg:radios.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_radios_current > 0.0
+        }
+	subtract = pmg_working_conditions_tobacco_radios_current
+        multiply = state.market_access
+    }
+}
+
+market_radios_consumption_if_no_pmg_working_conditions_tobacco = {
+	value = market.mg:radios.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_working_conditions_tobacco_radios_current < 0.0
+        }
+	add = pmg_working_conditions_tobacco_radios_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_sugar_plantation_sugar_current = {
     if = {
         limit = {
@@ -11269,6 +13383,779 @@ market_engines_consumption_if_no_pmg_base_building_silk_plantation = {
     }
 }
 
+pmg_amenities_services_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_services
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_services
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_services
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_services
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_services_production_if_no_pmg_amenities = {
+	value = state.sg:services.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_services_current > 0.0
+        }
+	subtract = pmg_amenities_services_current
+    }
+}
+
+state_services_consumption_if_no_pmg_amenities = {
+	value = state.sg:services.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_services_current < 0.0
+        }
+	add = pmg_amenities_services_current
+    }
+}
+
+market_services_production_if_no_pmg_amenities = {
+	value = market.mg:services.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_services_current > 0.0
+        }
+	subtract = pmg_amenities_services_current
+        multiply = state.market_access
+    }
+}
+
+market_services_consumption_if_no_pmg_amenities = {
+	value = market.mg:services.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_services_current < 0.0
+        }
+	add = pmg_amenities_services_current
+        multiply = state.market_access
+    }
+}
+
+pmg_amenities_wood_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_wood
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_wood_production_if_no_pmg_amenities = {
+	value = state.sg:wood.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_wood_current > 0.0
+        }
+	subtract = pmg_amenities_wood_current
+    }
+}
+
+state_wood_consumption_if_no_pmg_amenities = {
+	value = state.sg:wood.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_wood_current < 0.0
+        }
+	add = pmg_amenities_wood_current
+    }
+}
+
+market_wood_production_if_no_pmg_amenities = {
+	value = market.mg:wood.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_wood_current > 0.0
+        }
+	subtract = pmg_amenities_wood_current
+        multiply = state.market_access
+    }
+}
+
+market_wood_consumption_if_no_pmg_amenities = {
+	value = market.mg:wood.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_wood_current < 0.0
+        }
+	add = pmg_amenities_wood_current
+        multiply = state.market_access
+    }
+}
+
+pmg_amenities_glass_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_glass
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_glass_production_if_no_pmg_amenities = {
+	value = state.sg:glass.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_glass_current > 0.0
+        }
+	subtract = pmg_amenities_glass_current
+    }
+}
+
+state_glass_consumption_if_no_pmg_amenities = {
+	value = state.sg:glass.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_glass_current < 0.0
+        }
+	add = pmg_amenities_glass_current
+    }
+}
+
+market_glass_production_if_no_pmg_amenities = {
+	value = market.mg:glass.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_glass_current > 0.0
+        }
+	subtract = pmg_amenities_glass_current
+        multiply = state.market_access
+    }
+}
+
+market_glass_consumption_if_no_pmg_amenities = {
+	value = market.mg:glass.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_glass_current < 0.0
+        }
+	add = pmg_amenities_glass_current
+        multiply = state.market_access
+    }
+}
+
+pmg_amenities_steel_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_steel
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_steel_production_if_no_pmg_amenities = {
+	value = state.sg:steel.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_steel_current > 0.0
+        }
+	subtract = pmg_amenities_steel_current
+    }
+}
+
+state_steel_consumption_if_no_pmg_amenities = {
+	value = state.sg:steel.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_steel_current < 0.0
+        }
+	add = pmg_amenities_steel_current
+    }
+}
+
+market_steel_production_if_no_pmg_amenities = {
+	value = market.mg:steel.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_steel_current > 0.0
+        }
+	subtract = pmg_amenities_steel_current
+        multiply = state.market_access
+    }
+}
+
+market_steel_consumption_if_no_pmg_amenities = {
+	value = market.mg:steel.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_steel_current < 0.0
+        }
+	add = pmg_amenities_steel_current
+        multiply = state.market_access
+    }
+}
+
+pmg_amenities_electricity_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_electricity
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_electricity_production_if_no_pmg_amenities = {
+	value = state.sg:electricity.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_electricity_current > 0.0
+        }
+	subtract = pmg_amenities_electricity_current
+    }
+}
+
+state_electricity_consumption_if_no_pmg_amenities = {
+	value = state.sg:electricity.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_electricity_current < 0.0
+        }
+	add = pmg_amenities_electricity_current
+    }
+}
+
+market_electricity_production_if_no_pmg_amenities = {
+	value = market.mg:electricity.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_electricity_current > 0.0
+        }
+	subtract = pmg_amenities_electricity_current
+        multiply = state.market_access
+    }
+}
+
+market_electricity_consumption_if_no_pmg_amenities = {
+	value = market.mg:electricity.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_electricity_current < 0.0
+        }
+	add = pmg_amenities_electricity_current
+        multiply = state.market_access
+    }
+}
+
+pmg_amenities_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_market_stalls
+        }
+        value = pm_market_stalls_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_market_squares
+        }
+        value = pm_market_squares_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_covered_markets
+        }
+        value = pm_covered_markets_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arcades
+        }
+        value = pm_arcades_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_amenities = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_amenities_copper_current > 0.0
+        }
+	subtract = pmg_amenities_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_amenities = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_amenities_copper_current < 0.0
+        }
+	add = pmg_amenities_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_amenities = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_amenities_copper_current > 0.0
+        }
+	subtract = pmg_amenities_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_amenities = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_amenities_copper_current < 0.0
+        }
+	add = pmg_amenities_copper_current
+        multiply = state.market_access
+    }
+}
+
+pmg_street_lighting_services_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_street_lighting
+        }
+        value = pm_no_street_lighting_services
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_gas_streetlights
+        }
+        value = pm_gas_streetlights_services
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_electric_streetlights
+        }
+        value = pm_electric_streetlights_services
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_services_production_if_no_pmg_street_lighting = {
+	value = state.sg:services.state_goods_production
+    if = {
+        limit = {
+            pmg_street_lighting_services_current > 0.0
+        }
+	subtract = pmg_street_lighting_services_current
+    }
+}
+
+state_services_consumption_if_no_pmg_street_lighting = {
+	value = state.sg:services.state_goods_consumption
+    if = {
+        limit = {
+            pmg_street_lighting_services_current < 0.0
+        }
+	add = pmg_street_lighting_services_current
+    }
+}
+
+market_services_production_if_no_pmg_street_lighting = {
+	value = market.mg:services.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_street_lighting_services_current > 0.0
+        }
+	subtract = pmg_street_lighting_services_current
+        multiply = state.market_access
+    }
+}
+
+market_services_consumption_if_no_pmg_street_lighting = {
+	value = market.mg:services.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_street_lighting_services_current < 0.0
+        }
+	add = pmg_street_lighting_services_current
+        multiply = state.market_access
+    }
+}
+
+pmg_street_lighting_coal_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_street_lighting
+        }
+        value = pm_no_street_lighting_coal
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_gas_streetlights
+        }
+        value = pm_gas_streetlights_coal
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_electric_streetlights
+        }
+        value = pm_electric_streetlights_coal
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_coal_production_if_no_pmg_street_lighting = {
+	value = state.sg:coal.state_goods_production
+    if = {
+        limit = {
+            pmg_street_lighting_coal_current > 0.0
+        }
+	subtract = pmg_street_lighting_coal_current
+    }
+}
+
+state_coal_consumption_if_no_pmg_street_lighting = {
+	value = state.sg:coal.state_goods_consumption
+    if = {
+        limit = {
+            pmg_street_lighting_coal_current < 0.0
+        }
+	add = pmg_street_lighting_coal_current
+    }
+}
+
+market_coal_production_if_no_pmg_street_lighting = {
+	value = market.mg:coal.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_street_lighting_coal_current > 0.0
+        }
+	subtract = pmg_street_lighting_coal_current
+        multiply = state.market_access
+    }
+}
+
+market_coal_consumption_if_no_pmg_street_lighting = {
+	value = market.mg:coal.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_street_lighting_coal_current < 0.0
+        }
+	add = pmg_street_lighting_coal_current
+        multiply = state.market_access
+    }
+}
+
+pmg_street_lighting_electricity_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_street_lighting
+        }
+        value = pm_no_street_lighting_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_gas_streetlights
+        }
+        value = pm_gas_streetlights_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_electric_streetlights
+        }
+        value = pm_electric_streetlights_electricity
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_electricity_production_if_no_pmg_street_lighting = {
+	value = state.sg:electricity.state_goods_production
+    if = {
+        limit = {
+            pmg_street_lighting_electricity_current > 0.0
+        }
+	subtract = pmg_street_lighting_electricity_current
+    }
+}
+
+state_electricity_consumption_if_no_pmg_street_lighting = {
+	value = state.sg:electricity.state_goods_consumption
+    if = {
+        limit = {
+            pmg_street_lighting_electricity_current < 0.0
+        }
+	add = pmg_street_lighting_electricity_current
+    }
+}
+
+market_electricity_production_if_no_pmg_street_lighting = {
+	value = market.mg:electricity.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_street_lighting_electricity_current > 0.0
+        }
+	subtract = pmg_street_lighting_electricity_current
+        multiply = state.market_access
+    }
+}
+
+market_electricity_consumption_if_no_pmg_street_lighting = {
+	value = market.mg:electricity.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_street_lighting_electricity_current < 0.0
+        }
+	add = pmg_street_lighting_electricity_current
+        multiply = state.market_access
+    }
+}
+
+pmg_public_transport_transportation_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_public_transport
+        }
+        value = pm_no_public_transport_transportation
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_public_trams
+        }
+        value = pm_public_trams_transportation
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_public_motor_carriages
+        }
+        value = pm_public_motor_carriages_transportation
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_transportation_production_if_no_pmg_public_transport = {
+	value = state.sg:transportation.state_goods_production
+    if = {
+        limit = {
+            pmg_public_transport_transportation_current > 0.0
+        }
+	subtract = pmg_public_transport_transportation_current
+    }
+}
+
+state_transportation_consumption_if_no_pmg_public_transport = {
+	value = state.sg:transportation.state_goods_consumption
+    if = {
+        limit = {
+            pmg_public_transport_transportation_current < 0.0
+        }
+	add = pmg_public_transport_transportation_current
+    }
+}
+
+market_transportation_production_if_no_pmg_public_transport = {
+	value = market.mg:transportation.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_public_transport_transportation_current > 0.0
+        }
+	subtract = pmg_public_transport_transportation_current
+        multiply = state.market_access
+    }
+}
+
+market_transportation_consumption_if_no_pmg_public_transport = {
+	value = market.mg:transportation.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_public_transport_transportation_current < 0.0
+        }
+	add = pmg_public_transport_transportation_current
+        multiply = state.market_access
+    }
+}
+
+pmg_public_transport_automobiles_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_no_public_transport
+        }
+        value = pm_no_public_transport_automobiles
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_public_trams
+        }
+        value = pm_public_trams_automobiles
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_public_motor_carriages
+        }
+        value = pm_public_motor_carriages_automobiles
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_automobiles_production_if_no_pmg_public_transport = {
+	value = state.sg:automobiles.state_goods_production
+    if = {
+        limit = {
+            pmg_public_transport_automobiles_current > 0.0
+        }
+	subtract = pmg_public_transport_automobiles_current
+    }
+}
+
+state_automobiles_consumption_if_no_pmg_public_transport = {
+	value = state.sg:automobiles.state_goods_consumption
+    if = {
+        limit = {
+            pmg_public_transport_automobiles_current < 0.0
+        }
+	add = pmg_public_transport_automobiles_current
+    }
+}
+
+market_automobiles_production_if_no_pmg_public_transport = {
+	value = market.mg:automobiles.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_public_transport_automobiles_current > 0.0
+        }
+	subtract = pmg_public_transport_automobiles_current
+        multiply = state.market_access
+    }
+}
+
+market_automobiles_consumption_if_no_pmg_public_transport = {
+	value = market.mg:automobiles.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_public_transport_automobiles_current < 0.0
+        }
+	add = pmg_public_transport_automobiles_current
+        multiply = state.market_access
+    }
+}
+
 pmg_base_building_art_academy_paper_current = {
     if = {
         limit = {
@@ -11758,1145 +14645,6 @@ market_electricity_consumption_if_no_pmg_base_building_logging_camp = {
             pmg_base_building_logging_camp_electricity_current < 0.0
         }
 	add = pmg_base_building_logging_camp_electricity_current
-        multiply = state.market_access
-    }
-}
-
-pmg_distillery_groceries_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_distillery
-        }
-        value = pm_disabled_distillery_groceries
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_pot_stills
-        }
-        value = pm_pot_stills_groceries
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_patent_stills
-        }
-        value = pm_patent_stills_groceries
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_groceries_production_if_no_pmg_distillery = {
-	value = state.sg:groceries.state_goods_production
-    if = {
-        limit = {
-            pmg_distillery_groceries_current > 0.0
-        }
-	subtract = pmg_distillery_groceries_current
-    }
-}
-
-state_groceries_consumption_if_no_pmg_distillery = {
-	value = state.sg:groceries.state_goods_consumption
-    if = {
-        limit = {
-            pmg_distillery_groceries_current < 0.0
-        }
-	add = pmg_distillery_groceries_current
-    }
-}
-
-market_groceries_production_if_no_pmg_distillery = {
-	value = market.mg:groceries.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_distillery_groceries_current > 0.0
-        }
-	subtract = pmg_distillery_groceries_current
-        multiply = state.market_access
-    }
-}
-
-market_groceries_consumption_if_no_pmg_distillery = {
-	value = market.mg:groceries.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_distillery_groceries_current < 0.0
-        }
-	add = pmg_distillery_groceries_current
-        multiply = state.market_access
-    }
-}
-
-pmg_distillery_liquor_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_distillery
-        }
-        value = pm_disabled_distillery_liquor
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_pot_stills
-        }
-        value = pm_pot_stills_liquor
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_patent_stills
-        }
-        value = pm_patent_stills_liquor
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_liquor_production_if_no_pmg_distillery = {
-	value = state.sg:liquor.state_goods_production
-    if = {
-        limit = {
-            pmg_distillery_liquor_current > 0.0
-        }
-	subtract = pmg_distillery_liquor_current
-    }
-}
-
-state_liquor_consumption_if_no_pmg_distillery = {
-	value = state.sg:liquor.state_goods_consumption
-    if = {
-        limit = {
-            pmg_distillery_liquor_current < 0.0
-        }
-	add = pmg_distillery_liquor_current
-    }
-}
-
-market_liquor_production_if_no_pmg_distillery = {
-	value = market.mg:liquor.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_distillery_liquor_current > 0.0
-        }
-	subtract = pmg_distillery_liquor_current
-        multiply = state.market_access
-    }
-}
-
-market_liquor_consumption_if_no_pmg_distillery = {
-	value = market.mg:liquor.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_distillery_liquor_current < 0.0
-        }
-	add = pmg_distillery_liquor_current
-        multiply = state.market_access
-    }
-}
-
-pmg_distillery_sugar_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_distillery
-        }
-        value = pm_disabled_distillery_sugar
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_pot_stills
-        }
-        value = pm_pot_stills_sugar
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_patent_stills
-        }
-        value = pm_patent_stills_sugar
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_sugar_production_if_no_pmg_distillery = {
-	value = state.sg:sugar.state_goods_production
-    if = {
-        limit = {
-            pmg_distillery_sugar_current > 0.0
-        }
-	subtract = pmg_distillery_sugar_current
-    }
-}
-
-state_sugar_consumption_if_no_pmg_distillery = {
-	value = state.sg:sugar.state_goods_consumption
-    if = {
-        limit = {
-            pmg_distillery_sugar_current < 0.0
-        }
-	add = pmg_distillery_sugar_current
-    }
-}
-
-market_sugar_production_if_no_pmg_distillery = {
-	value = market.mg:sugar.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_distillery_sugar_current > 0.0
-        }
-	subtract = pmg_distillery_sugar_current
-        multiply = state.market_access
-    }
-}
-
-market_sugar_consumption_if_no_pmg_distillery = {
-	value = market.mg:sugar.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_distillery_sugar_current < 0.0
-        }
-	add = pmg_distillery_sugar_current
-        multiply = state.market_access
-    }
-}
-
-pmg_distillery_glass_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_distillery
-        }
-        value = pm_disabled_distillery_glass
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_pot_stills
-        }
-        value = pm_pot_stills_glass
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_patent_stills
-        }
-        value = pm_patent_stills_glass
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_glass_production_if_no_pmg_distillery = {
-	value = state.sg:glass.state_goods_production
-    if = {
-        limit = {
-            pmg_distillery_glass_current > 0.0
-        }
-	subtract = pmg_distillery_glass_current
-    }
-}
-
-state_glass_consumption_if_no_pmg_distillery = {
-	value = state.sg:glass.state_goods_consumption
-    if = {
-        limit = {
-            pmg_distillery_glass_current < 0.0
-        }
-	add = pmg_distillery_glass_current
-    }
-}
-
-market_glass_production_if_no_pmg_distillery = {
-	value = market.mg:glass.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_distillery_glass_current > 0.0
-        }
-	subtract = pmg_distillery_glass_current
-        multiply = state.market_access
-    }
-}
-
-market_glass_consumption_if_no_pmg_distillery = {
-	value = market.mg:glass.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_distillery_glass_current < 0.0
-        }
-	add = pmg_distillery_glass_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_textile_mill_fabric_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxury_clothes
-        }
-        value = pm_no_luxury_clothes_fabric
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_craftsman_sewing
-        }
-        value = pm_craftsman_sewing_fabric
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_elastics
-        }
-        value = pm_elastics_fabric
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_fabric_production_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:fabric.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_fabric_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_fabric_current
-    }
-}
-
-state_fabric_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:fabric.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_fabric_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_fabric_current
-    }
-}
-
-market_fabric_production_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:fabric.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_fabric_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_fabric_current
-        multiply = state.market_access
-    }
-}
-
-market_fabric_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:fabric.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_fabric_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_fabric_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_textile_mill_clothes_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxury_clothes
-        }
-        value = pm_no_luxury_clothes_clothes
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_craftsman_sewing
-        }
-        value = pm_craftsman_sewing_clothes
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_elastics
-        }
-        value = pm_elastics_clothes
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_clothes_production_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:clothes.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_clothes_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_clothes_current
-    }
-}
-
-state_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:clothes.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_clothes_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_clothes_current
-    }
-}
-
-market_clothes_production_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:clothes.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_clothes_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_clothes_current
-        multiply = state.market_access
-    }
-}
-
-market_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:clothes.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_clothes_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_clothes_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_textile_mill_silk_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxury_clothes
-        }
-        value = pm_no_luxury_clothes_silk
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_craftsman_sewing
-        }
-        value = pm_craftsman_sewing_silk
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_elastics
-        }
-        value = pm_elastics_silk
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_silk_production_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:silk.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_silk_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_silk_current
-    }
-}
-
-state_silk_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:silk.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_silk_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_silk_current
-    }
-}
-
-market_silk_production_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:silk.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_silk_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_silk_current
-        multiply = state.market_access
-    }
-}
-
-market_silk_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:silk.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_silk_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_silk_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_textile_mill_luxury_clothes_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxury_clothes
-        }
-        value = pm_no_luxury_clothes_luxury_clothes
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_craftsman_sewing
-        }
-        value = pm_craftsman_sewing_luxury_clothes
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_elastics
-        }
-        value = pm_elastics_luxury_clothes
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_luxury_clothes_production_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:luxury_clothes.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_luxury_clothes_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_luxury_clothes_current
-    }
-}
-
-state_luxury_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:luxury_clothes.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_luxury_clothes_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_luxury_clothes_current
-    }
-}
-
-market_luxury_clothes_production_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:luxury_clothes.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_luxury_clothes_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_luxury_clothes_current
-        multiply = state.market_access
-    }
-}
-
-market_luxury_clothes_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:luxury_clothes.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_luxury_clothes_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_luxury_clothes_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_textile_mill_rubber_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxury_clothes
-        }
-        value = pm_no_luxury_clothes_rubber
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_craftsman_sewing
-        }
-        value = pm_craftsman_sewing_rubber
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_elastics
-        }
-        value = pm_elastics_rubber
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_rubber_production_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:rubber.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_rubber_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_rubber_current
-    }
-}
-
-state_rubber_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = state.sg:rubber.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_rubber_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_rubber_current
-    }
-}
-
-market_rubber_production_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:rubber.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_rubber_current > 0.0
-        }
-	subtract = pmg_luxury_building_textile_mill_rubber_current
-        multiply = state.market_access
-    }
-}
-
-market_rubber_consumption_if_no_pmg_luxury_building_textile_mill = {
-	value = market.mg:rubber.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_textile_mill_rubber_current < 0.0
-        }
-	add = pmg_luxury_building_textile_mill_rubber_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_furniture_manufactory_wood_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxuries
-        }
-        value = pm_no_luxuries_wood
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_luxury_furniture
-        }
-        value = pm_luxury_furniture_wood
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_precision_tools
-        }
-        value = pm_precision_tools_wood
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_wood_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:wood.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_wood_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_wood_current
-    }
-}
-
-state_wood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:wood.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_wood_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_wood_current
-    }
-}
-
-market_wood_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:wood.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_wood_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_wood_current
-        multiply = state.market_access
-    }
-}
-
-market_wood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:wood.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_wood_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_wood_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_furniture_manufactory_furniture_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxuries
-        }
-        value = pm_no_luxuries_furniture
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_luxury_furniture
-        }
-        value = pm_luxury_furniture_furniture
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_precision_tools
-        }
-        value = pm_precision_tools_furniture
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:furniture.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_furniture_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_furniture_current
-    }
-}
-
-state_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:furniture.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_furniture_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_furniture_current
-    }
-}
-
-market_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:furniture.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_furniture_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_furniture_current
-        multiply = state.market_access
-    }
-}
-
-market_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:furniture.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_furniture_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_furniture_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_furniture_manufactory_hardwood_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxuries
-        }
-        value = pm_no_luxuries_hardwood
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_luxury_furniture
-        }
-        value = pm_luxury_furniture_hardwood
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_precision_tools
-        }
-        value = pm_precision_tools_hardwood
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_hardwood_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:hardwood.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_hardwood_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_hardwood_current
-    }
-}
-
-state_hardwood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:hardwood.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_hardwood_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_hardwood_current
-    }
-}
-
-market_hardwood_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:hardwood.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_hardwood_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_hardwood_current
-        multiply = state.market_access
-    }
-}
-
-market_hardwood_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:hardwood.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_hardwood_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_hardwood_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_furniture_manufactory_luxury_furniture_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxuries
-        }
-        value = pm_no_luxuries_luxury_furniture
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_luxury_furniture
-        }
-        value = pm_luxury_furniture_luxury_furniture
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_precision_tools
-        }
-        value = pm_precision_tools_luxury_furniture
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_luxury_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:luxury_furniture.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_luxury_furniture_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
-    }
-}
-
-state_luxury_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:luxury_furniture.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_luxury_furniture_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
-    }
-}
-
-market_luxury_furniture_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:luxury_furniture.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_luxury_furniture_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
-        multiply = state.market_access
-    }
-}
-
-market_luxury_furniture_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:luxury_furniture.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_luxury_furniture_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_luxury_furniture_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_furniture_manufactory_tools_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_no_luxuries
-        }
-        value = pm_no_luxuries_tools
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_luxury_furniture
-        }
-        value = pm_luxury_furniture_tools
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_precision_tools
-        }
-        value = pm_precision_tools_tools
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_tools_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:tools.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_tools_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_tools_current
-    }
-}
-
-state_tools_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = state.sg:tools.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_tools_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_tools_current
-    }
-}
-
-market_tools_production_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:tools.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_tools_current > 0.0
-        }
-	subtract = pmg_luxury_building_furniture_manufactory_tools_current
-        multiply = state.market_access
-    }
-}
-
-market_tools_consumption_if_no_pmg_luxury_building_furniture_manufactory = {
-	value = market.mg:tools.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_furniture_manufactory_tools_current < 0.0
-        }
-	add = pmg_luxury_building_furniture_manufactory_tools_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_glassworks_dye_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_ceramics
-        }
-        value = pm_disabled_ceramics_dye
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_ceramics
-        }
-        value = pm_ceramics_dye
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_bone_china
-        }
-        value = pm_bone_china_dye
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_dye_production_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:dye.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_dye_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_dye_current
-    }
-}
-
-state_dye_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:dye.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_dye_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_dye_current
-    }
-}
-
-market_dye_production_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:dye.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_dye_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_dye_current
-        multiply = state.market_access
-    }
-}
-
-market_dye_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:dye.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_dye_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_dye_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_glassworks_glass_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_ceramics
-        }
-        value = pm_disabled_ceramics_glass
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_ceramics
-        }
-        value = pm_ceramics_glass
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_bone_china
-        }
-        value = pm_bone_china_glass
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_glass_production_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:glass.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_glass_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_glass_current
-    }
-}
-
-state_glass_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:glass.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_glass_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_glass_current
-    }
-}
-
-market_glass_production_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:glass.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_glass_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_glass_current
-        multiply = state.market_access
-    }
-}
-
-market_glass_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:glass.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_glass_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_glass_current
-        multiply = state.market_access
-    }
-}
-
-pmg_luxury_building_glassworks_porcelain_current = {
-    if = {
-        limit = {
-            has_active_production_method = pm_disabled_ceramics
-        }
-        value = pm_disabled_ceramics_porcelain
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_ceramics
-        }
-        value = pm_ceramics_porcelain
-    }
-    else_if = {
-        limit = {
-            has_active_production_method = pm_bone_china
-        }
-        value = pm_bone_china_porcelain
-    }
-    else = {
-        value = 0.0
-    }
-    multiply = building_work_efficiency
-}
-
-state_porcelain_production_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:porcelain.state_goods_production
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_porcelain_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_porcelain_current
-    }
-}
-
-state_porcelain_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = state.sg:porcelain.state_goods_consumption
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_porcelain_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_porcelain_current
-    }
-}
-
-market_porcelain_production_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:porcelain.market_goods_sell_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_porcelain_current > 0.0
-        }
-	subtract = pmg_luxury_building_glassworks_porcelain_current
-        multiply = state.market_access
-    }
-}
-
-market_porcelain_consumption_if_no_pmg_luxury_building_glassworks = {
-	value = market.mg:porcelain.market_goods_buy_orders
-    if = {
-        limit = {
-            pmg_luxury_building_glassworks_porcelain_current < 0.0
-        }
-	add = pmg_luxury_building_glassworks_porcelain_current
         multiply = state.market_access
     }
 }
@@ -14140,6 +15888,663 @@ market_steel_consumption_if_no_pmg_passenger_trains = {
             pmg_passenger_trains_steel_current < 0.0
         }
 	add = pmg_passenger_trains_steel_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_fabric_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_fabric
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_fabric
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_fabric
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_fabric
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_fabric_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:fabric.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_fabric_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_fabric_current
+    }
+}
+
+state_fabric_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:fabric.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_fabric_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_fabric_current
+    }
+}
+
+market_fabric_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:fabric.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_fabric_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_fabric_current
+        multiply = state.market_access
+    }
+}
+
+market_fabric_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:fabric.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_fabric_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_fabric_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_wood_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_wood
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_wood
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_wood_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:wood.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_wood_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_wood_current
+    }
+}
+
+state_wood_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:wood.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_wood_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_wood_current
+    }
+}
+
+market_wood_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:wood.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_wood_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_wood_current
+        multiply = state.market_access
+    }
+}
+
+market_wood_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:wood.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_wood_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_wood_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_iron_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_iron
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_iron
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_iron
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_iron
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_iron_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:iron.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_iron_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_iron_current
+    }
+}
+
+state_iron_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:iron.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_iron_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_iron_current
+    }
+}
+
+market_iron_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:iron.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_iron_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_iron_current
+        multiply = state.market_access
+    }
+}
+
+market_iron_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:iron.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_iron_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_iron_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_tools_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_tools
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_tools
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_tools_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:tools.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_tools_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_tools_current
+    }
+}
+
+state_tools_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:tools.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_tools_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_tools_current
+    }
+}
+
+market_tools_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:tools.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_tools_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_tools_current
+        multiply = state.market_access
+    }
+}
+
+market_tools_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:tools.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_tools_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_tools_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_steel_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_steel
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_steel
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_steel_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:steel.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_steel_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_steel_current
+    }
+}
+
+state_steel_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:steel.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_steel_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_steel_current
+    }
+}
+
+market_steel_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:steel.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_steel_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_steel_current
+        multiply = state.market_access
+    }
+}
+
+market_steel_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:steel.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_steel_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_steel_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_glass_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_glass
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_glass
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_glass_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:glass.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_glass_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_glass_current
+    }
+}
+
+state_glass_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:glass.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_glass_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_glass_current
+    }
+}
+
+market_glass_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:glass.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_glass_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_glass_current
+        multiply = state.market_access
+    }
+}
+
+market_glass_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:glass.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_glass_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_glass_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_explosives_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_explosives
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_explosives
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_explosives
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_explosives
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_explosives_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:explosives.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_explosives_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_explosives_current
+    }
+}
+
+state_explosives_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:explosives.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_explosives_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_explosives_current
+    }
+}
+
+market_explosives_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:explosives.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_explosives_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_explosives_current
+        multiply = state.market_access
+    }
+}
+
+market_explosives_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:explosives.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_explosives_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_explosives_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_electricity_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_electricity
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_electricity
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_electricity_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:electricity.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_electricity_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_electricity_current
+    }
+}
+
+state_electricity_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:electricity.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_electricity_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_electricity_current
+    }
+}
+
+market_electricity_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:electricity.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_electricity_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_electricity_current
+        multiply = state.market_access
+    }
+}
+
+market_electricity_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:electricity.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_electricity_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_electricity_current
+        multiply = state.market_access
+    }
+}
+
+pmg_base_building_construction_sector_copper_current = {
+    if = {
+        limit = {
+            has_active_production_method = pm_wooden_buildings
+        }
+        value = pm_wooden_buildings_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_iron_frame_buildings
+        }
+        value = pm_iron_frame_buildings_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_steel_frame_buildings
+        }
+        value = pm_steel_frame_buildings_copper
+    }
+    else_if = {
+        limit = {
+            has_active_production_method = pm_arc_welded_buildings
+        }
+        value = pm_arc_welded_buildings_copper
+    }
+    else = {
+        value = 0.0
+    }
+    multiply = building_work_efficiency
+}
+
+state_copper_production_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:copper.state_goods_production
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_copper_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_copper_current
+    }
+}
+
+state_copper_consumption_if_no_pmg_base_building_construction_sector = {
+	value = state.sg:copper.state_goods_consumption
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_copper_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_copper_current
+    }
+}
+
+market_copper_production_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:copper.market_goods_sell_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_copper_current > 0.0
+        }
+	subtract = pmg_base_building_construction_sector_copper_current
+        multiply = state.market_access
+    }
+}
+
+market_copper_consumption_if_no_pmg_base_building_construction_sector = {
+	value = market.mg:copper.market_goods_buy_orders
+    if = {
+        limit = {
+            pmg_base_building_construction_sector_copper_current < 0.0
+        }
+	add = pmg_base_building_construction_sector_copper_current
         multiply = state.market_access
     }
 }

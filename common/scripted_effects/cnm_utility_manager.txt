@@ -1,0 +1,114 @@
+﻿auto_power_plant_pm_manager = {
+    every_scope_state = {
+        limit = {
+            sg:electricity.state_goods_pricier > 0.25
+        }
+        if = {
+            limit = {
+                can_activate_production_method = {
+                    building_type = building_power_plant
+                    production_method = pm_oil-fired_plant
+                }
+            }
+            activate_production_method = {
+                building_type = building_power_plant
+                production_method = pm_oil-fired_plant
+            }
+        }
+        else_if = {
+            limit = {
+                not = { is_production_method_active = { building_type = building_power_plant production_method = pm_oil-fired_plant } }
+                can_activate_production_method = {
+                    building_type = building_power_plant
+                    production_method = pm_coal-fired_plant
+                }
+            }
+            activate_production_method = {
+                building_type = building_power_plant
+                production_method = pm_coal-fired_plant
+            }
+        }
+    }
+}
+
+auto_power_plant_expand_manager = {
+    ordered_scope_state = {
+        limit = {
+            sg:electricity.state_goods_pricier > 0.25
+            can_construct_building = building_power_plant
+            cnm_state_can_building_power_plant = yes
+        }
+        order_by = sg:electricity.state_goods_pricier
+        max = 1
+        check_range_bounds = no
+        start_building_construction = building_power_plant
+    }
+}
+
+auto_construction_sector_pm_manager = {
+    every_scope_state = {
+        limit = {
+            has_active_building = building_construction_sector
+        }
+        if = {
+            limit = {
+                can_activate_production_method = {
+                    building_type = building_construction_sector
+                    production_method = pm_wooden_buildings
+                }
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings
+            }
+            activate_production_method = {
+                building_type = building_construction_sector
+                production_method = pm_wooden_buildings
+            }
+        }
+        else_if = {
+            limit = {
+                can_activate_production_method = {
+                    building_type = building_construction_sector
+                    production_method = pm_iron_frame_buildings
+                }
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings
+            }
+            activate_production_method = {
+                building_type = building_construction_sector
+                production_method = pm_iron_frame_buildings
+            }
+        }
+        else_if = {
+            limit = {
+                can_activate_production_method = {
+                    building_type = building_construction_sector
+                    production_method = pm_steel_frame_buildings
+                }
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings
+            }
+            activate_production_method = {
+                building_type = building_construction_sector
+                production_method = pm_steel_frame_buildings
+            }
+        }
+        else_if = {
+            limit = {
+                can_activate_production_method = {
+                    building_type = building_construction_sector
+                    production_method = pm_arc_welded_buildings
+                }
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_wooden_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_iron_frame_buildings
+                b:building_construction_sector.building_construction_sector_unit_profit_pm_arc_welded_buildings >= b:building_construction_sector.building_construction_sector_unit_profit_pm_steel_frame_buildings
+            }
+            activate_production_method = {
+                building_type = building_construction_sector
+                production_method = pm_arc_welded_buildings
+            }
+        }
+    }
+}

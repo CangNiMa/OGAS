@@ -1,0 +1,32 @@
+# Victoria3 building PM 黑名单
+# 本文件与 main.py 同目录。更新游戏时只需覆盖 buildings/goods/production_methods/production_method_groups 四个数据文件夹，
+# 黑名单不会被覆盖。
+# 格式：三个小节 [goods] / [files] / [buildings]，每行一条，# 开头为注释。
+
+# 屏蔽的物资名（会同时从输出表的列里移除）
+[goods]
+gold
+
+# 屏蔽的文件名（不含扩展名；对 buildings / production_methods / production_method_groups 三个目录都生效）
+[files]
+05_military
+08_monuments
+10_canals
+12_subsistence
+14_companies
+15_special
+00_dummy
+
+# 屏蔽的建筑名
+[buildings]
+building_gold_field
+building_gold_mine
+building_university
+building_skyscraper
+building_trade_center
+building_manor_house
+building_financial_district
+building_arms_industry
+building_artillery_foundry
+building_munition_plant
+building_port

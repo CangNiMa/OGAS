@@ -1,6 +1,583 @@
 ﻿PM_balance = {
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_distillery != 0
+            has_active_building = building_food_industry
+            b:building_food_industry.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_food_industry
+                production_method = pm_disabled_distillery
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_pot_stills
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_pot_stills
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction > b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_patent_stills
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_patent_stills
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction > b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_food_industry
+            production_method = pm_disabled_distillery
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_distillery != 0
+            has_active_building = building_food_industry
+            b:building_food_industry.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_food_industry
+                production_method = pm_pot_stills
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_disabled_distillery
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_disabled_distillery
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_patent_stills
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_patent_stills
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_food_industry
+            production_method = pm_pot_stills
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_distillery != 0
+            has_active_building = building_food_industry
+            b:building_food_industry.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_food_industry
+                production_method = pm_patent_stills
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_disabled_distillery
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_disabled_distillery
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_food_industry
+                            production_method = pm_pot_stills
+                        }
+                        is_production_method_active = {
+                            building_type = building_food_industry
+                            production_method = pm_pot_stills
+                        }
+                    }
+                }
+                b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_food_industry
+            production_method = pm_patent_stills
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill != 0
+            has_active_building = building_textile_mill
+            b:building_textile_mill.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_no_luxury_clothes
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_craftsman_sewing
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_craftsman_sewing
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_elastics
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_elastics
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_no_luxury_clothes
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill != 0
+            has_active_building = building_textile_mill
+            b:building_textile_mill.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_craftsman_sewing
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_no_luxury_clothes
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_no_luxury_clothes
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_elastics
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_elastics
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_craftsman_sewing
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill != 0
+            has_active_building = building_textile_mill
+            b:building_textile_mill.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_elastics
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_no_luxury_clothes
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_no_luxury_clothes
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_textile_mill
+                            production_method = pm_craftsman_sewing
+                        }
+                        is_production_method_active = {
+                            building_type = building_textile_mill
+                            production_method = pm_craftsman_sewing
+                        }
+                    }
+                }
+                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_elastics
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory != 0
+            has_active_building = building_furniture_manufactory
+            b:building_furniture_manufactory.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_no_luxuries
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_luxury_furniture
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_luxury_furniture
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_precision_tools
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_precision_tools
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_no_luxuries
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory != 0
+            has_active_building = building_furniture_manufactory
+            b:building_furniture_manufactory.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_luxury_furniture
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_no_luxuries
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_no_luxuries
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_precision_tools
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_precision_tools
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_luxury_furniture
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory != 0
+            has_active_building = building_furniture_manufactory
+            b:building_furniture_manufactory.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_precision_tools
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_no_luxuries
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_no_luxuries
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_luxury_furniture
+                        }
+                        is_production_method_active = {
+                            building_type = building_furniture_manufactory
+                            production_method = pm_luxury_furniture
+                        }
+                    }
+                }
+                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_precision_tools
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks != 0
+            has_active_building = building_glassworks
+            b:building_glassworks.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_glassworks
+                production_method = pm_disabled_ceramics
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_ceramics
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_ceramics
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_bone_china
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_bone_china
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_glassworks
+            production_method = pm_disabled_ceramics
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks != 0
+            has_active_building = building_glassworks
+            b:building_glassworks.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_glassworks
+                production_method = pm_ceramics
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_disabled_ceramics
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_disabled_ceramics
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_bone_china
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_bone_china
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_glassworks
+            production_method = pm_ceramics
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks != 0
+            has_active_building = building_glassworks
+            b:building_glassworks.occupancy > 0.01
+            can_activate_production_method = {
+                building_type = building_glassworks
+                production_method = pm_bone_china
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_disabled_ceramics
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_disabled_ceramics
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_glassworks
+                            production_method = pm_ceramics
+                        }
+                        is_production_method_active = {
+                            building_type = building_glassworks
+                            production_method = pm_ceramics
+                        }
+                    }
+                }
+                b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction_weighted
+            }
+        }
+        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_glassworks
+            production_method = pm_bone_china
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk != 0
             has_active_building = building_synthetics_plant
             b:building_synthetics_plant.occupancy > 0.01
             can_activate_production_method = {
@@ -33,6 +610,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk != 0
             has_active_building = building_synthetics_plant
             b:building_synthetics_plant.occupancy > 0.01
             can_activate_production_method = {
@@ -65,70 +643,73 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_automotive_industry_pmg_automobile_production != 0
             has_active_building = building_automotive_industry
             b:building_automotive_industry.occupancy > 0.01
             can_activate_production_method = {
                 building_type = building_automotive_industry
-                production_method = pm_no_aeroplane_production
+                production_method = pm_automobile_production
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
                             building_type = building_automotive_industry
-                            production_method = pm_aeroplane_production
+                            production_method = pm_mass_automobile_production
                         }
                         is_production_method_active = {
                             building_type = building_automotive_industry
-                            production_method = pm_aeroplane_production
+                            production_method = pm_mass_automobile_production
                         }
                     }
                 }
-                b:building_automotive_industry.pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction > b:building_automotive_industry.pmg_aeroplanes_pm_aeroplane_production_profit_prediction_weighted
+                b:building_automotive_industry.pmg_automobile_production_pm_automobile_production_profit_prediction > b:building_automotive_industry.pmg_automobile_production_pm_mass_automobile_production_profit_prediction_weighted
             }
         }
-        order_by = b:building_automotive_industry.pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction
+        order_by = b:building_automotive_industry.pmg_automobile_production_pm_automobile_production_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
             building_type = building_automotive_industry
-            production_method = pm_no_aeroplane_production
+            production_method = pm_automobile_production
         }
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_automotive_industry_pmg_automobile_production != 0
             has_active_building = building_automotive_industry
             b:building_automotive_industry.occupancy > 0.01
             can_activate_production_method = {
                 building_type = building_automotive_industry
-                production_method = pm_aeroplane_production
+                production_method = pm_mass_automobile_production
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
                             building_type = building_automotive_industry
-                            production_method = pm_no_aeroplane_production
+                            production_method = pm_automobile_production
                         }
                         is_production_method_active = {
                             building_type = building_automotive_industry
-                            production_method = pm_no_aeroplane_production
+                            production_method = pm_automobile_production
                         }
                     }
                 }
-                b:building_automotive_industry.pmg_aeroplanes_pm_aeroplane_production_profit_prediction > b:building_automotive_industry.pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction_weighted
+                b:building_automotive_industry.pmg_automobile_production_pm_mass_automobile_production_profit_prediction > b:building_automotive_industry.pmg_automobile_production_pm_automobile_production_profit_prediction_weighted
             }
         }
-        order_by = b:building_automotive_industry.pmg_aeroplanes_pm_aeroplane_production_profit_prediction
+        order_by = b:building_automotive_industry.pmg_automobile_production_pm_mass_automobile_production_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
             building_type = building_automotive_industry
-            production_method = pm_aeroplane_production
+            production_method = pm_mass_automobile_production
         }
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_automotive_industry_pmg_tanks != 0
             has_active_building = building_automotive_industry
             b:building_automotive_industry.occupancy > 0.01
             can_activate_production_method = {
@@ -161,6 +742,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_automotive_industry_pmg_tanks != 0
             has_active_building = building_automotive_industry
             b:building_automotive_industry.occupancy > 0.01
             can_activate_production_method = {
@@ -193,6 +775,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_electrics_industry_pmg_radios_category != 0
             has_active_building = building_electrics_industry
             b:building_electrics_industry.occupancy > 0.01
             can_activate_production_method = {
@@ -225,6 +808,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_electrics_industry_pmg_radios_category != 0
             has_active_building = building_electrics_industry
             b:building_electrics_industry.occupancy > 0.01
             can_activate_production_method = {
@@ -257,6 +841,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -319,6 +904,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -381,6 +967,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -443,6 +1030,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -505,6 +1093,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -552,6 +1141,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -599,6 +1189,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -646,6 +1237,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm != 0
             has_active_building = building_rice_farm
             b:building_rice_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -678,6 +1270,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm != 0
             has_active_building = building_rice_farm
             b:building_rice_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -710,6 +1303,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm != 0
             has_active_building = building_maize_farm
             b:building_maize_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -742,6 +1336,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm != 0
             has_active_building = building_maize_farm
             b:building_maize_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -774,6 +1369,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm != 0
             has_active_building = building_millet_farm
             b:building_millet_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -806,6 +1402,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm != 0
             has_active_building = building_millet_farm
             b:building_millet_farm.occupancy > 0.01
             can_activate_production_method = {
@@ -838,570 +1435,403 @@
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_food_industry
-            b:building_food_industry.occupancy > 0.01
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch != 0
+            has_active_building = building_livestock_ranch
+            b:building_livestock_ranch.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_food_industry
-                production_method = pm_disabled_distillery
+                building_type = building_livestock_ranch
+                production_method = pm_open_air_stockyards
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_pot_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_pot_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction > b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_patent_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_patent_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction > b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                        is_production_method_active = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                    }
+                }
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted
             }
         }
-        order_by = b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction
+        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_food_industry
-            production_method = pm_disabled_distillery
+            building_type = building_livestock_ranch
+            production_method = pm_open_air_stockyards
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_food_industry
-            b:building_food_industry.occupancy > 0.01
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch != 0
+            has_active_building = building_livestock_ranch
+            b:building_livestock_ranch.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_food_industry
-                production_method = pm_pot_stills
+                building_type = building_livestock_ranch
+                production_method = pm_butchering_tools
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_disabled_distillery
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_disabled_distillery
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_patent_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_patent_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                        is_production_method_active = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                    }
+                }
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted
             }
         }
-        order_by = b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction
+        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_food_industry
-            production_method = pm_pot_stills
+            building_type = building_livestock_ranch
+            production_method = pm_butchering_tools
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_food_industry
-            b:building_food_industry.occupancy > 0.01
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch != 0
+            has_active_building = building_livestock_ranch
+            b:building_livestock_ranch.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_food_industry
-                production_method = pm_patent_stills
+                building_type = building_livestock_ranch
+                production_method = pm_slaughterhouses
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_disabled_distillery
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_disabled_distillery
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_disabled_distillery_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_food_industry
-                            production_method = pm_pot_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                         is_production_method_active = {
-                            building_type = building_food_industry
-                            production_method = pm_pot_stills
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                     }
                 }
-                b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction > b:building_food_industry.pmg_distillery_pm_pot_stills_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                        is_production_method_active = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_mechanized_slaughtering
+                        }
+                    }
+                }
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted
             }
         }
-        order_by = b:building_food_industry.pmg_distillery_pm_patent_stills_profit_prediction
+        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_food_industry
-            production_method = pm_patent_stills
+            building_type = building_livestock_ranch
+            production_method = pm_slaughterhouses
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_textile_mill
-            b:building_textile_mill.occupancy > 0.01
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch != 0
+            has_active_building = building_livestock_ranch
+            b:building_livestock_ranch.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_textile_mill
-                production_method = pm_no_luxury_clothes
+                building_type = building_livestock_ranch
+                production_method = pm_mechanized_slaughtering
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_craftsman_sewing
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_craftsman_sewing
+                            building_type = building_livestock_ranch
+                            production_method = pm_open_air_stockyards
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_elastics
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_elastics
+                            building_type = building_livestock_ranch
+                            production_method = pm_butchering_tools
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction_weighted
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted
+            }
+            trigger_if = {
+                limit = {
+                    or = {
+                        can_activate_production_method = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
+                        }
+                        is_production_method_active = {
+                            building_type = building_livestock_ranch
+                            production_method = pm_slaughterhouses
+                        }
+                    }
+                }
+                b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted
             }
         }
-        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction
+        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_textile_mill
-            production_method = pm_no_luxury_clothes
+            building_type = building_livestock_ranch
+            production_method = pm_mechanized_slaughtering
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_textile_mill
-            b:building_textile_mill.occupancy > 0.01
+            owner.var:pm_tolerance_building_urban_center_pmg_public_transport != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_textile_mill
-                production_method = pm_craftsman_sewing
+                building_type = building_urban_center
+                production_method = pm_no_public_transport
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_no_luxury_clothes
+                            building_type = building_urban_center
+                            production_method = pm_public_trams
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_no_luxury_clothes
+                            building_type = building_urban_center
+                            production_method = pm_public_trams
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_no_public_transport_profit_prediction > b:building_urban_center.pmg_public_transport_pm_public_trams_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_elastics
+                            building_type = building_urban_center
+                            production_method = pm_public_motor_carriages
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_elastics
+                            building_type = building_urban_center
+                            production_method = pm_public_motor_carriages
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_no_public_transport_profit_prediction > b:building_urban_center.pmg_public_transport_pm_public_motor_carriages_profit_prediction_weighted
             }
         }
-        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction
+        order_by = b:building_urban_center.pmg_public_transport_pm_no_public_transport_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_textile_mill
-            production_method = pm_craftsman_sewing
+            building_type = building_urban_center
+            production_method = pm_no_public_transport
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_textile_mill
-            b:building_textile_mill.occupancy > 0.01
+            owner.var:pm_tolerance_building_urban_center_pmg_public_transport != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_textile_mill
-                production_method = pm_elastics
+                building_type = building_urban_center
+                production_method = pm_public_trams
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_no_luxury_clothes
+                            building_type = building_urban_center
+                            production_method = pm_no_public_transport
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_no_luxury_clothes
+                            building_type = building_urban_center
+                            production_method = pm_no_public_transport
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_public_trams_profit_prediction > b:building_urban_center.pmg_public_transport_pm_no_public_transport_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_textile_mill
-                            production_method = pm_craftsman_sewing
+                            building_type = building_urban_center
+                            production_method = pm_public_motor_carriages
                         }
                         is_production_method_active = {
-                            building_type = building_textile_mill
-                            production_method = pm_craftsman_sewing
+                            building_type = building_urban_center
+                            production_method = pm_public_motor_carriages
                         }
                     }
                 }
-                b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction > b:building_textile_mill.pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_public_trams_profit_prediction > b:building_urban_center.pmg_public_transport_pm_public_motor_carriages_profit_prediction_weighted
             }
         }
-        order_by = b:building_textile_mill.pmg_luxury_building_textile_mill_pm_elastics_profit_prediction
+        order_by = b:building_urban_center.pmg_public_transport_pm_public_trams_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_textile_mill
-            production_method = pm_elastics
+            building_type = building_urban_center
+            production_method = pm_public_trams
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_furniture_manufactory
-            b:building_furniture_manufactory.occupancy > 0.01
+            owner.var:pm_tolerance_building_urban_center_pmg_public_transport != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
             can_activate_production_method = {
-                building_type = building_furniture_manufactory
-                production_method = pm_no_luxuries
+                building_type = building_urban_center
+                production_method = pm_public_motor_carriages
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_luxury_furniture
+                            building_type = building_urban_center
+                            production_method = pm_no_public_transport
                         }
                         is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_luxury_furniture
+                            building_type = building_urban_center
+                            production_method = pm_no_public_transport
                         }
                     }
                 }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_public_motor_carriages_profit_prediction > b:building_urban_center.pmg_public_transport_pm_no_public_transport_profit_prediction_weighted
             }
             trigger_if = {
                 limit = {
                     or = {
                         can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_precision_tools
+                            building_type = building_urban_center
+                            production_method = pm_public_trams
                         }
                         is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_precision_tools
+                            building_type = building_urban_center
+                            production_method = pm_public_trams
                         }
                     }
                 }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction_weighted
+                b:building_urban_center.pmg_public_transport_pm_public_motor_carriages_profit_prediction > b:building_urban_center.pmg_public_transport_pm_public_trams_profit_prediction_weighted
             }
         }
-        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction
+        order_by = b:building_urban_center.pmg_public_transport_pm_public_motor_carriages_profit_prediction
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_furniture_manufactory
-            production_method = pm_no_luxuries
+            building_type = building_urban_center
+            production_method = pm_public_motor_carriages
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_furniture_manufactory
-            b:building_furniture_manufactory.occupancy > 0.01
-            can_activate_production_method = {
-                building_type = building_furniture_manufactory
-                production_method = pm_luxury_furniture
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_no_luxuries
-                        }
-                        is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_no_luxuries
-                        }
-                    }
-                }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction_weighted
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_precision_tools
-                        }
-                        is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_precision_tools
-                        }
-                    }
-                }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction_weighted
-            }
-        }
-        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_furniture_manufactory
-            production_method = pm_luxury_furniture
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_furniture_manufactory
-            b:building_furniture_manufactory.occupancy > 0.01
-            can_activate_production_method = {
-                building_type = building_furniture_manufactory
-                production_method = pm_precision_tools
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_no_luxuries
-                        }
-                        is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_no_luxuries
-                        }
-                    }
-                }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction_weighted
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_luxury_furniture
-                        }
-                        is_production_method_active = {
-                            building_type = building_furniture_manufactory
-                            production_method = pm_luxury_furniture
-                        }
-                    }
-                }
-                b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction > b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction_weighted
-            }
-        }
-        order_by = b:building_furniture_manufactory.pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_furniture_manufactory
-            production_method = pm_precision_tools
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_glassworks
-            b:building_glassworks.occupancy > 0.01
-            can_activate_production_method = {
-                building_type = building_glassworks
-                production_method = pm_disabled_ceramics
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_ceramics
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_ceramics
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction_weighted
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_bone_china
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_bone_china
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction_weighted
-            }
-        }
-        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_glassworks
-            production_method = pm_disabled_ceramics
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_glassworks
-            b:building_glassworks.occupancy > 0.01
-            can_activate_production_method = {
-                building_type = building_glassworks
-                production_method = pm_ceramics
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_disabled_ceramics
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_disabled_ceramics
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction_weighted
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_bone_china
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_bone_china
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction_weighted
-            }
-        }
-        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_glassworks
-            production_method = pm_ceramics
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_glassworks
-            b:building_glassworks.occupancy > 0.01
-            can_activate_production_method = {
-                building_type = building_glassworks
-                production_method = pm_bone_china
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_disabled_ceramics
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_disabled_ceramics
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction_weighted
-            }
-            trigger_if = {
-                limit = {
-                    or = {
-                        can_activate_production_method = {
-                            building_type = building_glassworks
-                            production_method = pm_ceramics
-                        }
-                        is_production_method_active = {
-                            building_type = building_glassworks
-                            production_method = pm_ceramics
-                        }
-                    }
-                }
-                b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction > b:building_glassworks.pmg_luxury_building_glassworks_pm_ceramics_profit_prediction_weighted
-            }
-        }
-        order_by = b:building_glassworks.pmg_luxury_building_glassworks_pm_bone_china_profit_prediction
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_glassworks
-            production_method = pm_bone_china
-        }
-    }
-    ordered_scope_state = {
-        limit = {
+            owner.var:pm_tolerance_building_logging_camp_pmg_hardwood != 0
             has_active_building = building_logging_camp
             b:building_logging_camp.occupancy > 0.01
             can_activate_production_method = {
@@ -1449,6 +1879,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_logging_camp_pmg_hardwood != 0
             has_active_building = building_logging_camp
             b:building_logging_camp.occupancy > 0.01
             can_activate_production_method = {
@@ -1496,6 +1927,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_logging_camp_pmg_hardwood != 0
             has_active_building = building_logging_camp
             b:building_logging_camp.occupancy > 0.01
             can_activate_production_method = {
@@ -1543,6 +1975,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_railway_pmg_passenger_trains != 0
             has_active_building = building_railway
             b:building_railway.occupancy > 0.01
             can_activate_production_method = {
@@ -1590,6 +2023,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_railway_pmg_passenger_trains != 0
             has_active_building = building_railway
             b:building_railway.occupancy > 0.01
             can_activate_production_method = {
@@ -1637,6 +2071,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_railway_pmg_passenger_trains != 0
             has_active_building = building_railway
             b:building_railway.occupancy > 0.01
             can_activate_production_method = {

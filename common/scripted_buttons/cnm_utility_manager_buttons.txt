@@ -1,0 +1,213 @@
+﻿
+active_auto_railway_pm_manager = {
+	name = "active_auto_railway_pm_manager"
+	desc = "active_auto_railway_pm_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
+
+	effect = {
+		if = {
+			limit = {
+				root.var:cnm_auto_railway_pm_manager = 0
+			}
+			set_variable = {
+				name = cnm_auto_railway_pm_manager
+				value = 1
+			}
+		}
+		else_if = {
+			limit = {
+				root.var:cnm_auto_railway_pm_manager = 1
+			}
+			set_variable = {
+				name = cnm_auto_railway_pm_manager
+				value = 0
+			}
+		}
+	}
+}
+active_auto_railway_expand_manager = {
+	name = "active_auto_railway_expand_manager"
+	desc = "active_auto_railway_expand_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
+
+	effect = {
+		if = {
+			limit = {
+				root.var:cnm_auto_railway_expand_manager = 0
+			}
+			set_variable = {
+				name = cnm_auto_railway_expand_manager
+				value = 1
+			}
+		}
+		else_if = {
+			limit = {
+				root.var:cnm_auto_railway_expand_manager = 1
+			}
+			set_variable = {
+				name = cnm_auto_railway_expand_manager
+				value = 0
+			}
+		}
+	}
+}
+
+active_auto_power_plant_pm_manager = {
+    name = "active_auto_power_plant_pm_manager"
+    desc = "active_auto_power_plant_pm_manager_desc"
+    ai_chance = {
+    	value = 0
+    }
+    possible = {
+    	is_player = yes
+    }
+    effect = {
+        if = {
+            limit = {
+                root.var:cnm_auto_power_plant_pm_manager = 0
+            }
+            set_variable = {
+                name = cnm_auto_power_plant_pm_manager
+                value = 1
+            }
+        }
+        else_if = {
+            limit = {
+                root.var:cnm_auto_power_plant_pm_manager = 1
+            }
+            set_variable = {
+                name = cnm_auto_power_plant_pm_manager
+                value = 0
+            }
+        }
+    }
+}
+active_auto_power_plant_expand_manager = {
+    name = "active_auto_power_plant_expand_manager"
+    desc = "active_auto_power_plant_expand_manager_desc"
+    ai_chance = {
+    	value = 0
+    }
+    possible = {
+    	is_player = yes
+    }
+    effect = {
+        if = {
+            limit = {
+                root.var:cnm_auto_power_plant_expand_manager = 0
+            }
+            set_variable = {
+                name = cnm_auto_power_plant_expand_manager
+                value = 1
+            }
+        }
+        else_if = {
+            limit = {
+                root.var:cnm_auto_power_plant_expand_manager = 1
+            }
+            set_variable = {
+                name = cnm_auto_power_plant_expand_manager
+                value = 0
+            }
+        }
+    }
+}
+
+active_auto_construction_sector_pm_manager = {
+    name = "active_auto_construction_sector_pm_manager"
+    desc = "active_auto_construction_sector_pm_manager_desc"
+    ai_chance = {
+    	value = 0
+    }
+    possible = {
+    	is_player = yes
+    }
+    effect = {
+        if = {
+            limit = {
+                root.var:cnm_auto_construction_sector_pm_manager = 0
+            }
+            set_variable = {
+                name = cnm_auto_construction_sector_pm_manager
+                value = 1
+            }
+        }
+        else_if = {
+            limit = {
+                root.var:cnm_auto_construction_sector_pm_manager = 1
+            }
+            set_variable = {
+                name = cnm_auto_construction_sector_pm_manager
+                value = 0
+            }
+        }
+    }
+}
+active_auto_construction_sector_manager = {
+	name = "active_auto_construction_sector_manager"
+	desc = "active_auto_construction_sector_manager_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
+
+	effect = {
+		if = {
+			limit = {
+				root.var:cnm_auto_construction_sector_manager = 0
+			}
+			set_variable = {
+				name = cnm_auto_construction_sector_manager
+				value = 1
+			}
+		}
+		else_if = {
+			limit = {
+				root.var:cnm_auto_construction_sector_manager = 1
+			}
+			set_variable = {
+				name = cnm_auto_construction_sector_manager
+				value = 0
+			}
+		}
+	}
+}
+add_best_construction_sector = {
+	name = "add_best_construction_sector"
+	desc = "add_best_construction_sector_desc"
+	ai_chance = {
+		value = 0
+	}
+	possible = {
+		is_player = yes
+	}
+
+	effect = {
+		if = {
+			limit = {
+				any_scope_state = {
+					#20260110添加，不做全局建造部门预测，只做升级了
+					has_active_building = building_construction_sector
+					cnm_state_can_building_construction_sector = yes
+					cnm_base_state_can_build_rule = yes
+				}
+			}
+			cnm_find_best_building_construction_sector = yes
+		}
+		else = {
+			post_notification = OGAS_construct_fail_notification
+		}
+	}
+}

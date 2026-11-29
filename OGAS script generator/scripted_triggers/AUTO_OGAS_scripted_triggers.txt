@@ -201,10 +201,10 @@
     }
     trigger_if = {
         limit = { 
-            root.var:cnm_auto_construct_building_gold_mine <= 0
+            root.var:cnm_auto_construct_building_copper_mine <= 0
         }
         not = {
-            is_building_type = building_gold_mine
+            is_building_type = building_copper_mine
         }
     }
     trigger_if = {
@@ -327,14 +327,6 @@
             is_building_type = building_oil_rig
         }
     }
-    trigger_if = {
-        limit = { 
-            root.var:cnm_auto_construct_building_railway <= 0
-        }
-        not = {
-            is_building_type = building_railway
-        }
-    }
 }
 
 OGAS_possible_building = {
@@ -364,7 +356,7 @@ OGAS_possible_building = {
         is_building_type = building_iron_mine
         is_building_type = building_lead_mine
         is_building_type = building_sulfur_mine
-        is_building_type = building_gold_mine
+        is_building_type = building_copper_mine
         is_building_type = building_coffee_plantation
         is_building_type = building_cotton_plantation
         is_building_type = building_dye_plantation
@@ -380,6 +372,5 @@ OGAS_possible_building = {
         is_building_type = building_fishing_wharf
         is_building_type = building_whaling_station
         is_building_type = building_oil_rig
-        is_building_type = building_railway
     }
 }

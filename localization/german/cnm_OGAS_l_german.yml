@@ -34,7 +34,7 @@ cnm_Reset_decision_desc: "For players who do not see JE after updates, this meth
 
 OGAS_rest_version_notification_group: "OGAS version update"
 notification_OGAS_rest_version_notification_name: "OGAS version update!"
-notification_OGAS_rest_version_notification_desc: "Your OGAS has new version setting! OGAS setting has been set to default."
+notification_OGAS_rest_version_notification_desc: "OGAS has new version! OGAS setting has been set to default. Update: New unified management log for railway/power plant/construction sector;\nmodder: Automation adapter major update, compatible with railway/power plant/construction sector and optimized building data filter."
 notification_OGAS_rest_version_notification_tooltip: "$notification_OGAS_rest_version_notification_name$\n$notification_OGAS_rest_version_notification_desc$"
 
 OGAS_construct_fail_notification_group: "OGAS$concept_alert_settings_alert$"

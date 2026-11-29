@@ -1,4 +1,4 @@
-﻿OGAS_default_building_weight_manager = {
+﻿AUTO_default_building_weight_manager = {
     set_variable = {
         name = cnm_auto_construct_building_food_industry
         value = 1
@@ -100,7 +100,7 @@
         value = 1
     }
     set_variable = {
-        name = cnm_auto_construct_building_gold_mine
+        name = cnm_auto_construct_building_copper_mine
         value = 1
     }
     set_variable = {
@@ -161,18 +161,6 @@
     }
     set_variable = {
         name = cnm_auto_construct_building_oil_rig
-        value = 1
-    }
-    set_variable = {
-        name = cnm_auto_construct_building_railway
-        value = 1
-    }
-    set_variable = {
-        name = cnm_auto_construct_building_uranium_mine
-        value = 1
-    }
-    set_variable = {
-        name = cnm_auto_construct_building_airport
         value = 1
     }
 }

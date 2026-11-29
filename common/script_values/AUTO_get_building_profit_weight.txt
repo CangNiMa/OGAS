@@ -151,9 +151,9 @@
     }
     if = {
         limit = {
-            is_building_type = building_gold_mine
+            is_building_type = building_copper_mine
         }
-        value = owner.var:cnm_auto_construct_building_gold_mine
+        value = owner.var:cnm_auto_construct_building_copper_mine
     }
     if = {
         limit = {
@@ -244,11 +244,5 @@
             is_building_type = building_oil_rig
         }
         value = owner.var:cnm_auto_construct_building_oil_rig
-    }
-    if = {
-        limit = {
-            is_building_type = building_railway
-        }
-        value = owner.var:cnm_auto_construct_building_railway
     }
 }

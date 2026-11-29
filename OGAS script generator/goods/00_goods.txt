@@ -311,6 +311,15 @@ lead = {
 	traded_quantity = 5 # 200
 }
 
+copper = {
+	texture = "gfx/interface/icons/goods_icons/copper.dds"
+	cost = 40
+	category = industrial
+
+	prestige_factor = 3
+	traded_quantity = 5 # 200
+}
+
 hardwood = {
 	texture = "gfx/interface/icons/goods_icons/hardwood.dds"
 	cost = 40
@@ -574,15 +583,6 @@ luxury_furniture = {
 	prestige_factor = 8
 	convoy_cost_multiplier = 0.5
 	traded_quantity = 4 # 240
-}
-
-gold = {
-	texture = "gfx/interface/icons/goods_icons/gold.dds"
-	cost = 100
-	category = luxury
-	tradeable = no
-	fixed_price = yes
-	prestige_factor = 5
 }
 
 fine_art = {

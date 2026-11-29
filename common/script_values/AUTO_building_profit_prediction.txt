@@ -39,7 +39,7 @@
 
 pmg_base_building_food_industry_pm_bakery_profit_prediction_weighted = {
     value = pmg_base_building_food_industry_pm_bakery_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry
 }
 
 pmg_base_building_food_industry_pm_sweeteners_profit_prediction = {
@@ -100,7 +100,7 @@ pmg_base_building_food_industry_pm_sweeteners_profit_prediction = {
 
 pmg_base_building_food_industry_pm_sweeteners_profit_prediction_weighted = {
     value = pmg_base_building_food_industry_pm_sweeteners_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry
 }
 
 pmg_base_building_food_industry_pm_baking_powder_profit_prediction = {
@@ -161,7 +161,7 @@ pmg_base_building_food_industry_pm_baking_powder_profit_prediction = {
 
 pmg_base_building_food_industry_pm_baking_powder_profit_prediction_weighted = {
     value = pmg_base_building_food_industry_pm_baking_powder_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry
 }
 
 pmg_canning_pm_disabled_canning_profit_prediction = {
@@ -171,7 +171,7 @@ pmg_canning_pm_disabled_canning_profit_prediction = {
 
 pmg_canning_pm_disabled_canning_profit_prediction_weighted = {
     value = pmg_canning_pm_disabled_canning_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_canning
 }
 
 pmg_canning_pm_cannery_profit_prediction = {
@@ -249,7 +249,7 @@ pmg_canning_pm_cannery_profit_prediction = {
 
 pmg_canning_pm_cannery_profit_prediction_weighted = {
     value = pmg_canning_pm_cannery_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_canning
 }
 
 pmg_canning_pm_cannery_fish_profit_prediction = {
@@ -327,7 +327,7 @@ pmg_canning_pm_cannery_fish_profit_prediction = {
 
 pmg_canning_pm_cannery_fish_profit_prediction_weighted = {
     value = pmg_canning_pm_cannery_fish_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_canning
 }
 
 pmg_canning_pm_vacuum_canning_profit_prediction = {
@@ -439,7 +439,7 @@ pmg_canning_pm_vacuum_canning_profit_prediction = {
 
 pmg_canning_pm_vacuum_canning_profit_prediction_weighted = {
     value = pmg_canning_pm_vacuum_canning_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_canning
 }
 
 pmg_canning_pm_vacuum_canning_principle_3_profit_prediction = {
@@ -551,7 +551,7 @@ pmg_canning_pm_vacuum_canning_principle_3_profit_prediction = {
 
 pmg_canning_pm_vacuum_canning_principle_3_profit_prediction_weighted = {
     value = pmg_canning_pm_vacuum_canning_principle_3_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_canning
 }
 
 pmg_distillery_pm_disabled_distillery_profit_prediction = {
@@ -561,7 +561,7 @@ pmg_distillery_pm_disabled_distillery_profit_prediction = {
 
 pmg_distillery_pm_disabled_distillery_profit_prediction_weighted = {
     value = pmg_distillery_pm_disabled_distillery_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_distillery
 }
 
 pmg_distillery_pm_pot_stills_profit_prediction = {
@@ -582,6 +582,40 @@ pmg_distillery_pm_pot_stills_profit_prediction = {
         save_temporary_value_as = market_groceries_consumption_prediction
         value = groceries_price_prediction
         multiply = scope:pm_pot_stills_groceries_prediction
+    }
+    add = {
+        value = pm_pot_stills_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_pot_stills_copper_prediction
+        value = state_copper_production_if_no_pmg_distillery
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_distillery
+        subtract = scope:pm_pot_stills_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_distillery
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_distillery
+        subtract = scope:pm_pot_stills_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_pot_stills_copper_prediction
+    }
+    add = {
+        value = pm_pot_stills_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_pot_stills_glass_prediction
+        value = state_glass_production_if_no_pmg_distillery
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_distillery
+        subtract = scope:pm_pot_stills_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_distillery
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_distillery
+        subtract = scope:pm_pot_stills_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_pot_stills_glass_prediction
     }
     add = {
         value = pm_pot_stills_liquor
@@ -622,7 +656,7 @@ pmg_distillery_pm_pot_stills_profit_prediction = {
 
 pmg_distillery_pm_pot_stills_profit_prediction_weighted = {
     value = pmg_distillery_pm_pot_stills_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_distillery
 }
 
 pmg_distillery_pm_patent_stills_profit_prediction = {
@@ -643,6 +677,23 @@ pmg_distillery_pm_patent_stills_profit_prediction = {
         save_temporary_value_as = market_groceries_consumption_prediction
         value = groceries_price_prediction
         multiply = scope:pm_patent_stills_groceries_prediction
+    }
+    add = {
+        value = pm_patent_stills_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_patent_stills_copper_prediction
+        value = state_copper_production_if_no_pmg_distillery
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_distillery
+        subtract = scope:pm_patent_stills_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_distillery
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_distillery
+        subtract = scope:pm_patent_stills_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_patent_stills_copper_prediction
     }
     add = {
         value = pm_patent_stills_glass
@@ -700,7 +751,7 @@ pmg_distillery_pm_patent_stills_profit_prediction = {
 
 pmg_distillery_pm_patent_stills_profit_prediction_weighted = {
     value = pmg_distillery_pm_patent_stills_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_food_industry_pmg_distillery
 }
 
 pmg_base_building_textile_mill_pm_handsewn_clothes_profit_prediction = {
@@ -744,7 +795,7 @@ pmg_base_building_textile_mill_pm_handsewn_clothes_profit_prediction = {
 
 pmg_base_building_textile_mill_pm_handsewn_clothes_profit_prediction_weighted = {
     value = pmg_base_building_textile_mill_pm_handsewn_clothes_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
 }
 
 pmg_base_building_textile_mill_pm_dye_workshops_profit_prediction = {
@@ -805,7 +856,7 @@ pmg_base_building_textile_mill_pm_dye_workshops_profit_prediction = {
 
 pmg_base_building_textile_mill_pm_dye_workshops_profit_prediction_weighted = {
     value = pmg_base_building_textile_mill_pm_dye_workshops_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
 }
 
 pmg_base_building_textile_mill_pm_sewing_machines_profit_prediction = {
@@ -883,7 +934,7 @@ pmg_base_building_textile_mill_pm_sewing_machines_profit_prediction = {
 
 pmg_base_building_textile_mill_pm_sewing_machines_profit_prediction_weighted = {
     value = pmg_base_building_textile_mill_pm_sewing_machines_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
 }
 
 pmg_base_building_textile_mill_pm_electric_sewing_machines_profit_prediction = {
@@ -957,6 +1008,23 @@ pmg_base_building_textile_mill_pm_electric_sewing_machines_profit_prediction = {
         multiply = scope:pm_electric_sewing_machines_dye_prediction
     }
     add = {
+        value = pm_electric_sewing_machines_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_electric_sewing_machines_copper_prediction
+        value = state_copper_production_if_no_pmg_base_building_textile_mill
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_base_building_textile_mill
+        subtract = scope:pm_electric_sewing_machines_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_base_building_textile_mill
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_base_building_textile_mill
+        subtract = scope:pm_electric_sewing_machines_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_electric_sewing_machines_copper_prediction
+    }
+    add = {
         value = pm_electric_sewing_machines_tools
         multiply = building_work_efficiency
         save_temporary_value_as = pm_electric_sewing_machines_tools_prediction
@@ -978,7 +1046,7 @@ pmg_base_building_textile_mill_pm_electric_sewing_machines_profit_prediction = {
 
 pmg_base_building_textile_mill_pm_electric_sewing_machines_profit_prediction_weighted = {
     value = pmg_base_building_textile_mill_pm_electric_sewing_machines_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
 }
 
 pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction = {
@@ -988,7 +1056,7 @@ pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction = {
 
 pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction_weighted = {
     value = pmg_luxury_building_textile_mill_pm_no_luxury_clothes_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
 }
 
 pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction = {
@@ -1066,7 +1134,7 @@ pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction = {
 
 pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction_weighted = {
     value = pmg_luxury_building_textile_mill_pm_craftsman_sewing_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
 }
 
 pmg_luxury_building_textile_mill_pm_elastics_profit_prediction = {
@@ -1161,7 +1229,7 @@ pmg_luxury_building_textile_mill_pm_elastics_profit_prediction = {
 
 pmg_luxury_building_textile_mill_pm_elastics_profit_prediction_weighted = {
     value = pmg_luxury_building_textile_mill_pm_elastics_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
 }
 
 pmg_base_building_furniture_manufactory_pm_handcrafted_furniture_profit_prediction = {
@@ -1222,7 +1290,7 @@ pmg_base_building_furniture_manufactory_pm_handcrafted_furniture_profit_predicti
 
 pmg_base_building_furniture_manufactory_pm_handcrafted_furniture_profit_prediction_weighted = {
     value = pmg_base_building_furniture_manufactory_pm_handcrafted_furniture_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
 }
 
 pmg_base_building_furniture_manufactory_pm_lathe_profit_prediction = {
@@ -1300,7 +1368,7 @@ pmg_base_building_furniture_manufactory_pm_lathe_profit_prediction = {
 
 pmg_base_building_furniture_manufactory_pm_lathe_profit_prediction_weighted = {
     value = pmg_base_building_furniture_manufactory_pm_lathe_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
 }
 
 pmg_base_building_furniture_manufactory_pm_mechanized_workshops_profit_prediction = {
@@ -1378,7 +1446,7 @@ pmg_base_building_furniture_manufactory_pm_mechanized_workshops_profit_predictio
 
 pmg_base_building_furniture_manufactory_pm_mechanized_workshops_profit_prediction_weighted = {
     value = pmg_base_building_furniture_manufactory_pm_mechanized_workshops_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
 }
 
 pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction = {
@@ -1388,7 +1456,7 @@ pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction = {
 
 pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction_weighted = {
     value = pmg_luxury_building_furniture_manufactory_pm_no_luxuries_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
 }
 
 pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction = {
@@ -1466,7 +1534,7 @@ pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction 
 
 pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction_weighted = {
     value = pmg_luxury_building_furniture_manufactory_pm_luxury_furniture_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
 }
 
 pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction = {
@@ -1561,7 +1629,7 @@ pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction =
 
 pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction_weighted = {
     value = pmg_luxury_building_furniture_manufactory_pm_precision_tools_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
 }
 
 pmg_base_building_glassworks_pm_forest_glass_profit_prediction = {
@@ -1605,7 +1673,7 @@ pmg_base_building_glassworks_pm_forest_glass_profit_prediction = {
 
 pmg_base_building_glassworks_pm_forest_glass_profit_prediction_weighted = {
     value = pmg_base_building_glassworks_pm_forest_glass_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks
 }
 
 pmg_base_building_glassworks_pm_leaded_glass_profit_prediction = {
@@ -1666,7 +1734,7 @@ pmg_base_building_glassworks_pm_leaded_glass_profit_prediction = {
 
 pmg_base_building_glassworks_pm_leaded_glass_profit_prediction_weighted = {
     value = pmg_base_building_glassworks_pm_leaded_glass_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks
 }
 
 pmg_base_building_glassworks_pm_crystal_glass_profit_prediction = {
@@ -1710,7 +1778,7 @@ pmg_base_building_glassworks_pm_crystal_glass_profit_prediction = {
 
 pmg_base_building_glassworks_pm_crystal_glass_profit_prediction_weighted = {
     value = pmg_base_building_glassworks_pm_crystal_glass_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks
 }
 
 pmg_base_building_glassworks_pm_houseware_plastics_profit_prediction = {
@@ -1771,7 +1839,7 @@ pmg_base_building_glassworks_pm_houseware_plastics_profit_prediction = {
 
 pmg_base_building_glassworks_pm_houseware_plastics_profit_prediction_weighted = {
     value = pmg_base_building_glassworks_pm_houseware_plastics_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks
 }
 
 pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction = {
@@ -1781,7 +1849,7 @@ pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction = {
 
 pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction_weighted = {
     value = pmg_luxury_building_glassworks_pm_disabled_ceramics_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
 }
 
 pmg_luxury_building_glassworks_pm_ceramics_profit_prediction = {
@@ -1842,7 +1910,7 @@ pmg_luxury_building_glassworks_pm_ceramics_profit_prediction = {
 
 pmg_luxury_building_glassworks_pm_ceramics_profit_prediction_weighted = {
     value = pmg_luxury_building_glassworks_pm_ceramics_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
 }
 
 pmg_luxury_building_glassworks_pm_bone_china_profit_prediction = {
@@ -1903,7 +1971,7 @@ pmg_luxury_building_glassworks_pm_bone_china_profit_prediction = {
 
 pmg_luxury_building_glassworks_pm_bone_china_profit_prediction_weighted = {
     value = pmg_luxury_building_glassworks_pm_bone_china_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
 }
 
 pmg_base_building_tooling_workshop_pm_crude_tools_profit_prediction = {
@@ -1947,7 +2015,7 @@ pmg_base_building_tooling_workshop_pm_crude_tools_profit_prediction = {
 
 pmg_base_building_tooling_workshop_pm_crude_tools_profit_prediction_weighted = {
     value = pmg_base_building_tooling_workshop_pm_crude_tools_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
 }
 
 pmg_base_building_tooling_workshop_pm_pig_iron_profit_prediction = {
@@ -2008,7 +2076,7 @@ pmg_base_building_tooling_workshop_pm_pig_iron_profit_prediction = {
 
 pmg_base_building_tooling_workshop_pm_pig_iron_profit_prediction_weighted = {
     value = pmg_base_building_tooling_workshop_pm_pig_iron_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
 }
 
 pmg_base_building_tooling_workshop_pm_steel_profit_prediction = {
@@ -2069,7 +2137,7 @@ pmg_base_building_tooling_workshop_pm_steel_profit_prediction = {
 
 pmg_base_building_tooling_workshop_pm_steel_profit_prediction_weighted = {
     value = pmg_base_building_tooling_workshop_pm_steel_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
 }
 
 pmg_base_building_tooling_workshop_pm_rubber_grips_profit_prediction = {
@@ -2130,7 +2198,7 @@ pmg_base_building_tooling_workshop_pm_rubber_grips_profit_prediction = {
 
 pmg_base_building_tooling_workshop_pm_rubber_grips_profit_prediction_weighted = {
     value = pmg_base_building_tooling_workshop_pm_rubber_grips_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
 }
 
 pmg_base_building_paper_mill_pm_pulp_pressing_profit_prediction = {
@@ -2174,7 +2242,7 @@ pmg_base_building_paper_mill_pm_pulp_pressing_profit_prediction = {
 
 pmg_base_building_paper_mill_pm_pulp_pressing_profit_prediction_weighted = {
     value = pmg_base_building_paper_mill_pm_pulp_pressing_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
 }
 
 pmg_base_building_paper_mill_pm_sulfite_pulping_profit_prediction = {
@@ -2235,7 +2303,7 @@ pmg_base_building_paper_mill_pm_sulfite_pulping_profit_prediction = {
 
 pmg_base_building_paper_mill_pm_sulfite_pulping_profit_prediction_weighted = {
     value = pmg_base_building_paper_mill_pm_sulfite_pulping_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
 }
 
 pmg_base_building_paper_mill_pm_bleached_paper_profit_prediction = {
@@ -2313,7 +2381,7 @@ pmg_base_building_paper_mill_pm_bleached_paper_profit_prediction = {
 
 pmg_base_building_paper_mill_pm_bleached_paper_profit_prediction_weighted = {
     value = pmg_base_building_paper_mill_pm_bleached_paper_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
 }
 
 pmg_fertilizer_production_pm_artificial_fertilizers_profit_prediction = {
@@ -2374,7 +2442,7 @@ pmg_fertilizer_production_pm_artificial_fertilizers_profit_prediction = {
 
 pmg_fertilizer_production_pm_artificial_fertilizers_profit_prediction_weighted = {
     value = pmg_fertilizer_production_pm_artificial_fertilizers_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production
 }
 
 pmg_fertilizer_production_pm_improved_fertilizer_profit_prediction = {
@@ -2435,7 +2503,7 @@ pmg_fertilizer_production_pm_improved_fertilizer_profit_prediction = {
 
 pmg_fertilizer_production_pm_improved_fertilizer_profit_prediction_weighted = {
     value = pmg_fertilizer_production_pm_improved_fertilizer_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production
 }
 
 pmg_fertilizer_production_pm_nitrogen_fixation_profit_prediction = {
@@ -2513,7 +2581,7 @@ pmg_fertilizer_production_pm_nitrogen_fixation_profit_prediction = {
 
 pmg_fertilizer_production_pm_nitrogen_fixation_profit_prediction_weighted = {
     value = pmg_fertilizer_production_pm_nitrogen_fixation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production
 }
 
 pmg_explosives_building_chemical_plant_pm_leblanc_process_profit_prediction = {
@@ -2574,7 +2642,7 @@ pmg_explosives_building_chemical_plant_pm_leblanc_process_profit_prediction = {
 
 pmg_explosives_building_chemical_plant_pm_leblanc_process_profit_prediction_weighted = {
     value = pmg_explosives_building_chemical_plant_pm_leblanc_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
 }
 
 pmg_explosives_building_chemical_plant_pm_ammonia-soda_process_profit_prediction = {
@@ -2652,7 +2720,7 @@ pmg_explosives_building_chemical_plant_pm_ammonia-soda_process_profit_prediction
 
 pmg_explosives_building_chemical_plant_pm_ammonia-soda_process_profit_prediction_weighted = {
     value = pmg_explosives_building_chemical_plant_pm_ammonia-soda_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
 }
 
 pmg_explosives_building_chemical_plant_pm_vacuum_evaporation_profit_prediction = {
@@ -2730,7 +2798,7 @@ pmg_explosives_building_chemical_plant_pm_vacuum_evaporation_profit_prediction =
 
 pmg_explosives_building_chemical_plant_pm_vacuum_evaporation_profit_prediction_weighted = {
     value = pmg_explosives_building_chemical_plant_pm_vacuum_evaporation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
 }
 
 pmg_explosives_building_chemical_plant_pm_brine_electrolysis_profit_prediction = {
@@ -2825,7 +2893,68 @@ pmg_explosives_building_chemical_plant_pm_brine_electrolysis_profit_prediction =
 
 pmg_explosives_building_chemical_plant_pm_brine_electrolysis_profit_prediction_weighted = {
     value = pmg_explosives_building_chemical_plant_pm_brine_electrolysis_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+}
+
+pmg_synthetic_dyes_pm_dye_production_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_dye_production_dye
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_dye_production_dye_prediction
+        value = state_dye_production_if_no_pmg_synthetic_dyes
+        add = scope:pm_dye_production_dye_prediction
+        save_temporary_value_as = state_dye_production_prediction
+        value = state_dye_consumption_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = state_dye_consumption_prediction
+        value = market_dye_production_if_no_pmg_synthetic_dyes
+        add = scope:pm_dye_production_dye_prediction
+        save_temporary_value_as = market_dye_production_prediction
+        value = market_dye_consumption_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = market_dye_consumption_prediction
+        value = dye_price_prediction
+        multiply = scope:pm_dye_production_dye_prediction
+    }
+    add = {
+        value = pm_dye_production_sulfur
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_dye_production_sulfur_prediction
+        value = state_sulfur_production_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = state_sulfur_production_prediction
+        value = state_sulfur_consumption_if_no_pmg_synthetic_dyes
+        subtract = scope:pm_dye_production_sulfur_prediction
+        save_temporary_value_as = state_sulfur_consumption_prediction
+        value = market_sulfur_production_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = market_sulfur_production_prediction
+        value = market_sulfur_consumption_if_no_pmg_synthetic_dyes
+        subtract = scope:pm_dye_production_sulfur_prediction
+        save_temporary_value_as = market_sulfur_consumption_prediction
+        value = sulfur_price_prediction
+        multiply = scope:pm_dye_production_sulfur_prediction
+    }
+    add = {
+        value = pm_dye_production_fertilizer
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_dye_production_fertilizer_prediction
+        value = state_fertilizer_production_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = state_fertilizer_production_prediction
+        value = state_fertilizer_consumption_if_no_pmg_synthetic_dyes
+        subtract = scope:pm_dye_production_fertilizer_prediction
+        save_temporary_value_as = state_fertilizer_consumption_prediction
+        value = market_fertilizer_production_if_no_pmg_synthetic_dyes
+        save_temporary_value_as = market_fertilizer_production_prediction
+        value = market_fertilizer_consumption_if_no_pmg_synthetic_dyes
+        subtract = scope:pm_dye_production_fertilizer_prediction
+        save_temporary_value_as = market_fertilizer_consumption_prediction
+        value = fertilizer_price_prediction
+        multiply = scope:pm_dye_production_fertilizer_prediction
+    }
+    divide = level
+}
+
+pmg_synthetic_dyes_pm_dye_production_profit_prediction_weighted = {
+    value = pmg_synthetic_dyes_pm_dye_production_profit_prediction
+    multiply = owner.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
 }
 
 pmg_synthetic_silk_pm_no_artificial_fibers_profit_prediction = {
@@ -2835,7 +2964,7 @@ pmg_synthetic_silk_pm_no_artificial_fibers_profit_prediction = {
 
 pmg_synthetic_silk_pm_no_artificial_fibers_profit_prediction_weighted = {
     value = pmg_synthetic_silk_pm_no_artificial_fibers_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
 }
 
 pmg_synthetic_silk_pm_rayon_profit_prediction = {
@@ -2896,7 +3025,7 @@ pmg_synthetic_silk_pm_rayon_profit_prediction = {
 
 pmg_synthetic_silk_pm_rayon_profit_prediction_weighted = {
     value = pmg_synthetic_silk_pm_rayon_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
 }
 
 pmg_steelmaking_process_pm_blister_steel_process_profit_prediction = {
@@ -2957,7 +3086,7 @@ pmg_steelmaking_process_pm_blister_steel_process_profit_prediction = {
 
 pmg_steelmaking_process_pm_blister_steel_process_profit_prediction_weighted = {
     value = pmg_steelmaking_process_pm_blister_steel_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process
 }
 
 pmg_steelmaking_process_pm_bessemer_process_profit_prediction = {
@@ -3018,7 +3147,7 @@ pmg_steelmaking_process_pm_bessemer_process_profit_prediction = {
 
 pmg_steelmaking_process_pm_bessemer_process_profit_prediction_weighted = {
     value = pmg_steelmaking_process_pm_bessemer_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process
 }
 
 pmg_steelmaking_process_pm_open_hearth_process_profit_prediction = {
@@ -3079,7 +3208,7 @@ pmg_steelmaking_process_pm_open_hearth_process_profit_prediction = {
 
 pmg_steelmaking_process_pm_open_hearth_process_profit_prediction_weighted = {
     value = pmg_steelmaking_process_pm_open_hearth_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process
 }
 
 pmg_steelmaking_process_pm_electric_arc_process_profit_prediction = {
@@ -3157,7 +3286,7 @@ pmg_steelmaking_process_pm_electric_arc_process_profit_prediction = {
 
 pmg_steelmaking_process_pm_electric_arc_process_profit_prediction_weighted = {
     value = pmg_steelmaking_process_pm_electric_arc_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process
 }
 
 pmg_base_building_motor_industry_pm_steam_engines_profit_prediction = {
@@ -3201,7 +3330,7 @@ pmg_base_building_motor_industry_pm_steam_engines_profit_prediction = {
 
 pmg_base_building_motor_industry_pm_steam_engines_profit_prediction_weighted = {
     value = pmg_base_building_motor_industry_pm_steam_engines_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
 }
 
 pmg_base_building_motor_industry_pm_electric_engines_profit_prediction = {
@@ -3222,6 +3351,23 @@ pmg_base_building_motor_industry_pm_electric_engines_profit_prediction = {
         save_temporary_value_as = market_electricity_consumption_prediction
         value = electricity_price_prediction
         multiply = scope:pm_electric_engines_electricity_prediction
+    }
+    add = {
+        value = pm_electric_engines_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_electric_engines_copper_prediction
+        value = state_copper_production_if_no_pmg_base_building_motor_industry
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_base_building_motor_industry
+        subtract = scope:pm_electric_engines_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_base_building_motor_industry
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_base_building_motor_industry
+        subtract = scope:pm_electric_engines_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_electric_engines_copper_prediction
     }
     add = {
         value = pm_electric_engines_engines
@@ -3262,7 +3408,7 @@ pmg_base_building_motor_industry_pm_electric_engines_profit_prediction = {
 
 pmg_base_building_motor_industry_pm_electric_engines_profit_prediction_weighted = {
     value = pmg_base_building_motor_industry_pm_electric_engines_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
 }
 
 pmg_base_building_motor_industry_pm_diesel_engines_profit_prediction = {
@@ -3323,7 +3469,7 @@ pmg_base_building_motor_industry_pm_diesel_engines_profit_prediction = {
 
 pmg_base_building_motor_industry_pm_diesel_engines_profit_prediction_weighted = {
     value = pmg_base_building_motor_industry_pm_diesel_engines_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
 }
 
 pmg_base_building_shipyard_pm_basic_shipbuilding_profit_prediction = {
@@ -3384,7 +3530,7 @@ pmg_base_building_shipyard_pm_basic_shipbuilding_profit_prediction = {
 
 pmg_base_building_shipyard_pm_basic_shipbuilding_profit_prediction_weighted = {
     value = pmg_base_building_shipyard_pm_basic_shipbuilding_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard
 }
 
 pmg_base_building_shipyard_pm_complex_shipbuilding_profit_prediction = {
@@ -3479,7 +3625,7 @@ pmg_base_building_shipyard_pm_complex_shipbuilding_profit_prediction = {
 
 pmg_base_building_shipyard_pm_complex_shipbuilding_profit_prediction_weighted = {
     value = pmg_base_building_shipyard_pm_complex_shipbuilding_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard
 }
 
 pmg_base_building_shipyard_pm_metal_shipbuilding_profit_prediction = {
@@ -3557,7 +3703,7 @@ pmg_base_building_shipyard_pm_metal_shipbuilding_profit_prediction = {
 
 pmg_base_building_shipyard_pm_metal_shipbuilding_profit_prediction_weighted = {
     value = pmg_base_building_shipyard_pm_metal_shipbuilding_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard
 }
 
 pmg_base_building_shipyard_pm_arc_welding_shipbuilding_profit_prediction = {
@@ -3635,7 +3781,7 @@ pmg_base_building_shipyard_pm_arc_welding_shipbuilding_profit_prediction = {
 
 pmg_base_building_shipyard_pm_arc_welding_shipbuilding_profit_prediction_weighted = {
     value = pmg_base_building_shipyard_pm_arc_welding_shipbuilding_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard
 }
 
 pmg_automobile_production_pm_automobile_production_profit_prediction = {
@@ -3713,7 +3859,7 @@ pmg_automobile_production_pm_automobile_production_profit_prediction = {
 
 pmg_automobile_production_pm_automobile_production_profit_prediction_weighted = {
     value = pmg_automobile_production_pm_automobile_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_automobile_production
 }
 
 pmg_automobile_production_pm_mass_automobile_production_profit_prediction = {
@@ -3791,7 +3937,7 @@ pmg_automobile_production_pm_mass_automobile_production_profit_prediction = {
 
 pmg_automobile_production_pm_mass_automobile_production_profit_prediction_weighted = {
     value = pmg_automobile_production_pm_mass_automobile_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_automobile_production
 }
 
 pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction = {
@@ -3801,7 +3947,7 @@ pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction = {
 
 pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction_weighted = {
     value = pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes
 }
 
 pmg_aeroplanes_pm_aeroplane_production_profit_prediction = {
@@ -3879,7 +4025,7 @@ pmg_aeroplanes_pm_aeroplane_production_profit_prediction = {
 
 pmg_aeroplanes_pm_aeroplane_production_profit_prediction_weighted = {
     value = pmg_aeroplanes_pm_aeroplane_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes
 }
 
 pmg_tanks_pm_no_tank_production_profit_prediction = {
@@ -3889,7 +4035,7 @@ pmg_tanks_pm_no_tank_production_profit_prediction = {
 
 pmg_tanks_pm_no_tank_production_profit_prediction_weighted = {
     value = pmg_tanks_pm_no_tank_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_tanks
 }
 
 pmg_tanks_pm_tank_production_profit_prediction = {
@@ -3950,7 +4096,102 @@ pmg_tanks_pm_tank_production_profit_prediction = {
 
 pmg_tanks_pm_tank_production_profit_prediction_weighted = {
     value = pmg_tanks_pm_tank_production_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_automotive_industry_pmg_tanks
+}
+
+pmg_telephones_category_pm_telephones_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_telephones_iron
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_telephones_iron_prediction
+        value = state_iron_production_if_no_pmg_telephones_category
+        save_temporary_value_as = state_iron_production_prediction
+        value = state_iron_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_iron_prediction
+        save_temporary_value_as = state_iron_consumption_prediction
+        value = market_iron_production_if_no_pmg_telephones_category
+        save_temporary_value_as = market_iron_production_prediction
+        value = market_iron_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_iron_prediction
+        save_temporary_value_as = market_iron_consumption_prediction
+        value = iron_price_prediction
+        multiply = scope:pm_telephones_iron_prediction
+    }
+    add = {
+        value = pm_telephones_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_telephones_copper_prediction
+        value = state_copper_production_if_no_pmg_telephones_category
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_telephones_category
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_telephones_copper_prediction
+    }
+    add = {
+        value = pm_telephones_rubber
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_telephones_rubber_prediction
+        value = state_rubber_production_if_no_pmg_telephones_category
+        save_temporary_value_as = state_rubber_production_prediction
+        value = state_rubber_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_rubber_prediction
+        save_temporary_value_as = state_rubber_consumption_prediction
+        value = market_rubber_production_if_no_pmg_telephones_category
+        save_temporary_value_as = market_rubber_production_prediction
+        value = market_rubber_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_rubber_prediction
+        save_temporary_value_as = market_rubber_consumption_prediction
+        value = rubber_price_prediction
+        multiply = scope:pm_telephones_rubber_prediction
+    }
+    add = {
+        value = pm_telephones_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_telephones_tools_prediction
+        value = state_tools_production_if_no_pmg_telephones_category
+        save_temporary_value_as = state_tools_production_prediction
+        value = state_tools_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_tools_prediction
+        save_temporary_value_as = state_tools_consumption_prediction
+        value = market_tools_production_if_no_pmg_telephones_category
+        save_temporary_value_as = market_tools_production_prediction
+        value = market_tools_consumption_if_no_pmg_telephones_category
+        subtract = scope:pm_telephones_tools_prediction
+        save_temporary_value_as = market_tools_consumption_prediction
+        value = tools_price_prediction
+        multiply = scope:pm_telephones_tools_prediction
+    }
+    add = {
+        value = pm_telephones_telephones
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_telephones_telephones_prediction
+        value = state_telephones_production_if_no_pmg_telephones_category
+        add = scope:pm_telephones_telephones_prediction
+        save_temporary_value_as = state_telephones_production_prediction
+        value = state_telephones_consumption_if_no_pmg_telephones_category
+        save_temporary_value_as = state_telephones_consumption_prediction
+        value = market_telephones_production_if_no_pmg_telephones_category
+        add = scope:pm_telephones_telephones_prediction
+        save_temporary_value_as = market_telephones_production_prediction
+        value = market_telephones_consumption_if_no_pmg_telephones_category
+        save_temporary_value_as = market_telephones_consumption_prediction
+        value = telephones_price_prediction
+        multiply = scope:pm_telephones_telephones_prediction
+    }
+    divide = level
+}
+
+pmg_telephones_category_pm_telephones_profit_prediction_weighted = {
+    value = pmg_telephones_category_pm_telephones_profit_prediction
+    multiply = owner.var:pm_tolerance_building_electrics_industry_pmg_telephones_category
 }
 
 pmg_radios_category_pm_no_radios_profit_prediction = {
@@ -3960,7 +4201,7 @@ pmg_radios_category_pm_no_radios_profit_prediction = {
 
 pmg_radios_category_pm_no_radios_profit_prediction_weighted = {
     value = pmg_radios_category_pm_no_radios_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_electrics_industry_pmg_radios_category
 }
 
 pmg_radios_category_pm_radios_profit_prediction = {
@@ -4021,7 +4262,7 @@ pmg_radios_category_pm_radios_profit_prediction = {
 
 pmg_radios_category_pm_radios_profit_prediction_weighted = {
     value = pmg_radios_category_pm_radios_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_electrics_industry_pmg_radios_category
 }
 
 pmg_base_building_rye_farm_pm_simple_farming_profit_prediction = {
@@ -4048,7 +4289,7 @@ pmg_base_building_rye_farm_pm_simple_farming_profit_prediction = {
 
 pmg_base_building_rye_farm_pm_simple_farming_profit_prediction_weighted = {
     value = pmg_base_building_rye_farm_pm_simple_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
 }
 
 pmg_base_building_rye_farm_pm_soil_enriching_farming_profit_prediction = {
@@ -4092,7 +4333,7 @@ pmg_base_building_rye_farm_pm_soil_enriching_farming_profit_prediction = {
 
 pmg_base_building_rye_farm_pm_soil_enriching_farming_profit_prediction_weighted = {
     value = pmg_base_building_rye_farm_pm_soil_enriching_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
 }
 
 pmg_base_building_rye_farm_pm_fertilization_profit_prediction = {
@@ -4136,7 +4377,7 @@ pmg_base_building_rye_farm_pm_fertilization_profit_prediction = {
 
 pmg_base_building_rye_farm_pm_fertilization_profit_prediction_weighted = {
     value = pmg_base_building_rye_farm_pm_fertilization_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
 }
 
 pmg_base_building_rye_farm_pm_chemical_fertilizer_profit_prediction = {
@@ -4180,7 +4421,7 @@ pmg_base_building_rye_farm_pm_chemical_fertilizer_profit_prediction = {
 
 pmg_base_building_rye_farm_pm_chemical_fertilizer_profit_prediction_weighted = {
     value = pmg_base_building_rye_farm_pm_chemical_fertilizer_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
 }
 
 pmg_secondary_building_rye_farm_pm_no_secondary_profit_prediction = {
@@ -4190,7 +4431,7 @@ pmg_secondary_building_rye_farm_pm_no_secondary_profit_prediction = {
 
 pmg_secondary_building_rye_farm_pm_no_secondary_profit_prediction_weighted = {
     value = pmg_secondary_building_rye_farm_pm_no_secondary_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
 }
 
 pmg_secondary_building_rye_farm_pm_potatoes_profit_prediction = {
@@ -4234,7 +4475,7 @@ pmg_secondary_building_rye_farm_pm_potatoes_profit_prediction = {
 
 pmg_secondary_building_rye_farm_pm_potatoes_profit_prediction_weighted = {
     value = pmg_secondary_building_rye_farm_pm_potatoes_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
 }
 
 pmg_secondary_building_rye_farm_pm_apple_orchards_profit_prediction = {
@@ -4295,7 +4536,7 @@ pmg_secondary_building_rye_farm_pm_apple_orchards_profit_prediction = {
 
 pmg_secondary_building_rye_farm_pm_apple_orchards_profit_prediction_weighted = {
     value = pmg_secondary_building_rye_farm_pm_apple_orchards_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
 }
 
 pmg_secondary_building_rye_farm_pm_sugar_beets_profit_prediction = {
@@ -4339,7 +4580,7 @@ pmg_secondary_building_rye_farm_pm_sugar_beets_profit_prediction = {
 
 pmg_secondary_building_rye_farm_pm_sugar_beets_profit_prediction_weighted = {
     value = pmg_secondary_building_rye_farm_pm_sugar_beets_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
 }
 
 pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction = {
@@ -4366,7 +4607,51 @@ pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction = {
 
 pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction_weighted = {
     value = pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+}
+
+pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_herring_meal_farming_grain
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_herring_meal_farming_grain_prediction
+        value = state_grain_production_if_no_pmg_base_building_wheat_farm
+        add = scope:pm_herring_meal_farming_grain_prediction
+        save_temporary_value_as = state_grain_production_prediction
+        value = state_grain_consumption_if_no_pmg_base_building_wheat_farm
+        save_temporary_value_as = state_grain_consumption_prediction
+        value = market_grain_production_if_no_pmg_base_building_wheat_farm
+        add = scope:pm_herring_meal_farming_grain_prediction
+        save_temporary_value_as = market_grain_production_prediction
+        value = market_grain_consumption_if_no_pmg_base_building_wheat_farm
+        save_temporary_value_as = market_grain_consumption_prediction
+        value = grain_price_prediction
+        multiply = scope:pm_herring_meal_farming_grain_prediction
+    }
+    add = {
+        value = pm_herring_meal_farming_fish
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_herring_meal_farming_fish_prediction
+        value = state_fish_production_if_no_pmg_base_building_wheat_farm
+        save_temporary_value_as = state_fish_production_prediction
+        value = state_fish_consumption_if_no_pmg_base_building_wheat_farm
+        subtract = scope:pm_herring_meal_farming_fish_prediction
+        save_temporary_value_as = state_fish_consumption_prediction
+        value = market_fish_production_if_no_pmg_base_building_wheat_farm
+        save_temporary_value_as = market_fish_production_prediction
+        value = market_fish_consumption_if_no_pmg_base_building_wheat_farm
+        subtract = scope:pm_herring_meal_farming_fish_prediction
+        save_temporary_value_as = market_fish_consumption_prediction
+        value = fish_price_prediction
+        multiply = scope:pm_herring_meal_farming_fish_prediction
+    }
+    divide = level
+}
+
+pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction_weighted = {
+    value = pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
 }
 
 pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction = {
@@ -4410,7 +4695,7 @@ pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction = {
 
 pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction_weighted = {
     value = pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
 }
 
 pmg_base_building_wheat_farm_pm_fertilization_profit_prediction = {
@@ -4454,7 +4739,7 @@ pmg_base_building_wheat_farm_pm_fertilization_profit_prediction = {
 
 pmg_base_building_wheat_farm_pm_fertilization_profit_prediction_weighted = {
     value = pmg_base_building_wheat_farm_pm_fertilization_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
 }
 
 pmg_base_building_wheat_farm_pm_chemical_fertilizer_profit_prediction = {
@@ -4498,7 +4783,7 @@ pmg_base_building_wheat_farm_pm_chemical_fertilizer_profit_prediction = {
 
 pmg_base_building_wheat_farm_pm_chemical_fertilizer_profit_prediction_weighted = {
     value = pmg_base_building_wheat_farm_pm_chemical_fertilizer_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
 }
 
 pmg_secondary_building_wheat_farm_pm_no_secondary_profit_prediction = {
@@ -4508,7 +4793,7 @@ pmg_secondary_building_wheat_farm_pm_no_secondary_profit_prediction = {
 
 pmg_secondary_building_wheat_farm_pm_no_secondary_profit_prediction_weighted = {
     value = pmg_secondary_building_wheat_farm_pm_no_secondary_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
 }
 
 pmg_secondary_building_wheat_farm_pm_citrus_orchards_profit_prediction = {
@@ -4569,7 +4854,7 @@ pmg_secondary_building_wheat_farm_pm_citrus_orchards_profit_prediction = {
 
 pmg_secondary_building_wheat_farm_pm_citrus_orchards_profit_prediction_weighted = {
     value = pmg_secondary_building_wheat_farm_pm_citrus_orchards_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
 }
 
 pmg_secondary_building_wheat_farm_pm_sugar_beets_profit_prediction = {
@@ -4613,7 +4898,7 @@ pmg_secondary_building_wheat_farm_pm_sugar_beets_profit_prediction = {
 
 pmg_secondary_building_wheat_farm_pm_sugar_beets_profit_prediction_weighted = {
     value = pmg_secondary_building_wheat_farm_pm_sugar_beets_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
 }
 
 pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_prediction = {
@@ -4640,7 +4925,51 @@ pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_predicti
 
 pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_prediction_weighted = {
     value = pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+}
+
+pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_herring_meal_farming_building_rice_farm_grain
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_herring_meal_farming_building_rice_farm_grain_prediction
+        value = state_grain_production_if_no_pmg_base_building_rice_farm
+        add = scope:pm_herring_meal_farming_building_rice_farm_grain_prediction
+        save_temporary_value_as = state_grain_production_prediction
+        value = state_grain_consumption_if_no_pmg_base_building_rice_farm
+        save_temporary_value_as = state_grain_consumption_prediction
+        value = market_grain_production_if_no_pmg_base_building_rice_farm
+        add = scope:pm_herring_meal_farming_building_rice_farm_grain_prediction
+        save_temporary_value_as = market_grain_production_prediction
+        value = market_grain_consumption_if_no_pmg_base_building_rice_farm
+        save_temporary_value_as = market_grain_consumption_prediction
+        value = grain_price_prediction
+        multiply = scope:pm_herring_meal_farming_building_rice_farm_grain_prediction
+    }
+    add = {
+        value = pm_herring_meal_farming_building_rice_farm_fish
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_herring_meal_farming_building_rice_farm_fish_prediction
+        value = state_fish_production_if_no_pmg_base_building_rice_farm
+        save_temporary_value_as = state_fish_production_prediction
+        value = state_fish_consumption_if_no_pmg_base_building_rice_farm
+        subtract = scope:pm_herring_meal_farming_building_rice_farm_fish_prediction
+        save_temporary_value_as = state_fish_consumption_prediction
+        value = market_fish_production_if_no_pmg_base_building_rice_farm
+        save_temporary_value_as = market_fish_production_prediction
+        value = market_fish_consumption_if_no_pmg_base_building_rice_farm
+        subtract = scope:pm_herring_meal_farming_building_rice_farm_fish_prediction
+        save_temporary_value_as = market_fish_consumption_prediction
+        value = fish_price_prediction
+        multiply = scope:pm_herring_meal_farming_building_rice_farm_fish_prediction
+    }
+    divide = level
+}
+
+pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction_weighted = {
+    value = pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
 }
 
 pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction = {
@@ -4684,7 +5013,7 @@ pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_
 
 pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction_weighted = {
     value = pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
 }
 
 pmg_base_building_rice_farm_pm_fertilization_building_rice_farm_profit_prediction = {
@@ -4728,7 +5057,7 @@ pmg_base_building_rice_farm_pm_fertilization_building_rice_farm_profit_predictio
 
 pmg_base_building_rice_farm_pm_fertilization_building_rice_farm_profit_prediction_weighted = {
     value = pmg_base_building_rice_farm_pm_fertilization_building_rice_farm_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
 }
 
 pmg_base_building_rice_farm_pm_chemical_fertilizer_building_rice_farm_profit_prediction = {
@@ -4772,7 +5101,7 @@ pmg_base_building_rice_farm_pm_chemical_fertilizer_building_rice_farm_profit_pre
 
 pmg_base_building_rice_farm_pm_chemical_fertilizer_building_rice_farm_profit_prediction_weighted = {
     value = pmg_base_building_rice_farm_pm_chemical_fertilizer_building_rice_farm_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
 }
 
 pmg_secondary_building_rice_farm_pm_no_secondary_profit_prediction = {
@@ -4782,7 +5111,7 @@ pmg_secondary_building_rice_farm_pm_no_secondary_profit_prediction = {
 
 pmg_secondary_building_rice_farm_pm_no_secondary_profit_prediction_weighted = {
     value = pmg_secondary_building_rice_farm_pm_no_secondary_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
 }
 
 pmg_secondary_building_rice_farm_pm_fig_orchards_building_rice_farm_profit_prediction = {
@@ -4843,7 +5172,7 @@ pmg_secondary_building_rice_farm_pm_fig_orchards_building_rice_farm_profit_predi
 
 pmg_secondary_building_rice_farm_pm_fig_orchards_building_rice_farm_profit_prediction_weighted = {
     value = pmg_secondary_building_rice_farm_pm_fig_orchards_building_rice_farm_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
 }
 
 pmg_base_building_maize_farm_pm_simple_farming_profit_prediction = {
@@ -4870,7 +5199,7 @@ pmg_base_building_maize_farm_pm_simple_farming_profit_prediction = {
 
 pmg_base_building_maize_farm_pm_simple_farming_profit_prediction_weighted = {
     value = pmg_base_building_maize_farm_pm_simple_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
 }
 
 pmg_base_building_maize_farm_pm_soil_enriching_farming_profit_prediction = {
@@ -4914,7 +5243,7 @@ pmg_base_building_maize_farm_pm_soil_enriching_farming_profit_prediction = {
 
 pmg_base_building_maize_farm_pm_soil_enriching_farming_profit_prediction_weighted = {
     value = pmg_base_building_maize_farm_pm_soil_enriching_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
 }
 
 pmg_base_building_maize_farm_pm_fertilization_profit_prediction = {
@@ -4958,7 +5287,7 @@ pmg_base_building_maize_farm_pm_fertilization_profit_prediction = {
 
 pmg_base_building_maize_farm_pm_fertilization_profit_prediction_weighted = {
     value = pmg_base_building_maize_farm_pm_fertilization_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
 }
 
 pmg_base_building_maize_farm_pm_chemical_fertilizer_profit_prediction = {
@@ -5002,7 +5331,7 @@ pmg_base_building_maize_farm_pm_chemical_fertilizer_profit_prediction = {
 
 pmg_base_building_maize_farm_pm_chemical_fertilizer_profit_prediction_weighted = {
     value = pmg_base_building_maize_farm_pm_chemical_fertilizer_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
 }
 
 pmg_secondary_building_maize_farm_pm_no_secondary_profit_prediction = {
@@ -5012,7 +5341,7 @@ pmg_secondary_building_maize_farm_pm_no_secondary_profit_prediction = {
 
 pmg_secondary_building_maize_farm_pm_no_secondary_profit_prediction_weighted = {
     value = pmg_secondary_building_maize_farm_pm_no_secondary_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
 }
 
 pmg_secondary_building_maize_farm_pm_citrus_orchards_profit_prediction = {
@@ -5073,7 +5402,7 @@ pmg_secondary_building_maize_farm_pm_citrus_orchards_profit_prediction = {
 
 pmg_secondary_building_maize_farm_pm_citrus_orchards_profit_prediction_weighted = {
     value = pmg_secondary_building_maize_farm_pm_citrus_orchards_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
 }
 
 pmg_base_building_millet_farm_pm_simple_farming_profit_prediction = {
@@ -5100,7 +5429,7 @@ pmg_base_building_millet_farm_pm_simple_farming_profit_prediction = {
 
 pmg_base_building_millet_farm_pm_simple_farming_profit_prediction_weighted = {
     value = pmg_base_building_millet_farm_pm_simple_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
 }
 
 pmg_base_building_millet_farm_pm_soil_enriching_farming_profit_prediction = {
@@ -5144,7 +5473,7 @@ pmg_base_building_millet_farm_pm_soil_enriching_farming_profit_prediction = {
 
 pmg_base_building_millet_farm_pm_soil_enriching_farming_profit_prediction_weighted = {
     value = pmg_base_building_millet_farm_pm_soil_enriching_farming_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
 }
 
 pmg_base_building_millet_farm_pm_fertilization_profit_prediction = {
@@ -5188,7 +5517,7 @@ pmg_base_building_millet_farm_pm_fertilization_profit_prediction = {
 
 pmg_base_building_millet_farm_pm_fertilization_profit_prediction_weighted = {
     value = pmg_base_building_millet_farm_pm_fertilization_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
 }
 
 pmg_base_building_millet_farm_pm_chemical_fertilizer_profit_prediction = {
@@ -5232,7 +5561,7 @@ pmg_base_building_millet_farm_pm_chemical_fertilizer_profit_prediction = {
 
 pmg_base_building_millet_farm_pm_chemical_fertilizer_profit_prediction_weighted = {
     value = pmg_base_building_millet_farm_pm_chemical_fertilizer_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
 }
 
 pmg_secondary_building_millet_farm_pm_no_secondary_profit_prediction = {
@@ -5242,7 +5571,7 @@ pmg_secondary_building_millet_farm_pm_no_secondary_profit_prediction = {
 
 pmg_secondary_building_millet_farm_pm_no_secondary_profit_prediction_weighted = {
     value = pmg_secondary_building_millet_farm_pm_no_secondary_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
 }
 
 pmg_secondary_building_millet_farm_pm_fig_orchards_profit_prediction = {
@@ -5303,7 +5632,7 @@ pmg_secondary_building_millet_farm_pm_fig_orchards_profit_prediction = {
 
 pmg_secondary_building_millet_farm_pm_fig_orchards_profit_prediction_weighted = {
     value = pmg_secondary_building_millet_farm_pm_fig_orchards_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
 }
 
 pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction = {
@@ -5330,7 +5659,7 @@ pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction = {
 
 pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction_weighted = {
     value = pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
 }
 
 pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction = {
@@ -5374,7 +5703,7 @@ pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction = {
 
 pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted = {
     value = pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
 }
 
 pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction = {
@@ -5418,7 +5747,7 @@ pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction = {
 
 pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted = {
     value = pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
 }
 
 pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction = {
@@ -5479,7 +5808,7 @@ pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction =
 
 pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted = {
     value = pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
 }
 
 pmg_sheep_ranch_pm_simple_ranch_profit_prediction = {
@@ -5506,7 +5835,7 @@ pmg_sheep_ranch_pm_simple_ranch_profit_prediction = {
 
 pmg_sheep_ranch_pm_simple_ranch_profit_prediction_weighted = {
     value = pmg_sheep_ranch_pm_simple_ranch_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
 }
 
 pmg_sheep_ranch_pm_sheep_farms_profit_prediction = {
@@ -5567,7 +5896,7 @@ pmg_sheep_ranch_pm_sheep_farms_profit_prediction = {
 
 pmg_sheep_ranch_pm_sheep_farms_profit_prediction_weighted = {
     value = pmg_sheep_ranch_pm_sheep_farms_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
 }
 
 pmg_sheep_ranch_pm_intensive_grazing_ranch_profit_prediction = {
@@ -5628,7 +5957,7 @@ pmg_sheep_ranch_pm_intensive_grazing_ranch_profit_prediction = {
 
 pmg_sheep_ranch_pm_intensive_grazing_ranch_profit_prediction_weighted = {
     value = pmg_sheep_ranch_pm_intensive_grazing_ranch_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
 }
 
 pmg_base_building_vineyard_default_building_vineyard_profit_prediction = {
@@ -5655,7 +5984,7 @@ pmg_base_building_vineyard_default_building_vineyard_profit_prediction = {
 
 pmg_base_building_vineyard_default_building_vineyard_profit_prediction_weighted = {
     value = pmg_base_building_vineyard_default_building_vineyard_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard
 }
 
 pmg_base_building_vineyard_automatic_irrigation_building_vineyard_profit_prediction = {
@@ -5699,7 +6028,7 @@ pmg_base_building_vineyard_automatic_irrigation_building_vineyard_profit_predict
 
 pmg_base_building_vineyard_automatic_irrigation_building_vineyard_profit_prediction_weighted = {
     value = pmg_base_building_vineyard_automatic_irrigation_building_vineyard_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard
 }
 
 pmg_mining_equipment_building_coal_mine_pm_picks_and_shovels_building_coal_mine_profit_prediction = {
@@ -5743,7 +6072,7 @@ pmg_mining_equipment_building_coal_mine_pm_picks_and_shovels_building_coal_mine_
 
 pmg_mining_equipment_building_coal_mine_pm_picks_and_shovels_building_coal_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_coal_mine_pm_picks_and_shovels_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
 }
 
 pmg_mining_equipment_building_coal_mine_pm_atmospheric_engine_pump_building_coal_mine_profit_prediction = {
@@ -5787,7 +6116,7 @@ pmg_mining_equipment_building_coal_mine_pm_atmospheric_engine_pump_building_coal
 
 pmg_mining_equipment_building_coal_mine_pm_atmospheric_engine_pump_building_coal_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_coal_mine_pm_atmospheric_engine_pump_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
 }
 
 pmg_mining_equipment_building_coal_mine_pm_condensing_engine_pump_building_coal_mine_profit_prediction = {
@@ -5831,7 +6160,7 @@ pmg_mining_equipment_building_coal_mine_pm_condensing_engine_pump_building_coal_
 
 pmg_mining_equipment_building_coal_mine_pm_condensing_engine_pump_building_coal_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_coal_mine_pm_condensing_engine_pump_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
 }
 
 pmg_mining_equipment_building_coal_mine_pm_diesel_pump_building_coal_mine_profit_prediction = {
@@ -5892,7 +6221,7 @@ pmg_mining_equipment_building_coal_mine_pm_diesel_pump_building_coal_mine_profit
 
 pmg_mining_equipment_building_coal_mine_pm_diesel_pump_building_coal_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_coal_mine_pm_diesel_pump_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
 }
 
 pmg_explosives_building_coal_mine_pm_no_explosives_profit_prediction = {
@@ -5902,7 +6231,7 @@ pmg_explosives_building_coal_mine_pm_no_explosives_profit_prediction = {
 
 pmg_explosives_building_coal_mine_pm_no_explosives_profit_prediction_weighted = {
     value = pmg_explosives_building_coal_mine_pm_no_explosives_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
 }
 
 pmg_explosives_building_coal_mine_pm_nitroglycerin_building_coal_mine_profit_prediction = {
@@ -5946,7 +6275,7 @@ pmg_explosives_building_coal_mine_pm_nitroglycerin_building_coal_mine_profit_pre
 
 pmg_explosives_building_coal_mine_pm_nitroglycerin_building_coal_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_coal_mine_pm_nitroglycerin_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
 }
 
 pmg_explosives_building_coal_mine_pm_dynamite_building_coal_mine_profit_prediction = {
@@ -5990,7 +6319,7 @@ pmg_explosives_building_coal_mine_pm_dynamite_building_coal_mine_profit_predicti
 
 pmg_explosives_building_coal_mine_pm_dynamite_building_coal_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_coal_mine_pm_dynamite_building_coal_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
 }
 
 pmg_mining_equipment_building_iron_mine_pm_picks_and_shovels_building_iron_mine_profit_prediction = {
@@ -6034,7 +6363,7 @@ pmg_mining_equipment_building_iron_mine_pm_picks_and_shovels_building_iron_mine_
 
 pmg_mining_equipment_building_iron_mine_pm_picks_and_shovels_building_iron_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_iron_mine_pm_picks_and_shovels_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
 }
 
 pmg_mining_equipment_building_iron_mine_pm_atmospheric_engine_pump_building_iron_mine_profit_prediction = {
@@ -6095,7 +6424,7 @@ pmg_mining_equipment_building_iron_mine_pm_atmospheric_engine_pump_building_iron
 
 pmg_mining_equipment_building_iron_mine_pm_atmospheric_engine_pump_building_iron_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_iron_mine_pm_atmospheric_engine_pump_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
 }
 
 pmg_mining_equipment_building_iron_mine_pm_condensing_engine_pump_building_iron_mine_profit_prediction = {
@@ -6156,7 +6485,7 @@ pmg_mining_equipment_building_iron_mine_pm_condensing_engine_pump_building_iron_
 
 pmg_mining_equipment_building_iron_mine_pm_condensing_engine_pump_building_iron_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_iron_mine_pm_condensing_engine_pump_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
 }
 
 pmg_mining_equipment_building_iron_mine_pm_diesel_pump_building_iron_mine_profit_prediction = {
@@ -6217,7 +6546,7 @@ pmg_mining_equipment_building_iron_mine_pm_diesel_pump_building_iron_mine_profit
 
 pmg_mining_equipment_building_iron_mine_pm_diesel_pump_building_iron_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_iron_mine_pm_diesel_pump_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
 }
 
 pmg_explosives_building_iron_mine_pm_no_explosives_profit_prediction = {
@@ -6227,7 +6556,7 @@ pmg_explosives_building_iron_mine_pm_no_explosives_profit_prediction = {
 
 pmg_explosives_building_iron_mine_pm_no_explosives_profit_prediction_weighted = {
     value = pmg_explosives_building_iron_mine_pm_no_explosives_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
 }
 
 pmg_explosives_building_iron_mine_pm_nitroglycerin_building_iron_mine_profit_prediction = {
@@ -6271,7 +6600,7 @@ pmg_explosives_building_iron_mine_pm_nitroglycerin_building_iron_mine_profit_pre
 
 pmg_explosives_building_iron_mine_pm_nitroglycerin_building_iron_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_iron_mine_pm_nitroglycerin_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
 }
 
 pmg_explosives_building_iron_mine_pm_dynamite_building_iron_mine_profit_prediction = {
@@ -6315,7 +6644,7 @@ pmg_explosives_building_iron_mine_pm_dynamite_building_iron_mine_profit_predicti
 
 pmg_explosives_building_iron_mine_pm_dynamite_building_iron_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_iron_mine_pm_dynamite_building_iron_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
 }
 
 pmg_mining_equipment_building_lead_mine_pm_picks_and_shovels_building_lead_mine_profit_prediction = {
@@ -6359,7 +6688,7 @@ pmg_mining_equipment_building_lead_mine_pm_picks_and_shovels_building_lead_mine_
 
 pmg_mining_equipment_building_lead_mine_pm_picks_and_shovels_building_lead_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_lead_mine_pm_picks_and_shovels_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
 }
 
 pmg_mining_equipment_building_lead_mine_pm_atmospheric_engine_pump_building_lead_mine_profit_prediction = {
@@ -6420,7 +6749,7 @@ pmg_mining_equipment_building_lead_mine_pm_atmospheric_engine_pump_building_lead
 
 pmg_mining_equipment_building_lead_mine_pm_atmospheric_engine_pump_building_lead_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_lead_mine_pm_atmospheric_engine_pump_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
 }
 
 pmg_mining_equipment_building_lead_mine_pm_condensing_engine_pump_building_lead_mine_profit_prediction = {
@@ -6481,7 +6810,7 @@ pmg_mining_equipment_building_lead_mine_pm_condensing_engine_pump_building_lead_
 
 pmg_mining_equipment_building_lead_mine_pm_condensing_engine_pump_building_lead_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_lead_mine_pm_condensing_engine_pump_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
 }
 
 pmg_mining_equipment_building_lead_mine_pm_diesel_pump_building_lead_mine_profit_prediction = {
@@ -6542,7 +6871,7 @@ pmg_mining_equipment_building_lead_mine_pm_diesel_pump_building_lead_mine_profit
 
 pmg_mining_equipment_building_lead_mine_pm_diesel_pump_building_lead_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_lead_mine_pm_diesel_pump_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
 }
 
 pmg_explosives_building_lead_mine_pm_no_explosives_profit_prediction = {
@@ -6552,7 +6881,7 @@ pmg_explosives_building_lead_mine_pm_no_explosives_profit_prediction = {
 
 pmg_explosives_building_lead_mine_pm_no_explosives_profit_prediction_weighted = {
     value = pmg_explosives_building_lead_mine_pm_no_explosives_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
 }
 
 pmg_explosives_building_lead_mine_pm_nitroglycerin_building_lead_mine_profit_prediction = {
@@ -6596,7 +6925,7 @@ pmg_explosives_building_lead_mine_pm_nitroglycerin_building_lead_mine_profit_pre
 
 pmg_explosives_building_lead_mine_pm_nitroglycerin_building_lead_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_lead_mine_pm_nitroglycerin_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
 }
 
 pmg_explosives_building_lead_mine_pm_dynamite_building_lead_mine_profit_prediction = {
@@ -6640,7 +6969,7 @@ pmg_explosives_building_lead_mine_pm_dynamite_building_lead_mine_profit_predicti
 
 pmg_explosives_building_lead_mine_pm_dynamite_building_lead_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_lead_mine_pm_dynamite_building_lead_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
 }
 
 pmg_mining_equipment_building_sulfur_mine_pm_picks_and_shovels_building_sulfur_mine_profit_prediction = {
@@ -6684,7 +7013,7 @@ pmg_mining_equipment_building_sulfur_mine_pm_picks_and_shovels_building_sulfur_m
 
 pmg_mining_equipment_building_sulfur_mine_pm_picks_and_shovels_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_sulfur_mine_pm_picks_and_shovels_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
 }
 
 pmg_mining_equipment_building_sulfur_mine_pm_atmospheric_engine_pump_building_sulfur_mine_profit_prediction = {
@@ -6745,7 +7074,7 @@ pmg_mining_equipment_building_sulfur_mine_pm_atmospheric_engine_pump_building_su
 
 pmg_mining_equipment_building_sulfur_mine_pm_atmospheric_engine_pump_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_sulfur_mine_pm_atmospheric_engine_pump_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
 }
 
 pmg_mining_equipment_building_sulfur_mine_pm_condensing_engine_pump_building_sulfur_mine_profit_prediction = {
@@ -6806,7 +7135,7 @@ pmg_mining_equipment_building_sulfur_mine_pm_condensing_engine_pump_building_sul
 
 pmg_mining_equipment_building_sulfur_mine_pm_condensing_engine_pump_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_sulfur_mine_pm_condensing_engine_pump_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
 }
 
 pmg_mining_equipment_building_sulfur_mine_pm_diesel_pump_building_sulfur_mine_profit_prediction = {
@@ -6867,7 +7196,7 @@ pmg_mining_equipment_building_sulfur_mine_pm_diesel_pump_building_sulfur_mine_pr
 
 pmg_mining_equipment_building_sulfur_mine_pm_diesel_pump_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_mining_equipment_building_sulfur_mine_pm_diesel_pump_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
 }
 
 pmg_explosives_building_sulfur_mine_pm_no_explosives_profit_prediction = {
@@ -6877,7 +7206,7 @@ pmg_explosives_building_sulfur_mine_pm_no_explosives_profit_prediction = {
 
 pmg_explosives_building_sulfur_mine_pm_no_explosives_profit_prediction_weighted = {
     value = pmg_explosives_building_sulfur_mine_pm_no_explosives_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
 }
 
 pmg_explosives_building_sulfur_mine_pm_nitroglycerin_building_sulfur_mine_profit_prediction = {
@@ -6921,7 +7250,7 @@ pmg_explosives_building_sulfur_mine_pm_nitroglycerin_building_sulfur_mine_profit
 
 pmg_explosives_building_sulfur_mine_pm_nitroglycerin_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_sulfur_mine_pm_nitroglycerin_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
 }
 
 pmg_explosives_building_sulfur_mine_pm_dynamite_building_sulfur_mine_profit_prediction = {
@@ -6965,332 +7294,332 @@ pmg_explosives_building_sulfur_mine_pm_dynamite_building_sulfur_mine_profit_pred
 
 pmg_explosives_building_sulfur_mine_pm_dynamite_building_sulfur_mine_profit_prediction_weighted = {
     value = pmg_explosives_building_sulfur_mine_pm_dynamite_building_sulfur_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
 }
 
-pmg_mining_equipment_building_gold_mine_pm_picks_and_shovels_building_gold_mine_profit_prediction = {
+pmg_mining_equipment_building_copper_mine_pm_picks_and_shovels_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_picks_and_shovels_building_gold_mine_tools
+        value = pm_picks_and_shovels_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_picks_and_shovels_building_gold_mine_tools_prediction
-        value = state_tools_production_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = state_tools_production_prediction
-        value = state_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_picks_and_shovels_building_gold_mine_tools_prediction
-        save_temporary_value_as = state_tools_consumption_prediction
-        value = market_tools_production_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = market_tools_production_prediction
-        value = market_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_picks_and_shovels_building_gold_mine_tools_prediction
-        save_temporary_value_as = market_tools_consumption_prediction
-        value = tools_price_prediction
-        multiply = scope:pm_picks_and_shovels_building_gold_mine_tools_prediction
+        save_temporary_value_as = pm_picks_and_shovels_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_picks_and_shovels_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_picks_and_shovels_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_picks_and_shovels_building_copper_mine_copper_prediction
     }
     add = {
-        value = pm_picks_and_shovels_building_gold_mine_gold
+        value = pm_picks_and_shovels_building_copper_mine_tools
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_picks_and_shovels_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_picks_and_shovels_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_picks_and_shovels_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_picks_and_shovels_building_gold_mine_gold_prediction
+        save_temporary_value_as = pm_picks_and_shovels_building_copper_mine_tools_prediction
+        value = state_tools_production_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = state_tools_production_prediction
+        value = state_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_picks_and_shovels_building_copper_mine_tools_prediction
+        save_temporary_value_as = state_tools_consumption_prediction
+        value = market_tools_production_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = market_tools_production_prediction
+        value = market_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_picks_and_shovels_building_copper_mine_tools_prediction
+        save_temporary_value_as = market_tools_consumption_prediction
+        value = tools_price_prediction
+        multiply = scope:pm_picks_and_shovels_building_copper_mine_tools_prediction
     }
     divide = level
 }
 
-pmg_mining_equipment_building_gold_mine_pm_picks_and_shovels_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_mining_equipment_building_gold_mine_pm_picks_and_shovels_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_mining_equipment_building_copper_mine_pm_picks_and_shovels_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_mining_equipment_building_copper_mine_pm_picks_and_shovels_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
 }
 
-pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction = {
+pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_atmospheric_engine_pump_building_gold_mine_coal
+        value = pm_atmospheric_engine_pump_building_copper_mine_coal
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_atmospheric_engine_pump_building_gold_mine_coal_prediction
-        value = state_coal_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_atmospheric_engine_pump_building_copper_mine_coal_prediction
+        value = state_coal_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_coal_production_prediction
-        value = state_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_atmospheric_engine_pump_building_gold_mine_coal_prediction
+        value = state_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_atmospheric_engine_pump_building_copper_mine_coal_prediction
         save_temporary_value_as = state_coal_consumption_prediction
-        value = market_coal_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_coal_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_coal_production_prediction
-        value = market_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_atmospheric_engine_pump_building_gold_mine_coal_prediction
+        value = market_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_atmospheric_engine_pump_building_copper_mine_coal_prediction
         save_temporary_value_as = market_coal_consumption_prediction
         value = coal_price_prediction
-        multiply = scope:pm_atmospheric_engine_pump_building_gold_mine_coal_prediction
+        multiply = scope:pm_atmospheric_engine_pump_building_copper_mine_coal_prediction
     }
     add = {
-        value = pm_atmospheric_engine_pump_building_gold_mine_tools
+        value = pm_atmospheric_engine_pump_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_atmospheric_engine_pump_building_gold_mine_tools_prediction
-        value = state_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_atmospheric_engine_pump_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_atmospheric_engine_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_atmospheric_engine_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_atmospheric_engine_pump_building_copper_mine_copper_prediction
+    }
+    add = {
+        value = pm_atmospheric_engine_pump_building_copper_mine_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_atmospheric_engine_pump_building_copper_mine_tools_prediction
+        value = state_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_tools_production_prediction
-        value = state_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_atmospheric_engine_pump_building_gold_mine_tools_prediction
+        value = state_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_atmospheric_engine_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = state_tools_consumption_prediction
-        value = market_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_tools_production_prediction
-        value = market_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_atmospheric_engine_pump_building_gold_mine_tools_prediction
+        value = market_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_atmospheric_engine_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = market_tools_consumption_prediction
         value = tools_price_prediction
-        multiply = scope:pm_atmospheric_engine_pump_building_gold_mine_tools_prediction
-    }
-    add = {
-        value = pm_atmospheric_engine_pump_building_gold_mine_gold
-        multiply = building_work_efficiency
-        save_temporary_value_as = pm_atmospheric_engine_pump_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_atmospheric_engine_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_atmospheric_engine_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_atmospheric_engine_pump_building_gold_mine_gold_prediction
+        multiply = scope:pm_atmospheric_engine_pump_building_copper_mine_tools_prediction
     }
     divide = level
 }
 
-pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
 }
 
-pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction = {
+pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_condensing_engine_pump_building_gold_mine_coal
+        value = pm_condensing_engine_pump_building_copper_mine_coal
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_condensing_engine_pump_building_gold_mine_coal_prediction
-        value = state_coal_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_condensing_engine_pump_building_copper_mine_coal_prediction
+        value = state_coal_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_coal_production_prediction
-        value = state_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_condensing_engine_pump_building_gold_mine_coal_prediction
+        value = state_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_condensing_engine_pump_building_copper_mine_coal_prediction
         save_temporary_value_as = state_coal_consumption_prediction
-        value = market_coal_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_coal_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_coal_production_prediction
-        value = market_coal_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_condensing_engine_pump_building_gold_mine_coal_prediction
+        value = market_coal_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_condensing_engine_pump_building_copper_mine_coal_prediction
         save_temporary_value_as = market_coal_consumption_prediction
         value = coal_price_prediction
-        multiply = scope:pm_condensing_engine_pump_building_gold_mine_coal_prediction
+        multiply = scope:pm_condensing_engine_pump_building_copper_mine_coal_prediction
     }
     add = {
-        value = pm_condensing_engine_pump_building_gold_mine_tools
+        value = pm_condensing_engine_pump_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_condensing_engine_pump_building_gold_mine_tools_prediction
-        value = state_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_condensing_engine_pump_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_condensing_engine_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_condensing_engine_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_condensing_engine_pump_building_copper_mine_copper_prediction
+    }
+    add = {
+        value = pm_condensing_engine_pump_building_copper_mine_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_condensing_engine_pump_building_copper_mine_tools_prediction
+        value = state_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_tools_production_prediction
-        value = state_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_condensing_engine_pump_building_gold_mine_tools_prediction
+        value = state_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_condensing_engine_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = state_tools_consumption_prediction
-        value = market_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_tools_production_prediction
-        value = market_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_condensing_engine_pump_building_gold_mine_tools_prediction
+        value = market_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_condensing_engine_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = market_tools_consumption_prediction
         value = tools_price_prediction
-        multiply = scope:pm_condensing_engine_pump_building_gold_mine_tools_prediction
-    }
-    add = {
-        value = pm_condensing_engine_pump_building_gold_mine_gold
-        multiply = building_work_efficiency
-        save_temporary_value_as = pm_condensing_engine_pump_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_condensing_engine_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_condensing_engine_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_condensing_engine_pump_building_gold_mine_gold_prediction
+        multiply = scope:pm_condensing_engine_pump_building_copper_mine_tools_prediction
     }
     divide = level
 }
 
-pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
 }
 
-pmg_mining_equipment_building_gold_mine_pm_diesel_pump_building_gold_mine_profit_prediction = {
+pmg_mining_equipment_building_copper_mine_pm_diesel_pump_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_diesel_pump_building_gold_mine_oil
+        value = pm_diesel_pump_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_diesel_pump_building_gold_mine_oil_prediction
-        value = state_oil_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_diesel_pump_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_diesel_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_mining_equipment_building_copper_mine
+        add = scope:pm_diesel_pump_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_diesel_pump_building_copper_mine_copper_prediction
+    }
+    add = {
+        value = pm_diesel_pump_building_copper_mine_oil
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_diesel_pump_building_copper_mine_oil_prediction
+        value = state_oil_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_oil_production_prediction
-        value = state_oil_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_diesel_pump_building_gold_mine_oil_prediction
+        value = state_oil_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_diesel_pump_building_copper_mine_oil_prediction
         save_temporary_value_as = state_oil_consumption_prediction
-        value = market_oil_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_oil_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_oil_production_prediction
-        value = market_oil_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_diesel_pump_building_gold_mine_oil_prediction
+        value = market_oil_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_diesel_pump_building_copper_mine_oil_prediction
         save_temporary_value_as = market_oil_consumption_prediction
         value = oil_price_prediction
-        multiply = scope:pm_diesel_pump_building_gold_mine_oil_prediction
+        multiply = scope:pm_diesel_pump_building_copper_mine_oil_prediction
     }
     add = {
-        value = pm_diesel_pump_building_gold_mine_tools
+        value = pm_diesel_pump_building_copper_mine_tools
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_diesel_pump_building_gold_mine_tools_prediction
-        value = state_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        save_temporary_value_as = pm_diesel_pump_building_copper_mine_tools_prediction
+        value = state_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = state_tools_production_prediction
-        value = state_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_diesel_pump_building_gold_mine_tools_prediction
+        value = state_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_diesel_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = state_tools_consumption_prediction
-        value = market_tools_production_if_no_pmg_mining_equipment_building_gold_mine
+        value = market_tools_production_if_no_pmg_mining_equipment_building_copper_mine
         save_temporary_value_as = market_tools_production_prediction
-        value = market_tools_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        subtract = scope:pm_diesel_pump_building_gold_mine_tools_prediction
+        value = market_tools_consumption_if_no_pmg_mining_equipment_building_copper_mine
+        subtract = scope:pm_diesel_pump_building_copper_mine_tools_prediction
         save_temporary_value_as = market_tools_consumption_prediction
         value = tools_price_prediction
-        multiply = scope:pm_diesel_pump_building_gold_mine_tools_prediction
-    }
-    add = {
-        value = pm_diesel_pump_building_gold_mine_gold
-        multiply = building_work_efficiency
-        save_temporary_value_as = pm_diesel_pump_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_diesel_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_mining_equipment_building_gold_mine
-        add = scope:pm_diesel_pump_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_mining_equipment_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_diesel_pump_building_gold_mine_gold_prediction
+        multiply = scope:pm_diesel_pump_building_copper_mine_tools_prediction
     }
     divide = level
 }
 
-pmg_mining_equipment_building_gold_mine_pm_diesel_pump_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_mining_equipment_building_gold_mine_pm_diesel_pump_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_mining_equipment_building_copper_mine_pm_diesel_pump_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_mining_equipment_building_copper_mine_pm_diesel_pump_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
 }
 
-pmg_explosives_building_gold_mine_pm_no_explosives_profit_prediction = {
+pmg_explosives_building_copper_mine_pm_no_explosives_profit_prediction = {
     value = 0
     divide = level
 }
 
-pmg_explosives_building_gold_mine_pm_no_explosives_profit_prediction_weighted = {
-    value = pmg_explosives_building_gold_mine_pm_no_explosives_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_explosives_building_copper_mine_pm_no_explosives_profit_prediction_weighted = {
+    value = pmg_explosives_building_copper_mine_pm_no_explosives_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
 }
 
-pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction = {
+pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_nitroglycerin_building_gold_mine_explosives
+        value = pm_nitroglycerin_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_nitroglycerin_building_gold_mine_explosives_prediction
-        value = state_explosives_production_if_no_pmg_explosives_building_gold_mine
+        save_temporary_value_as = pm_nitroglycerin_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_explosives_building_copper_mine
+        add = scope:pm_nitroglycerin_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_explosives_building_copper_mine
+        add = scope:pm_nitroglycerin_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_nitroglycerin_building_copper_mine_copper_prediction
+    }
+    add = {
+        value = pm_nitroglycerin_building_copper_mine_explosives
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_nitroglycerin_building_copper_mine_explosives_prediction
+        value = state_explosives_production_if_no_pmg_explosives_building_copper_mine
         save_temporary_value_as = state_explosives_production_prediction
-        value = state_explosives_consumption_if_no_pmg_explosives_building_gold_mine
-        subtract = scope:pm_nitroglycerin_building_gold_mine_explosives_prediction
+        value = state_explosives_consumption_if_no_pmg_explosives_building_copper_mine
+        subtract = scope:pm_nitroglycerin_building_copper_mine_explosives_prediction
         save_temporary_value_as = state_explosives_consumption_prediction
-        value = market_explosives_production_if_no_pmg_explosives_building_gold_mine
+        value = market_explosives_production_if_no_pmg_explosives_building_copper_mine
         save_temporary_value_as = market_explosives_production_prediction
-        value = market_explosives_consumption_if_no_pmg_explosives_building_gold_mine
-        subtract = scope:pm_nitroglycerin_building_gold_mine_explosives_prediction
+        value = market_explosives_consumption_if_no_pmg_explosives_building_copper_mine
+        subtract = scope:pm_nitroglycerin_building_copper_mine_explosives_prediction
         save_temporary_value_as = market_explosives_consumption_prediction
         value = explosives_price_prediction
-        multiply = scope:pm_nitroglycerin_building_gold_mine_explosives_prediction
-    }
-    add = {
-        value = pm_nitroglycerin_building_gold_mine_gold
-        multiply = building_work_efficiency
-        save_temporary_value_as = pm_nitroglycerin_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_explosives_building_gold_mine
-        add = scope:pm_nitroglycerin_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_explosives_building_gold_mine
-        add = scope:pm_nitroglycerin_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_nitroglycerin_building_gold_mine_gold_prediction
+        multiply = scope:pm_nitroglycerin_building_copper_mine_explosives_prediction
     }
     divide = level
 }
 
-pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
 }
 
-pmg_explosives_building_gold_mine_pm_dynamite_building_gold_mine_profit_prediction = {
+pmg_explosives_building_copper_mine_pm_dynamite_building_copper_mine_profit_prediction = {
     value = 0
     add = {
-        value = pm_dynamite_building_gold_mine_explosives
+        value = pm_dynamite_building_copper_mine_copper
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_dynamite_building_gold_mine_explosives_prediction
-        value = state_explosives_production_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = state_explosives_production_prediction
-        value = state_explosives_consumption_if_no_pmg_explosives_building_gold_mine
-        subtract = scope:pm_dynamite_building_gold_mine_explosives_prediction
-        save_temporary_value_as = state_explosives_consumption_prediction
-        value = market_explosives_production_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = market_explosives_production_prediction
-        value = market_explosives_consumption_if_no_pmg_explosives_building_gold_mine
-        subtract = scope:pm_dynamite_building_gold_mine_explosives_prediction
-        save_temporary_value_as = market_explosives_consumption_prediction
-        value = explosives_price_prediction
-        multiply = scope:pm_dynamite_building_gold_mine_explosives_prediction
+        save_temporary_value_as = pm_dynamite_building_copper_mine_copper_prediction
+        value = state_copper_production_if_no_pmg_explosives_building_copper_mine
+        add = scope:pm_dynamite_building_copper_mine_copper_prediction
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_explosives_building_copper_mine
+        add = scope:pm_dynamite_building_copper_mine_copper_prediction
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_dynamite_building_copper_mine_copper_prediction
     }
     add = {
-        value = pm_dynamite_building_gold_mine_gold
+        value = pm_dynamite_building_copper_mine_explosives
         multiply = building_work_efficiency
-        save_temporary_value_as = pm_dynamite_building_gold_mine_gold_prediction
-        value = state_gold_production_if_no_pmg_explosives_building_gold_mine
-        add = scope:pm_dynamite_building_gold_mine_gold_prediction
-        save_temporary_value_as = state_gold_production_prediction
-        value = state_gold_consumption_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = state_gold_consumption_prediction
-        value = market_gold_production_if_no_pmg_explosives_building_gold_mine
-        add = scope:pm_dynamite_building_gold_mine_gold_prediction
-        save_temporary_value_as = market_gold_production_prediction
-        value = market_gold_consumption_if_no_pmg_explosives_building_gold_mine
-        save_temporary_value_as = market_gold_consumption_prediction
-        value = gold_price_prediction
-        multiply = scope:pm_dynamite_building_gold_mine_gold_prediction
+        save_temporary_value_as = pm_dynamite_building_copper_mine_explosives_prediction
+        value = state_explosives_production_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = state_explosives_production_prediction
+        value = state_explosives_consumption_if_no_pmg_explosives_building_copper_mine
+        subtract = scope:pm_dynamite_building_copper_mine_explosives_prediction
+        save_temporary_value_as = state_explosives_consumption_prediction
+        value = market_explosives_production_if_no_pmg_explosives_building_copper_mine
+        save_temporary_value_as = market_explosives_production_prediction
+        value = market_explosives_consumption_if_no_pmg_explosives_building_copper_mine
+        subtract = scope:pm_dynamite_building_copper_mine_explosives_prediction
+        save_temporary_value_as = market_explosives_consumption_prediction
+        value = explosives_price_prediction
+        multiply = scope:pm_dynamite_building_copper_mine_explosives_prediction
     }
     divide = level
 }
 
-pmg_explosives_building_gold_mine_pm_dynamite_building_gold_mine_profit_prediction_weighted = {
-    value = pmg_explosives_building_gold_mine_pm_dynamite_building_gold_mine_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+pmg_explosives_building_copper_mine_pm_dynamite_building_copper_mine_profit_prediction_weighted = {
+    value = pmg_explosives_building_copper_mine_pm_dynamite_building_copper_mine_profit_prediction
+    multiply = owner.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
 }
 
 pmg_base_building_coffee_plantation_coffee_plantation_dry_process_profit_prediction = {
@@ -7317,7 +7646,7 @@ pmg_base_building_coffee_plantation_coffee_plantation_dry_process_profit_predict
 
 pmg_base_building_coffee_plantation_coffee_plantation_dry_process_profit_prediction_weighted = {
     value = pmg_base_building_coffee_plantation_coffee_plantation_dry_process_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
 }
 
 pmg_base_building_coffee_plantation_coffee_plantation_wet_process_manual_profit_prediction = {
@@ -7361,7 +7690,7 @@ pmg_base_building_coffee_plantation_coffee_plantation_wet_process_manual_profit_
 
 pmg_base_building_coffee_plantation_coffee_plantation_wet_process_manual_profit_prediction_weighted = {
     value = pmg_base_building_coffee_plantation_coffee_plantation_wet_process_manual_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
 }
 
 pmg_base_building_coffee_plantation_coffee_plantation_wet_process_mechanical_profit_prediction = {
@@ -7422,7 +7751,7 @@ pmg_base_building_coffee_plantation_coffee_plantation_wet_process_mechanical_pro
 
 pmg_base_building_coffee_plantation_coffee_plantation_wet_process_mechanical_profit_prediction_weighted = {
     value = pmg_base_building_coffee_plantation_coffee_plantation_wet_process_mechanical_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
 }
 
 pmg_drying_coffee_plantation_coffee_plantation_patio_drying_profit_prediction = {
@@ -7449,7 +7778,7 @@ pmg_drying_coffee_plantation_coffee_plantation_patio_drying_profit_prediction = 
 
 pmg_drying_coffee_plantation_coffee_plantation_patio_drying_profit_prediction_weighted = {
     value = pmg_drying_coffee_plantation_coffee_plantation_patio_drying_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
 }
 
 pmg_drying_coffee_plantation_coffee_plantation_mechanical_drying_profit_prediction = {
@@ -7510,7 +7839,7 @@ pmg_drying_coffee_plantation_coffee_plantation_mechanical_drying_profit_predicti
 
 pmg_drying_coffee_plantation_coffee_plantation_mechanical_drying_profit_prediction_weighted = {
     value = pmg_drying_coffee_plantation_coffee_plantation_mechanical_drying_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
 }
 
 pmg_base_building_cotton_plantation_default_building_cotton_plantation_profit_prediction = {
@@ -7537,7 +7866,7 @@ pmg_base_building_cotton_plantation_default_building_cotton_plantation_profit_pr
 
 pmg_base_building_cotton_plantation_default_building_cotton_plantation_profit_prediction_weighted = {
     value = pmg_base_building_cotton_plantation_default_building_cotton_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
 }
 
 pmg_base_building_cotton_plantation_automatic_irrigation_building_cotton_plantation_profit_prediction = {
@@ -7581,7 +7910,7 @@ pmg_base_building_cotton_plantation_automatic_irrigation_building_cotton_plantat
 
 pmg_base_building_cotton_plantation_automatic_irrigation_building_cotton_plantation_profit_prediction_weighted = {
     value = pmg_base_building_cotton_plantation_automatic_irrigation_building_cotton_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
 }
 
 pmg_base_building_dye_plantation_default_building_dye_plantation_profit_prediction = {
@@ -7608,7 +7937,7 @@ pmg_base_building_dye_plantation_default_building_dye_plantation_profit_predicti
 
 pmg_base_building_dye_plantation_default_building_dye_plantation_profit_prediction_weighted = {
     value = pmg_base_building_dye_plantation_default_building_dye_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
 }
 
 pmg_base_building_dye_plantation_automatic_irrigation_building_dye_plantation_profit_prediction = {
@@ -7652,7 +7981,7 @@ pmg_base_building_dye_plantation_automatic_irrigation_building_dye_plantation_pr
 
 pmg_base_building_dye_plantation_automatic_irrigation_building_dye_plantation_profit_prediction_weighted = {
     value = pmg_base_building_dye_plantation_automatic_irrigation_building_dye_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
 }
 
 pmg_base_building_opium_plantation_default_building_opium_plantation_profit_prediction = {
@@ -7679,7 +8008,7 @@ pmg_base_building_opium_plantation_default_building_opium_plantation_profit_pred
 
 pmg_base_building_opium_plantation_default_building_opium_plantation_profit_prediction_weighted = {
     value = pmg_base_building_opium_plantation_default_building_opium_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
 }
 
 pmg_base_building_opium_plantation_automatic_irrigation_building_opium_plantation_profit_prediction = {
@@ -7723,7 +8052,7 @@ pmg_base_building_opium_plantation_automatic_irrigation_building_opium_plantatio
 
 pmg_base_building_opium_plantation_automatic_irrigation_building_opium_plantation_profit_prediction_weighted = {
     value = pmg_base_building_opium_plantation_automatic_irrigation_building_opium_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
 }
 
 pmg_base_building_tea_plantation_default_building_tea_plantation_profit_prediction = {
@@ -7750,7 +8079,7 @@ pmg_base_building_tea_plantation_default_building_tea_plantation_profit_predicti
 
 pmg_base_building_tea_plantation_default_building_tea_plantation_profit_prediction_weighted = {
     value = pmg_base_building_tea_plantation_default_building_tea_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
 }
 
 pmg_base_building_tea_plantation_automatic_irrigation_building_tea_plantation_profit_prediction = {
@@ -7794,7 +8123,7 @@ pmg_base_building_tea_plantation_automatic_irrigation_building_tea_plantation_pr
 
 pmg_base_building_tea_plantation_automatic_irrigation_building_tea_plantation_profit_prediction_weighted = {
     value = pmg_base_building_tea_plantation_automatic_irrigation_building_tea_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
 }
 
 pmg_base_building_tobacco_plantation_default_building_tobacco_plantation_profit_prediction = {
@@ -7821,7 +8150,7 @@ pmg_base_building_tobacco_plantation_default_building_tobacco_plantation_profit_
 
 pmg_base_building_tobacco_plantation_default_building_tobacco_plantation_profit_prediction_weighted = {
     value = pmg_base_building_tobacco_plantation_default_building_tobacco_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
 }
 
 pmg_base_building_tobacco_plantation_automatic_irrigation_building_tobacco_plantation_profit_prediction = {
@@ -7865,7 +8194,7 @@ pmg_base_building_tobacco_plantation_automatic_irrigation_building_tobacco_plant
 
 pmg_base_building_tobacco_plantation_automatic_irrigation_building_tobacco_plantation_profit_prediction_weighted = {
     value = pmg_base_building_tobacco_plantation_automatic_irrigation_building_tobacco_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
 }
 
 pmg_manufacture_tobacco_hand_rolled_profit_prediction = {
@@ -7875,7 +8204,7 @@ pmg_manufacture_tobacco_hand_rolled_profit_prediction = {
 
 pmg_manufacture_tobacco_hand_rolled_profit_prediction_weighted = {
     value = pmg_manufacture_tobacco_hand_rolled_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
 }
 
 pmg_manufacture_tobacco_molds_profit_prediction = {
@@ -7919,7 +8248,7 @@ pmg_manufacture_tobacco_molds_profit_prediction = {
 
 pmg_manufacture_tobacco_molds_profit_prediction_weighted = {
     value = pmg_manufacture_tobacco_molds_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
 }
 
 pmg_manufacture_tobacco_electric_rollers_profit_prediction = {
@@ -7980,7 +8309,115 @@ pmg_manufacture_tobacco_electric_rollers_profit_prediction = {
 
 pmg_manufacture_tobacco_electric_rollers_profit_prediction_weighted = {
     value = pmg_manufacture_tobacco_electric_rollers_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+}
+
+pmg_working_conditions_tobacco_worker_exploitation_tobacco_profit_prediction = {
+    value = 0
+    add = {
+        value = worker_exploitation_tobacco_tobacco
+        multiply = building_work_efficiency
+        save_temporary_value_as = worker_exploitation_tobacco_tobacco_prediction
+        value = state_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:worker_exploitation_tobacco_tobacco_prediction
+        save_temporary_value_as = state_tobacco_production_prediction
+        value = state_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = state_tobacco_consumption_prediction
+        value = market_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:worker_exploitation_tobacco_tobacco_prediction
+        save_temporary_value_as = market_tobacco_production_prediction
+        value = market_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = market_tobacco_consumption_prediction
+        value = tobacco_price_prediction
+        multiply = scope:worker_exploitation_tobacco_tobacco_prediction
+    }
+    divide = level
+}
+
+pmg_working_conditions_tobacco_worker_exploitation_tobacco_profit_prediction_weighted = {
+    value = pmg_working_conditions_tobacco_worker_exploitation_tobacco_profit_prediction
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+}
+
+pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction = {
+    value = 0
+    divide = level
+}
+
+pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction_weighted = {
+    value = pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+}
+
+pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction = {
+    value = 0
+    add = {
+        value = lectors_tobacco_tobacco
+        multiply = building_work_efficiency
+        save_temporary_value_as = lectors_tobacco_tobacco_prediction
+        value = state_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:lectors_tobacco_tobacco_prediction
+        save_temporary_value_as = state_tobacco_production_prediction
+        value = state_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = state_tobacco_consumption_prediction
+        value = market_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:lectors_tobacco_tobacco_prediction
+        save_temporary_value_as = market_tobacco_production_prediction
+        value = market_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = market_tobacco_consumption_prediction
+        value = tobacco_price_prediction
+        multiply = scope:lectors_tobacco_tobacco_prediction
+    }
+    divide = level
+}
+
+pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction_weighted = {
+    value = pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+}
+
+pmg_working_conditions_tobacco_radio_stations_tobacco_profit_prediction = {
+    value = 0
+    add = {
+        value = radio_stations_tobacco_tobacco
+        multiply = building_work_efficiency
+        save_temporary_value_as = radio_stations_tobacco_tobacco_prediction
+        value = state_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:radio_stations_tobacco_tobacco_prediction
+        save_temporary_value_as = state_tobacco_production_prediction
+        value = state_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = state_tobacco_consumption_prediction
+        value = market_tobacco_production_if_no_pmg_working_conditions_tobacco
+        add = scope:radio_stations_tobacco_tobacco_prediction
+        save_temporary_value_as = market_tobacco_production_prediction
+        value = market_tobacco_consumption_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = market_tobacco_consumption_prediction
+        value = tobacco_price_prediction
+        multiply = scope:radio_stations_tobacco_tobacco_prediction
+    }
+    add = {
+        value = radio_stations_tobacco_radios
+        multiply = building_work_efficiency
+        save_temporary_value_as = radio_stations_tobacco_radios_prediction
+        value = state_radios_production_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = state_radios_production_prediction
+        value = state_radios_consumption_if_no_pmg_working_conditions_tobacco
+        subtract = scope:radio_stations_tobacco_radios_prediction
+        save_temporary_value_as = state_radios_consumption_prediction
+        value = market_radios_production_if_no_pmg_working_conditions_tobacco
+        save_temporary_value_as = market_radios_production_prediction
+        value = market_radios_consumption_if_no_pmg_working_conditions_tobacco
+        subtract = scope:radio_stations_tobacco_radios_prediction
+        save_temporary_value_as = market_radios_consumption_prediction
+        value = radios_price_prediction
+        multiply = scope:radio_stations_tobacco_radios_prediction
+    }
+    divide = level
+}
+
+pmg_working_conditions_tobacco_radio_stations_tobacco_profit_prediction_weighted = {
+    value = pmg_working_conditions_tobacco_radio_stations_tobacco_profit_prediction
+    multiply = owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
 }
 
 pmg_base_building_sugar_plantation_default_building_sugar_plantation_profit_prediction = {
@@ -8007,7 +8444,7 @@ pmg_base_building_sugar_plantation_default_building_sugar_plantation_profit_pred
 
 pmg_base_building_sugar_plantation_default_building_sugar_plantation_profit_prediction_weighted = {
     value = pmg_base_building_sugar_plantation_default_building_sugar_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
 }
 
 pmg_base_building_sugar_plantation_automatic_irrigation_building_sugar_plantation_profit_prediction = {
@@ -8051,7 +8488,7 @@ pmg_base_building_sugar_plantation_automatic_irrigation_building_sugar_plantatio
 
 pmg_base_building_sugar_plantation_automatic_irrigation_building_sugar_plantation_profit_prediction_weighted = {
     value = pmg_base_building_sugar_plantation_automatic_irrigation_building_sugar_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
 }
 
 pmg_refinement_building_sugar_plantation_ox_driven_rollers_sugar_profit_prediction = {
@@ -8061,7 +8498,7 @@ pmg_refinement_building_sugar_plantation_ox_driven_rollers_sugar_profit_predicti
 
 pmg_refinement_building_sugar_plantation_ox_driven_rollers_sugar_profit_prediction_weighted = {
     value = pmg_refinement_building_sugar_plantation_ox_driven_rollers_sugar_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
 }
 
 pmg_refinement_building_sugar_plantation_vacuum_pan_sugar_profit_prediction = {
@@ -8105,7 +8542,7 @@ pmg_refinement_building_sugar_plantation_vacuum_pan_sugar_profit_prediction = {
 
 pmg_refinement_building_sugar_plantation_vacuum_pan_sugar_profit_prediction_weighted = {
     value = pmg_refinement_building_sugar_plantation_vacuum_pan_sugar_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
 }
 
 pmg_refinement_building_sugar_plantation_steam_powered_evaporation_sugar_profit_prediction = {
@@ -8166,7 +8603,7 @@ pmg_refinement_building_sugar_plantation_steam_powered_evaporation_sugar_profit_
 
 pmg_refinement_building_sugar_plantation_steam_powered_evaporation_sugar_profit_prediction_weighted = {
     value = pmg_refinement_building_sugar_plantation_steam_powered_evaporation_sugar_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
 }
 
 pmg_refinement_building_sugar_plantation_centrifugal_machine_sugar_profit_prediction = {
@@ -8227,7 +8664,7 @@ pmg_refinement_building_sugar_plantation_centrifugal_machine_sugar_profit_predic
 
 pmg_refinement_building_sugar_plantation_centrifugal_machine_sugar_profit_prediction_weighted = {
     value = pmg_refinement_building_sugar_plantation_centrifugal_machine_sugar_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
 }
 
 pmg_base_building_banana_plantation_default_building_banana_plantation_profit_prediction = {
@@ -8254,7 +8691,7 @@ pmg_base_building_banana_plantation_default_building_banana_plantation_profit_pr
 
 pmg_base_building_banana_plantation_default_building_banana_plantation_profit_prediction_weighted = {
     value = pmg_base_building_banana_plantation_default_building_banana_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
 }
 
 pmg_base_building_banana_plantation_automatic_irrigation_building_banana_plantation_profit_prediction = {
@@ -8298,7 +8735,7 @@ pmg_base_building_banana_plantation_automatic_irrigation_building_banana_plantat
 
 pmg_base_building_banana_plantation_automatic_irrigation_building_banana_plantation_profit_prediction_weighted = {
     value = pmg_base_building_banana_plantation_automatic_irrigation_building_banana_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
 }
 
 pmg_base_building_silk_plantation_default_building_silk_plantation_profit_prediction = {
@@ -8325,7 +8762,7 @@ pmg_base_building_silk_plantation_default_building_silk_plantation_profit_predic
 
 pmg_base_building_silk_plantation_default_building_silk_plantation_profit_prediction_weighted = {
     value = pmg_base_building_silk_plantation_default_building_silk_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
 }
 
 pmg_base_building_silk_plantation_automatic_irrigation_building_silk_plantation_profit_prediction = {
@@ -8369,7 +8806,447 @@ pmg_base_building_silk_plantation_automatic_irrigation_building_silk_plantation_
 
 pmg_base_building_silk_plantation_automatic_irrigation_building_silk_plantation_profit_prediction_weighted = {
     value = pmg_base_building_silk_plantation_automatic_irrigation_building_silk_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+}
+
+pmg_amenities_pm_market_stalls_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_market_stalls_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_market_stalls_services_prediction
+        value = state_services_production_if_no_pmg_amenities
+        add = scope:pm_market_stalls_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_amenities
+        add = scope:pm_market_stalls_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_market_stalls_services_prediction
+    }
+    divide = level
+}
+
+pmg_amenities_pm_market_stalls_profit_prediction_weighted = {
+    value = pmg_amenities_pm_market_stalls_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_amenities
+}
+
+pmg_amenities_pm_market_squares_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_market_squares_wood
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_market_squares_wood_prediction
+        value = state_wood_production_if_no_pmg_amenities
+        save_temporary_value_as = state_wood_production_prediction
+        value = state_wood_consumption_if_no_pmg_amenities
+        subtract = scope:pm_market_squares_wood_prediction
+        save_temporary_value_as = state_wood_consumption_prediction
+        value = market_wood_production_if_no_pmg_amenities
+        save_temporary_value_as = market_wood_production_prediction
+        value = market_wood_consumption_if_no_pmg_amenities
+        subtract = scope:pm_market_squares_wood_prediction
+        save_temporary_value_as = market_wood_consumption_prediction
+        value = wood_price_prediction
+        multiply = scope:pm_market_squares_wood_prediction
+    }
+    add = {
+        value = pm_market_squares_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_market_squares_services_prediction
+        value = state_services_production_if_no_pmg_amenities
+        add = scope:pm_market_squares_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_amenities
+        add = scope:pm_market_squares_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_market_squares_services_prediction
+    }
+    add = {
+        value = pm_market_squares_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_market_squares_glass_prediction
+        value = state_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_market_squares_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_market_squares_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_market_squares_glass_prediction
+    }
+    divide = level
+}
+
+pmg_amenities_pm_market_squares_profit_prediction_weighted = {
+    value = pmg_amenities_pm_market_squares_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_amenities
+}
+
+pmg_amenities_pm_covered_markets_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_covered_markets_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_covered_markets_services_prediction
+        value = state_services_production_if_no_pmg_amenities
+        add = scope:pm_covered_markets_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_amenities
+        add = scope:pm_covered_markets_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_covered_markets_services_prediction
+    }
+    add = {
+        value = pm_covered_markets_steel
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_covered_markets_steel_prediction
+        value = state_steel_production_if_no_pmg_amenities
+        save_temporary_value_as = state_steel_production_prediction
+        value = state_steel_consumption_if_no_pmg_amenities
+        subtract = scope:pm_covered_markets_steel_prediction
+        save_temporary_value_as = state_steel_consumption_prediction
+        value = market_steel_production_if_no_pmg_amenities
+        save_temporary_value_as = market_steel_production_prediction
+        value = market_steel_consumption_if_no_pmg_amenities
+        subtract = scope:pm_covered_markets_steel_prediction
+        save_temporary_value_as = market_steel_consumption_prediction
+        value = steel_price_prediction
+        multiply = scope:pm_covered_markets_steel_prediction
+    }
+    add = {
+        value = pm_covered_markets_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_covered_markets_glass_prediction
+        value = state_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_covered_markets_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_covered_markets_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_covered_markets_glass_prediction
+    }
+    divide = level
+}
+
+pmg_amenities_pm_covered_markets_profit_prediction_weighted = {
+    value = pmg_amenities_pm_covered_markets_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_amenities
+}
+
+pmg_amenities_pm_arcades_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_arcades_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arcades_services_prediction
+        value = state_services_production_if_no_pmg_amenities
+        add = scope:pm_arcades_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_amenities
+        add = scope:pm_arcades_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_amenities
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_arcades_services_prediction
+    }
+    add = {
+        value = pm_arcades_electricity
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arcades_electricity_prediction
+        value = state_electricity_production_if_no_pmg_amenities
+        save_temporary_value_as = state_electricity_production_prediction
+        value = state_electricity_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_electricity_prediction
+        save_temporary_value_as = state_electricity_consumption_prediction
+        value = market_electricity_production_if_no_pmg_amenities
+        save_temporary_value_as = market_electricity_production_prediction
+        value = market_electricity_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_electricity_prediction
+        save_temporary_value_as = market_electricity_consumption_prediction
+        value = electricity_price_prediction
+        multiply = scope:pm_arcades_electricity_prediction
+    }
+    add = {
+        value = pm_arcades_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arcades_copper_prediction
+        value = state_copper_production_if_no_pmg_amenities
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_amenities
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_arcades_copper_prediction
+    }
+    add = {
+        value = pm_arcades_steel
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arcades_steel_prediction
+        value = state_steel_production_if_no_pmg_amenities
+        save_temporary_value_as = state_steel_production_prediction
+        value = state_steel_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_steel_prediction
+        save_temporary_value_as = state_steel_consumption_prediction
+        value = market_steel_production_if_no_pmg_amenities
+        save_temporary_value_as = market_steel_production_prediction
+        value = market_steel_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_steel_prediction
+        save_temporary_value_as = market_steel_consumption_prediction
+        value = steel_price_prediction
+        multiply = scope:pm_arcades_steel_prediction
+    }
+    add = {
+        value = pm_arcades_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arcades_glass_prediction
+        value = state_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_amenities
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_amenities
+        subtract = scope:pm_arcades_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_arcades_glass_prediction
+    }
+    divide = level
+}
+
+pmg_amenities_pm_arcades_profit_prediction_weighted = {
+    value = pmg_amenities_pm_arcades_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_amenities
+}
+
+pmg_street_lighting_pm_no_street_lighting_profit_prediction = {
+    value = 0
+    divide = level
+}
+
+pmg_street_lighting_pm_no_street_lighting_profit_prediction_weighted = {
+    value = pmg_street_lighting_pm_no_street_lighting_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_street_lighting
+}
+
+pmg_street_lighting_pm_gas_streetlights_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_gas_streetlights_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_gas_streetlights_services_prediction
+        value = state_services_production_if_no_pmg_street_lighting
+        add = scope:pm_gas_streetlights_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_street_lighting
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_street_lighting
+        add = scope:pm_gas_streetlights_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_street_lighting
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_gas_streetlights_services_prediction
+    }
+    add = {
+        value = pm_gas_streetlights_coal
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_gas_streetlights_coal_prediction
+        value = state_coal_production_if_no_pmg_street_lighting
+        save_temporary_value_as = state_coal_production_prediction
+        value = state_coal_consumption_if_no_pmg_street_lighting
+        subtract = scope:pm_gas_streetlights_coal_prediction
+        save_temporary_value_as = state_coal_consumption_prediction
+        value = market_coal_production_if_no_pmg_street_lighting
+        save_temporary_value_as = market_coal_production_prediction
+        value = market_coal_consumption_if_no_pmg_street_lighting
+        subtract = scope:pm_gas_streetlights_coal_prediction
+        save_temporary_value_as = market_coal_consumption_prediction
+        value = coal_price_prediction
+        multiply = scope:pm_gas_streetlights_coal_prediction
+    }
+    divide = level
+}
+
+pmg_street_lighting_pm_gas_streetlights_profit_prediction_weighted = {
+    value = pmg_street_lighting_pm_gas_streetlights_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_street_lighting
+}
+
+pmg_street_lighting_pm_electric_streetlights_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_electric_streetlights_services
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_electric_streetlights_services_prediction
+        value = state_services_production_if_no_pmg_street_lighting
+        add = scope:pm_electric_streetlights_services_prediction
+        save_temporary_value_as = state_services_production_prediction
+        value = state_services_consumption_if_no_pmg_street_lighting
+        save_temporary_value_as = state_services_consumption_prediction
+        value = market_services_production_if_no_pmg_street_lighting
+        add = scope:pm_electric_streetlights_services_prediction
+        save_temporary_value_as = market_services_production_prediction
+        value = market_services_consumption_if_no_pmg_street_lighting
+        save_temporary_value_as = market_services_consumption_prediction
+        value = services_price_prediction
+        multiply = scope:pm_electric_streetlights_services_prediction
+    }
+    add = {
+        value = pm_electric_streetlights_electricity
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_electric_streetlights_electricity_prediction
+        value = state_electricity_production_if_no_pmg_street_lighting
+        save_temporary_value_as = state_electricity_production_prediction
+        value = state_electricity_consumption_if_no_pmg_street_lighting
+        subtract = scope:pm_electric_streetlights_electricity_prediction
+        save_temporary_value_as = state_electricity_consumption_prediction
+        value = market_electricity_production_if_no_pmg_street_lighting
+        save_temporary_value_as = market_electricity_production_prediction
+        value = market_electricity_consumption_if_no_pmg_street_lighting
+        subtract = scope:pm_electric_streetlights_electricity_prediction
+        save_temporary_value_as = market_electricity_consumption_prediction
+        value = electricity_price_prediction
+        multiply = scope:pm_electric_streetlights_electricity_prediction
+    }
+    divide = level
+}
+
+pmg_street_lighting_pm_electric_streetlights_profit_prediction_weighted = {
+    value = pmg_street_lighting_pm_electric_streetlights_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_street_lighting
+}
+
+pmg_public_transport_pm_no_public_transport_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_no_public_transport_transportation
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_no_public_transport_transportation_prediction
+        value = state_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_no_public_transport_transportation_prediction
+        save_temporary_value_as = state_transportation_production_prediction
+        value = state_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = state_transportation_consumption_prediction
+        value = market_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_no_public_transport_transportation_prediction
+        save_temporary_value_as = market_transportation_production_prediction
+        value = market_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = market_transportation_consumption_prediction
+        value = transportation_price_prediction
+        multiply = scope:pm_no_public_transport_transportation_prediction
+    }
+    divide = level
+}
+
+pmg_public_transport_pm_no_public_transport_profit_prediction_weighted = {
+    value = pmg_public_transport_pm_no_public_transport_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_public_transport
+}
+
+pmg_public_transport_pm_public_trams_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_public_trams_transportation
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_public_trams_transportation_prediction
+        value = state_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_public_trams_transportation_prediction
+        save_temporary_value_as = state_transportation_production_prediction
+        value = state_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = state_transportation_consumption_prediction
+        value = market_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_public_trams_transportation_prediction
+        save_temporary_value_as = market_transportation_production_prediction
+        value = market_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = market_transportation_consumption_prediction
+        value = transportation_price_prediction
+        multiply = scope:pm_public_trams_transportation_prediction
+    }
+    divide = level
+}
+
+pmg_public_transport_pm_public_trams_profit_prediction_weighted = {
+    value = pmg_public_transport_pm_public_trams_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_public_transport
+}
+
+pmg_public_transport_pm_public_motor_carriages_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_public_motor_carriages_transportation
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_public_motor_carriages_transportation_prediction
+        value = state_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_public_motor_carriages_transportation_prediction
+        save_temporary_value_as = state_transportation_production_prediction
+        value = state_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = state_transportation_consumption_prediction
+        value = market_transportation_production_if_no_pmg_public_transport
+        add = scope:pm_public_motor_carriages_transportation_prediction
+        save_temporary_value_as = market_transportation_production_prediction
+        value = market_transportation_consumption_if_no_pmg_public_transport
+        save_temporary_value_as = market_transportation_consumption_prediction
+        value = transportation_price_prediction
+        multiply = scope:pm_public_motor_carriages_transportation_prediction
+    }
+    add = {
+        value = pm_public_motor_carriages_automobiles
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_public_motor_carriages_automobiles_prediction
+        value = state_automobiles_production_if_no_pmg_public_transport
+        save_temporary_value_as = state_automobiles_production_prediction
+        value = state_automobiles_consumption_if_no_pmg_public_transport
+        subtract = scope:pm_public_motor_carriages_automobiles_prediction
+        save_temporary_value_as = state_automobiles_consumption_prediction
+        value = market_automobiles_production_if_no_pmg_public_transport
+        save_temporary_value_as = market_automobiles_production_prediction
+        value = market_automobiles_consumption_if_no_pmg_public_transport
+        subtract = scope:pm_public_motor_carriages_automobiles_prediction
+        save_temporary_value_as = market_automobiles_consumption_prediction
+        value = automobiles_price_prediction
+        multiply = scope:pm_public_motor_carriages_automobiles_prediction
+    }
+    divide = level
+}
+
+pmg_public_transport_pm_public_motor_carriages_profit_prediction_weighted = {
+    value = pmg_public_transport_pm_public_motor_carriages_profit_prediction
+    multiply = owner.var:pm_tolerance_building_urban_center_pmg_public_transport
 }
 
 pmg_base_building_art_academy_pm_traditional_art_profit_prediction = {
@@ -8413,7 +9290,7 @@ pmg_base_building_art_academy_pm_traditional_art_profit_prediction = {
 
 pmg_base_building_art_academy_pm_traditional_art_profit_prediction_weighted = {
     value = pmg_base_building_art_academy_pm_traditional_art_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy
 }
 
 pmg_base_building_art_academy_pm_realist_art_profit_prediction = {
@@ -8457,7 +9334,7 @@ pmg_base_building_art_academy_pm_realist_art_profit_prediction = {
 
 pmg_base_building_art_academy_pm_realist_art_profit_prediction_weighted = {
     value = pmg_base_building_art_academy_pm_realist_art_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy
 }
 
 pmg_base_building_art_academy_pm_photographic_art_profit_prediction = {
@@ -8518,7 +9395,7 @@ pmg_base_building_art_academy_pm_photographic_art_profit_prediction = {
 
 pmg_base_building_art_academy_pm_photographic_art_profit_prediction_weighted = {
     value = pmg_base_building_art_academy_pm_photographic_art_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy
 }
 
 pmg_base_building_art_academy_pm_film_art_profit_prediction = {
@@ -8596,7 +9473,27 @@ pmg_base_building_art_academy_pm_film_art_profit_prediction = {
 
 pmg_base_building_art_academy_pm_film_art_profit_prediction_weighted = {
     value = pmg_base_building_art_academy_pm_film_art_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy
+}
+
+pmg_principle_freedom_of_movement_3_pm_principle_freedom_of_movement_3_profit_prediction = {
+    value = 0
+    divide = level
+}
+
+pmg_principle_freedom_of_movement_3_pm_principle_freedom_of_movement_3_profit_prediction_weighted = {
+    value = pmg_principle_freedom_of_movement_3_pm_principle_freedom_of_movement_3_profit_prediction
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+}
+
+pmg_principle_freedom_of_movement_3_pm_freedom_of_movement_no_effect_profit_prediction = {
+    value = 0
+    divide = level
+}
+
+pmg_principle_freedom_of_movement_3_pm_freedom_of_movement_no_effect_profit_prediction_weighted = {
+    value = pmg_principle_freedom_of_movement_3_pm_freedom_of_movement_no_effect_profit_prediction
+    multiply = owner.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
 }
 
 pmg_base_building_logging_camp_pm_simple_forestry_profit_prediction = {
@@ -8623,7 +9520,7 @@ pmg_base_building_logging_camp_pm_simple_forestry_profit_prediction = {
 
 pmg_base_building_logging_camp_pm_simple_forestry_profit_prediction_weighted = {
     value = pmg_base_building_logging_camp_pm_simple_forestry_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
 }
 
 pmg_base_building_logging_camp_pm_saw_mills_profit_prediction = {
@@ -8667,7 +9564,7 @@ pmg_base_building_logging_camp_pm_saw_mills_profit_prediction = {
 
 pmg_base_building_logging_camp_pm_saw_mills_profit_prediction_weighted = {
     value = pmg_base_building_logging_camp_pm_saw_mills_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
 }
 
 pmg_base_building_logging_camp_pm_electric_saw_mills_profit_prediction = {
@@ -8728,7 +9625,7 @@ pmg_base_building_logging_camp_pm_electric_saw_mills_profit_prediction = {
 
 pmg_base_building_logging_camp_pm_electric_saw_mills_profit_prediction_weighted = {
     value = pmg_base_building_logging_camp_pm_electric_saw_mills_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
 }
 
 pmg_hardwood_pm_no_hardwood_profit_prediction = {
@@ -8738,7 +9635,7 @@ pmg_hardwood_pm_no_hardwood_profit_prediction = {
 
 pmg_hardwood_pm_no_hardwood_profit_prediction_weighted = {
     value = pmg_hardwood_pm_no_hardwood_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_hardwood
 }
 
 pmg_hardwood_pm_hardwood_profit_prediction = {
@@ -8782,7 +9679,7 @@ pmg_hardwood_pm_hardwood_profit_prediction = {
 
 pmg_hardwood_pm_hardwood_profit_prediction_weighted = {
     value = pmg_hardwood_pm_hardwood_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_hardwood
 }
 
 pmg_hardwood_pm_increased_hardwood_profit_prediction = {
@@ -8826,7 +9723,7 @@ pmg_hardwood_pm_increased_hardwood_profit_prediction = {
 
 pmg_hardwood_pm_increased_hardwood_profit_prediction_weighted = {
     value = pmg_hardwood_pm_increased_hardwood_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_logging_camp_pmg_hardwood
 }
 
 pmg_base_building_rubber_plantation_default_building_rubber_plantation_profit_prediction = {
@@ -8853,7 +9750,7 @@ pmg_base_building_rubber_plantation_default_building_rubber_plantation_profit_pr
 
 pmg_base_building_rubber_plantation_default_building_rubber_plantation_profit_prediction_weighted = {
     value = pmg_base_building_rubber_plantation_default_building_rubber_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
 }
 
 pmg_base_building_rubber_plantation_automatic_irrigation_building_rubber_plantation_profit_prediction = {
@@ -8897,7 +9794,7 @@ pmg_base_building_rubber_plantation_automatic_irrigation_building_rubber_plantat
 
 pmg_base_building_rubber_plantation_automatic_irrigation_building_rubber_plantation_profit_prediction_weighted = {
     value = pmg_base_building_rubber_plantation_automatic_irrigation_building_rubber_plantation_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
 }
 
 pmg_base_building_fishing_wharf_pm_simple_fishing_profit_prediction = {
@@ -8924,7 +9821,7 @@ pmg_base_building_fishing_wharf_pm_simple_fishing_profit_prediction = {
 
 pmg_base_building_fishing_wharf_pm_simple_fishing_profit_prediction_weighted = {
     value = pmg_base_building_fishing_wharf_pm_simple_fishing_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
 }
 
 pmg_base_building_fishing_wharf_pm_fishing_trawlers_profit_prediction = {
@@ -8968,7 +9865,7 @@ pmg_base_building_fishing_wharf_pm_fishing_trawlers_profit_prediction = {
 
 pmg_base_building_fishing_wharf_pm_fishing_trawlers_profit_prediction_weighted = {
     value = pmg_base_building_fishing_wharf_pm_fishing_trawlers_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
 }
 
 pmg_base_building_fishing_wharf_pm_steam_trawlers_profit_prediction = {
@@ -9029,7 +9926,7 @@ pmg_base_building_fishing_wharf_pm_steam_trawlers_profit_prediction = {
 
 pmg_base_building_fishing_wharf_pm_steam_trawlers_profit_prediction_weighted = {
     value = pmg_base_building_fishing_wharf_pm_steam_trawlers_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
 }
 
 pmg_base_building_whaling_station_pm_simple_whaling_profit_prediction = {
@@ -9073,7 +9970,7 @@ pmg_base_building_whaling_station_pm_simple_whaling_profit_prediction = {
 
 pmg_base_building_whaling_station_pm_simple_whaling_profit_prediction_weighted = {
     value = pmg_base_building_whaling_station_pm_simple_whaling_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
 }
 
 pmg_base_building_whaling_station_pm_wooden_whaling_ships_profit_prediction = {
@@ -9134,7 +10031,7 @@ pmg_base_building_whaling_station_pm_wooden_whaling_ships_profit_prediction = {
 
 pmg_base_building_whaling_station_pm_wooden_whaling_ships_profit_prediction_weighted = {
     value = pmg_base_building_whaling_station_pm_wooden_whaling_ships_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
 }
 
 pmg_base_building_whaling_station_pm_steam_whaling_ships_profit_prediction = {
@@ -9212,7 +10109,7 @@ pmg_base_building_whaling_station_pm_steam_whaling_ships_profit_prediction = {
 
 pmg_base_building_whaling_station_pm_steam_whaling_ships_profit_prediction_weighted = {
     value = pmg_base_building_whaling_station_pm_steam_whaling_ships_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
 }
 
 pmg_base_building_oil_rig_pm_steam_derricks_profit_prediction = {
@@ -9273,7 +10170,7 @@ pmg_base_building_oil_rig_pm_steam_derricks_profit_prediction = {
 
 pmg_base_building_oil_rig_pm_steam_derricks_profit_prediction_weighted = {
     value = pmg_base_building_oil_rig_pm_steam_derricks_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
 }
 
 pmg_base_building_oil_rig_pm_combustion_derricks_profit_prediction = {
@@ -9317,7 +10214,7 @@ pmg_base_building_oil_rig_pm_combustion_derricks_profit_prediction = {
 
 pmg_base_building_oil_rig_pm_combustion_derricks_profit_prediction_weighted = {
     value = pmg_base_building_oil_rig_pm_combustion_derricks_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
 }
 
 pmg_passenger_trains_pm_no_passenger_trains_profit_prediction = {
@@ -9327,7 +10224,7 @@ pmg_passenger_trains_pm_no_passenger_trains_profit_prediction = {
 
 pmg_passenger_trains_pm_no_passenger_trains_profit_prediction_weighted = {
     value = pmg_passenger_trains_pm_no_passenger_trains_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_railway_pmg_passenger_trains
 }
 
 pmg_passenger_trains_pm_wooden_passenger_carriages_profit_prediction = {
@@ -9371,7 +10268,7 @@ pmg_passenger_trains_pm_wooden_passenger_carriages_profit_prediction = {
 
 pmg_passenger_trains_pm_wooden_passenger_carriages_profit_prediction_weighted = {
     value = pmg_passenger_trains_pm_wooden_passenger_carriages_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_railway_pmg_passenger_trains
 }
 
 pmg_passenger_trains_pm_steel_passenger_carriages_profit_prediction = {
@@ -9415,6 +10312,298 @@ pmg_passenger_trains_pm_steel_passenger_carriages_profit_prediction = {
 
 pmg_passenger_trains_pm_steel_passenger_carriages_profit_prediction_weighted = {
     value = pmg_passenger_trains_pm_steel_passenger_carriages_profit_prediction
-    multiply = owner.var:cnm_upgrade_tolerance_pm_manager
+    multiply = owner.var:pm_tolerance_building_railway_pmg_passenger_trains
+}
+
+pmg_base_building_construction_sector_pm_wooden_buildings_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_wooden_buildings_fabric
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_wooden_buildings_fabric_prediction
+        value = state_fabric_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_fabric_production_prediction
+        value = state_fabric_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_wooden_buildings_fabric_prediction
+        save_temporary_value_as = state_fabric_consumption_prediction
+        value = market_fabric_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_fabric_production_prediction
+        value = market_fabric_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_wooden_buildings_fabric_prediction
+        save_temporary_value_as = market_fabric_consumption_prediction
+        value = fabric_price_prediction
+        multiply = scope:pm_wooden_buildings_fabric_prediction
+    }
+    add = {
+        value = pm_wooden_buildings_wood
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_wooden_buildings_wood_prediction
+        value = state_wood_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_wood_production_prediction
+        value = state_wood_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_wooden_buildings_wood_prediction
+        save_temporary_value_as = state_wood_consumption_prediction
+        value = market_wood_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_wood_production_prediction
+        value = market_wood_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_wooden_buildings_wood_prediction
+        save_temporary_value_as = market_wood_consumption_prediction
+        value = wood_price_prediction
+        multiply = scope:pm_wooden_buildings_wood_prediction
+    }
+    divide = level
+}
+
+pmg_base_building_construction_sector_pm_iron_frame_buildings_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_iron_frame_buildings_fabric
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_iron_frame_buildings_fabric_prediction
+        value = state_fabric_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_fabric_production_prediction
+        value = state_fabric_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_fabric_prediction
+        save_temporary_value_as = state_fabric_consumption_prediction
+        value = market_fabric_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_fabric_production_prediction
+        value = market_fabric_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_fabric_prediction
+        save_temporary_value_as = market_fabric_consumption_prediction
+        value = fabric_price_prediction
+        multiply = scope:pm_iron_frame_buildings_fabric_prediction
+    }
+    add = {
+        value = pm_iron_frame_buildings_wood
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_iron_frame_buildings_wood_prediction
+        value = state_wood_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_wood_production_prediction
+        value = state_wood_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_wood_prediction
+        save_temporary_value_as = state_wood_consumption_prediction
+        value = market_wood_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_wood_production_prediction
+        value = market_wood_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_wood_prediction
+        save_temporary_value_as = market_wood_consumption_prediction
+        value = wood_price_prediction
+        multiply = scope:pm_iron_frame_buildings_wood_prediction
+    }
+    add = {
+        value = pm_iron_frame_buildings_iron
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_iron_frame_buildings_iron_prediction
+        value = state_iron_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_iron_production_prediction
+        value = state_iron_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_iron_prediction
+        save_temporary_value_as = state_iron_consumption_prediction
+        value = market_iron_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_iron_production_prediction
+        value = market_iron_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_iron_prediction
+        save_temporary_value_as = market_iron_consumption_prediction
+        value = iron_price_prediction
+        multiply = scope:pm_iron_frame_buildings_iron_prediction
+    }
+    add = {
+        value = pm_iron_frame_buildings_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_iron_frame_buildings_tools_prediction
+        value = state_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_tools_production_prediction
+        value = state_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_tools_prediction
+        save_temporary_value_as = state_tools_consumption_prediction
+        value = market_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_tools_production_prediction
+        value = market_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_iron_frame_buildings_tools_prediction
+        save_temporary_value_as = market_tools_consumption_prediction
+        value = tools_price_prediction
+        multiply = scope:pm_iron_frame_buildings_tools_prediction
+    }
+    divide = level
+}
+
+pmg_base_building_construction_sector_pm_steel_frame_buildings_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_steel_frame_buildings_steel
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_steel_frame_buildings_steel_prediction
+        value = state_steel_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_steel_production_prediction
+        value = state_steel_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_steel_prediction
+        save_temporary_value_as = state_steel_consumption_prediction
+        value = market_steel_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_steel_production_prediction
+        value = market_steel_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_steel_prediction
+        save_temporary_value_as = market_steel_consumption_prediction
+        value = steel_price_prediction
+        multiply = scope:pm_steel_frame_buildings_steel_prediction
+    }
+    add = {
+        value = pm_steel_frame_buildings_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_steel_frame_buildings_glass_prediction
+        value = state_glass_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_steel_frame_buildings_glass_prediction
+    }
+    add = {
+        value = pm_steel_frame_buildings_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_steel_frame_buildings_tools_prediction
+        value = state_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_tools_production_prediction
+        value = state_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_tools_prediction
+        save_temporary_value_as = state_tools_consumption_prediction
+        value = market_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_tools_production_prediction
+        value = market_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_tools_prediction
+        save_temporary_value_as = market_tools_consumption_prediction
+        value = tools_price_prediction
+        multiply = scope:pm_steel_frame_buildings_tools_prediction
+    }
+    add = {
+        value = pm_steel_frame_buildings_explosives
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_steel_frame_buildings_explosives_prediction
+        value = state_explosives_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_explosives_production_prediction
+        value = state_explosives_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_explosives_prediction
+        save_temporary_value_as = state_explosives_consumption_prediction
+        value = market_explosives_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_explosives_production_prediction
+        value = market_explosives_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_steel_frame_buildings_explosives_prediction
+        save_temporary_value_as = market_explosives_consumption_prediction
+        value = explosives_price_prediction
+        multiply = scope:pm_steel_frame_buildings_explosives_prediction
+    }
+    divide = level
+}
+
+pmg_base_building_construction_sector_pm_arc_welded_buildings_profit_prediction = {
+    value = 0
+    add = {
+        value = pm_arc_welded_buildings_electricity
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_electricity_prediction
+        value = state_electricity_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_electricity_production_prediction
+        value = state_electricity_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_electricity_prediction
+        save_temporary_value_as = state_electricity_consumption_prediction
+        value = market_electricity_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_electricity_production_prediction
+        value = market_electricity_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_electricity_prediction
+        save_temporary_value_as = market_electricity_consumption_prediction
+        value = electricity_price_prediction
+        multiply = scope:pm_arc_welded_buildings_electricity_prediction
+    }
+    add = {
+        value = pm_arc_welded_buildings_copper
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_copper_prediction
+        value = state_copper_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_copper_production_prediction
+        value = state_copper_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_copper_prediction
+        save_temporary_value_as = state_copper_consumption_prediction
+        value = market_copper_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_copper_production_prediction
+        value = market_copper_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_copper_prediction
+        save_temporary_value_as = market_copper_consumption_prediction
+        value = copper_price_prediction
+        multiply = scope:pm_arc_welded_buildings_copper_prediction
+    }
+    add = {
+        value = pm_arc_welded_buildings_steel
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_steel_prediction
+        value = state_steel_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_steel_production_prediction
+        value = state_steel_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_steel_prediction
+        save_temporary_value_as = state_steel_consumption_prediction
+        value = market_steel_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_steel_production_prediction
+        value = market_steel_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_steel_prediction
+        save_temporary_value_as = market_steel_consumption_prediction
+        value = steel_price_prediction
+        multiply = scope:pm_arc_welded_buildings_steel_prediction
+    }
+    add = {
+        value = pm_arc_welded_buildings_glass
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_glass_prediction
+        value = state_glass_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_glass_production_prediction
+        value = state_glass_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_glass_prediction
+        save_temporary_value_as = state_glass_consumption_prediction
+        value = market_glass_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_glass_production_prediction
+        value = market_glass_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_glass_prediction
+        save_temporary_value_as = market_glass_consumption_prediction
+        value = glass_price_prediction
+        multiply = scope:pm_arc_welded_buildings_glass_prediction
+    }
+    add = {
+        value = pm_arc_welded_buildings_tools
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_tools_prediction
+        value = state_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_tools_production_prediction
+        value = state_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_tools_prediction
+        save_temporary_value_as = state_tools_consumption_prediction
+        value = market_tools_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_tools_production_prediction
+        value = market_tools_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_tools_prediction
+        save_temporary_value_as = market_tools_consumption_prediction
+        value = tools_price_prediction
+        multiply = scope:pm_arc_welded_buildings_tools_prediction
+    }
+    add = {
+        value = pm_arc_welded_buildings_explosives
+        multiply = building_work_efficiency
+        save_temporary_value_as = pm_arc_welded_buildings_explosives_prediction
+        value = state_explosives_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = state_explosives_production_prediction
+        value = state_explosives_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_explosives_prediction
+        save_temporary_value_as = state_explosives_consumption_prediction
+        value = market_explosives_production_if_no_pmg_base_building_construction_sector
+        save_temporary_value_as = market_explosives_production_prediction
+        value = market_explosives_consumption_if_no_pmg_base_building_construction_sector
+        subtract = scope:pm_arc_welded_buildings_explosives_prediction
+        save_temporary_value_as = market_explosives_consumption_prediction
+        value = explosives_price_prediction
+        multiply = scope:pm_arc_welded_buildings_explosives_prediction
+    }
+    divide = level
 }
 

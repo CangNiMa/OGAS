@@ -4,56 +4,61 @@
 
 这是一个由B站UP主**苍王子**开发的Victoria 3实用工具，用于分析游戏中建筑的生产方式对物资的影响。该工具能够自动读取Victoria 3的游戏数据文件，将所有建筑的生产方式对物资的输入输出影响整合到一张表格中，方便玩家进行数据分析和游戏策略规划。
 
-## 功能特点
-
-- 📊 **自动化数据提取**：自动解析Victoria 3的生产方式文件
-- 🔍 **物资影响分析**：精确提取每个生产方式的物资输入输出数据
-- 📈 **Excel输出**：生成结构化的表格，便于数据分析和可视化
-- 🏗️ **全面覆盖**：支持所有建筑类型和生产方式的解析
-- 🛠️ **易于使用**：一键运行，无需复杂配置
-
 ## 文件结构
 
 ```
-├── main.py                          # 主程序文件
-├── README.md                        # 项目说明文档（本文件）
-├── Victoria3 building PM.xlsx       # 生成的Excel数据文件
+├── main.py                           # 主程序：解析游戏数据，生成原始 CSV
+├── blacklist.txt                     # 黑名单：屏蔽物资/文件/建筑（更新源文件时不会被覆盖）
+├── process_pm_goods.py               # 后处理脚本：规则化 type、删除无用的 PMG
+├── README.md                         # 项目说明文档（本文件）
+├── victoria3_building_pm_goods.csv   # main.py 生成的原始表格
+├── victoria3_building_pm_goods_processed.csv  # process_pm_goods.py 生成的处理后表格
 │   以下是游戏中的源文件。若版本有更新，只需替换源文件即可。
-├── buildings/                      # 如果你的mod有新建筑，把你的mod文件放在这里就行，会自动读取
-├── goods/                          # 如果你的mod有新物资，直接在文件里添加（没做新文件读取功能）
-├── production_methods/             # 如果你的mod有新pmg，把你的mod文件放在这里就行，会自动读取
-└── production_method_groups/       # 如果你的mod有新pm，把你的mod文件放在这里就行，会自动读取
+├── buildings/                        # 如果你的mod有新建筑，把你的mod文件放在这里就行，会自动读取
+├── goods/                            # 如果你的mod有新物资，直接在文件里添加（没做新文件读取功能）
+├── production_methods/               # 如果你的mod有新pmg，把你的mod文件放在这里就行，会自动读取
+└── production_method_groups/         # 如果你的mod有新pm，把你的mod文件放在这里就行，会自动读取
 ```
 
 ## 使用方法
 
 将游戏本体与你mod中的buildings、goods、production_methods、production_method_groups文件夹放入同一目录下。
+（游戏原版 building_sulfur_mine和building_lead_mine末端大括号格式非标，需要手动处理）
+main.py程序运行后将生成 `victoria3_building_pm_goods.csv` 文件，包含所有非黑名单上的建筑pm详情。
+该csv可以用于数据分析，也可以放进OGAS代码生成器用使用，需要自行进行除杂，因为部分pm并非经济型pm，放进生成器无用。
 
-运行main.py，程序将自动读取所有文件并生成victoria3_building_pm_goods.csv文件。
+
+工具根目录的 `blacklist.txt` 用于在解析阶段直接屏蔽不需要的内容，减少人工筛选成本：
+- `[goods]`：屏蔽物资名（例如 `gold`），对应列也会从输出表移除
+- `[files]`：屏蔽文件名，对 buildings / production_methods / production_method_groups 三个目录都生效
+- `[buildings]`：屏蔽建筑名
+`blacklist.txt` 与 main.py 同目录，更新游戏时只需覆盖四个数据文件夹，黑名单不会被覆盖。
+
+
+可以使用process_pm_goods.py进行自动除杂（苍尼玛注：只做了原版的劳动条件和所有权）
+
+```bash
+python process_pm_goods.py
+```
+
+
+`production_method_groups` 含 `exploitation` | 删除该行 
+`type` = `ownership` | 删除该行 
+`type` = `base` | 改为 `upgrade` 
+`type` = `refining` | 改为 `balance` 
+其它 | 原样保留 
+
+输出到 `victoria3_building_pm_goods_processed.csv`。也可指定输入/输出：`python process_pm_goods.py 输入.csv 输出.csv`。
 
 
 ### 环境要求
-
 - Python 3.7+
 - 需要安装的Python包：
-  - pandas
-  - openpyxl
-
-### 安装依赖
-
-```bash
-pip install pandas openpyxl
-```
 
 ### 运行程序
-
 ```bash
 python main.py
 ```
-
-### 运行结果
-
-程序运行后将生成 `victoria3_building_pm_goods.csv` 文件，包含以下信息：
 
 ## 数据解析原理
 
@@ -63,35 +68,11 @@ python main.py
 2. **正则匹配**：使用正则表达式提取PM块和workforce_scaled部分
 3. **物资提取**：解析 `goods_input_XXX_add` 和 `goods_output_XXX_add` 字段
 4. **数据整理**：将数据转换为DataFrame格式
-5. **Excel输出**：生成结构化的Excel表格
+5. **输出**：生成结构化的表格
 
-## 输出示例
-
-生成的Excel表格将包含类似以下结构的数据：
-
-| PM名称 | input_iron | input_coal | output_steel | output_tools |
-|--------|------------|------------|--------------|--------------|
-| pm_steel_mill_basic | -20 | -10 | 15 | 5 |
-| pm_steel_mill_advanced | -15 | -8 | 25 | 8 |
-
-## 注意事项
-
-1. **文件路径**：确保Victoria 3游戏文件路径正确配置
-2. **编码问题**：文件使用UTF-8编码，确保系统支持
-3. **数据更新**：游戏版本更新后可能需要更新解析逻辑
-4. **错误处理**：程序包含错误处理机制，遇到问题会显示详细错误信息
-
-## 技术支持
-
-如有问题或建议，请联系B站UP主**苍王子**。
-因为正则表达式筛选的原因，-将会打断单词导致无法识别，以下几个PM需要手动修正：
-pm_ammonia-soda_process
-pm_coal-fired_plant
-pm_oil-fired_plant
 ## 更新日志
-
+- **20261109**：
+  修复带连字符 `-` 的生产方式名（如 `pm_ammonia-soda_process`、`pm_coal-fired_plant`、`pm_oil-fired_plant`）无法被正则识别的问题，此类 PM 现可直接解析，无需手动修正;
+  新增 `blacklist.txt` 黑名单（物资/文件/建筑三级屏蔽）;
+  `process_pm_goods.py` 后处理脚本（type 转化为下一步代码生成器使用、删除无用 PMG）
 - **v1.0**：初始版本，支持基本的生产方式数据解析和输出
-
----
-
-*本工具仅供学习和研究使用，Victoria 3是Paradox Interactive的注册商标。*

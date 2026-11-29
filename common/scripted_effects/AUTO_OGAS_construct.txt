@@ -203,10 +203,10 @@
         }
         if = {
             limit = { 
-                is_building_type = building_gold_mine
+                is_building_type = building_copper_mine
             }
             state = {
-                start_building_construction = building_gold_mine
+                start_building_construction = building_copper_mine
             }
         }
         if = {
@@ -327,14 +327,6 @@
             }
             state = {
                 start_building_construction = building_oil_rig
-            }
-        }
-        if = {
-            limit = { 
-                is_building_type = building_railway
-            }
-            state = {
-                start_building_construction = building_railway
             }
         }
     }

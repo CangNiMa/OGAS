@@ -1,6 +1,7 @@
 ﻿PM_upgrade = {
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -23,6 +24,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -45,6 +47,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_canning != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -67,6 +70,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_canning != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -89,6 +93,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_canning != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -111,6 +116,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_food_industry_pmg_canning != 0
             has_active_building = building_food_industry
             b:building_food_industry.occupancy > 0.01
             is_production_method_active = {
@@ -133,6 +139,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill != 0
             has_active_building = building_textile_mill
             b:building_textile_mill.occupancy > 0.01
             is_production_method_active = {
@@ -155,6 +162,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill != 0
             has_active_building = building_textile_mill
             b:building_textile_mill.occupancy > 0.01
             is_production_method_active = {
@@ -177,6 +185,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill != 0
             has_active_building = building_textile_mill
             b:building_textile_mill.occupancy > 0.01
             is_production_method_active = {
@@ -199,6 +208,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory != 0
             has_active_building = building_furniture_manufactory
             b:building_furniture_manufactory.occupancy > 0.01
             is_production_method_active = {
@@ -221,6 +231,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory != 0
             has_active_building = building_furniture_manufactory
             b:building_furniture_manufactory.occupancy > 0.01
             is_production_method_active = {
@@ -243,6 +254,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks != 0
             has_active_building = building_glassworks
             b:building_glassworks.occupancy > 0.01
             is_production_method_active = {
@@ -265,6 +277,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks != 0
             has_active_building = building_glassworks
             b:building_glassworks.occupancy > 0.01
             is_production_method_active = {
@@ -287,6 +300,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks != 0
             has_active_building = building_glassworks
             b:building_glassworks.occupancy > 0.01
             is_production_method_active = {
@@ -309,6 +323,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop != 0
             has_active_building = building_tooling_workshop
             b:building_tooling_workshop.occupancy > 0.01
             is_production_method_active = {
@@ -331,6 +346,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop != 0
             has_active_building = building_tooling_workshop
             b:building_tooling_workshop.occupancy > 0.01
             is_production_method_active = {
@@ -353,6 +369,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop != 0
             has_active_building = building_tooling_workshop
             b:building_tooling_workshop.occupancy > 0.01
             is_production_method_active = {
@@ -375,6 +392,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill != 0
             has_active_building = building_paper_mill
             b:building_paper_mill.occupancy > 0.01
             is_production_method_active = {
@@ -397,6 +415,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill != 0
             has_active_building = building_paper_mill
             b:building_paper_mill.occupancy > 0.01
             is_production_method_active = {
@@ -419,6 +438,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production != 0
             has_active_building = building_chemical_plant
             b:building_chemical_plant.occupancy > 0.01
             is_production_method_active = {
@@ -441,6 +461,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production != 0
             has_active_building = building_chemical_plant
             b:building_chemical_plant.occupancy > 0.01
             is_production_method_active = {
@@ -463,6 +484,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant != 0
             has_active_building = building_explosives_factory
             b:building_explosives_factory.occupancy > 0.01
             is_production_method_active = {
@@ -485,6 +507,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant != 0
             has_active_building = building_explosives_factory
             b:building_explosives_factory.occupancy > 0.01
             is_production_method_active = {
@@ -507,6 +530,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant != 0
             has_active_building = building_explosives_factory
             b:building_explosives_factory.occupancy > 0.01
             is_production_method_active = {
@@ -529,6 +553,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process != 0
             has_active_building = building_steel_mill
             b:building_steel_mill.occupancy > 0.01
             is_production_method_active = {
@@ -551,6 +576,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process != 0
             has_active_building = building_steel_mill
             b:building_steel_mill.occupancy > 0.01
             is_production_method_active = {
@@ -573,6 +599,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process != 0
             has_active_building = building_steel_mill
             b:building_steel_mill.occupancy > 0.01
             is_production_method_active = {
@@ -595,6 +622,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry != 0
             has_active_building = building_motor_industry
             b:building_motor_industry.occupancy > 0.01
             is_production_method_active = {
@@ -617,6 +645,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry != 0
             has_active_building = building_motor_industry
             b:building_motor_industry.occupancy > 0.01
             is_production_method_active = {
@@ -639,6 +668,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard != 0
             has_active_building = building_shipyard
             b:building_shipyard.occupancy > 0.01
             is_production_method_active = {
@@ -661,6 +691,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard != 0
             has_active_building = building_shipyard
             b:building_shipyard.occupancy > 0.01
             is_production_method_active = {
@@ -683,6 +714,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard != 0
             has_active_building = building_shipyard
             b:building_shipyard.occupancy > 0.01
             is_production_method_active = {
@@ -705,28 +737,30 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes != 0
             has_active_building = building_automotive_industry
             b:building_automotive_industry.occupancy > 0.01
             is_production_method_active = {
                 building_type = building_automotive_industry
-                production_method = pm_automobile_production
+                production_method = pm_no_aeroplane_production
             }
             can_activate_production_method = {
                 building_type = building_automotive_industry
-                production_method = pm_mass_automobile_production
+                production_method = pm_aeroplane_production
             }
-            b:building_automotive_industry.pmg_automobile_production_pm_mass_automobile_production_profit_prediction_weighted > b:building_automotive_industry.pmg_automobile_production_pm_automobile_production_profit_prediction
+            b:building_automotive_industry.pmg_aeroplanes_pm_aeroplane_production_profit_prediction_weighted > b:building_automotive_industry.pmg_aeroplanes_pm_no_aeroplane_production_profit_prediction
         }
-        order_by = b:building_automotive_industry.pmg_automobile_production_pm_mass_automobile_production_profit_prediction_weighted
+        order_by = b:building_automotive_industry.pmg_aeroplanes_pm_aeroplane_production_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
             building_type = building_automotive_industry
-            production_method = pm_mass_automobile_production
+            production_method = pm_aeroplane_production
         }
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             is_production_method_active = {
@@ -749,6 +783,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             is_production_method_active = {
@@ -771,6 +806,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm != 0
             has_active_building = building_rye_farm
             b:building_rye_farm.occupancy > 0.01
             is_production_method_active = {
@@ -793,6 +829,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             is_production_method_active = {
@@ -801,9 +838,32 @@
             }
             can_activate_production_method = {
                 building_type = building_wheat_farm
+                production_method = pm_herring_meal_farming
+            }
+            b:building_wheat_farm.pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction_weighted > b:building_wheat_farm.pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction
+        }
+        order_by = b:building_wheat_farm.pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_herring_meal_farming
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm != 0
+            has_active_building = building_wheat_farm
+            b:building_wheat_farm.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_herring_meal_farming
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
                 production_method = pm_soil_enriching_farming
             }
-            b:building_wheat_farm.pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction_weighted > b:building_wheat_farm.pmg_base_building_wheat_farm_pm_simple_farming_profit_prediction
+            b:building_wheat_farm.pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction_weighted > b:building_wheat_farm.pmg_base_building_wheat_farm_pm_herring_meal_farming_profit_prediction
         }
         order_by = b:building_wheat_farm.pmg_base_building_wheat_farm_pm_soil_enriching_farming_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
@@ -815,6 +875,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             is_production_method_active = {
@@ -837,6 +898,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm != 0
             has_active_building = building_wheat_farm
             b:building_wheat_farm.occupancy > 0.01
             is_production_method_active = {
@@ -859,6 +921,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm != 0
             has_active_building = building_rice_farm
             b:building_rice_farm.occupancy > 0.01
             is_production_method_active = {
@@ -867,9 +930,32 @@
             }
             can_activate_production_method = {
                 building_type = building_rice_farm
+                production_method = pm_herring_meal_farming_building_rice_farm
+            }
+            b:building_rice_farm.pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction_weighted > b:building_rice_farm.pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_prediction
+        }
+        order_by = b:building_rice_farm.pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_rice_farm
+            production_method = pm_herring_meal_farming_building_rice_farm
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm != 0
+            has_active_building = building_rice_farm
+            b:building_rice_farm.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_rice_farm
+                production_method = pm_herring_meal_farming_building_rice_farm
+            }
+            can_activate_production_method = {
+                building_type = building_rice_farm
                 production_method = pm_soil_enriching_farming_building_rice_farm
             }
-            b:building_rice_farm.pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction_weighted > b:building_rice_farm.pmg_base_building_rice_farm_pm_simple_farming_building_rice_farm_profit_prediction
+            b:building_rice_farm.pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction_weighted > b:building_rice_farm.pmg_base_building_rice_farm_pm_herring_meal_farming_building_rice_farm_profit_prediction
         }
         order_by = b:building_rice_farm.pmg_base_building_rice_farm_pm_soil_enriching_farming_building_rice_farm_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
@@ -881,6 +967,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm != 0
             has_active_building = building_rice_farm
             b:building_rice_farm.occupancy > 0.01
             is_production_method_active = {
@@ -903,6 +990,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm != 0
             has_active_building = building_rice_farm
             b:building_rice_farm.occupancy > 0.01
             is_production_method_active = {
@@ -925,6 +1013,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm != 0
             has_active_building = building_maize_farm
             b:building_maize_farm.occupancy > 0.01
             is_production_method_active = {
@@ -947,6 +1036,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm != 0
             has_active_building = building_maize_farm
             b:building_maize_farm.occupancy > 0.01
             is_production_method_active = {
@@ -969,6 +1059,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm != 0
             has_active_building = building_maize_farm
             b:building_maize_farm.occupancy > 0.01
             is_production_method_active = {
@@ -991,6 +1082,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm != 0
             has_active_building = building_millet_farm
             b:building_millet_farm.occupancy > 0.01
             is_production_method_active = {
@@ -1013,6 +1105,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm != 0
             has_active_building = building_millet_farm
             b:building_millet_farm.occupancy > 0.01
             is_production_method_active = {
@@ -1035,6 +1128,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm != 0
             has_active_building = building_millet_farm
             b:building_millet_farm.occupancy > 0.01
             is_production_method_active = {
@@ -1057,72 +1151,7 @@
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_livestock_ranch
-            b:building_livestock_ranch.occupancy > 0.01
-            is_production_method_active = {
-                building_type = building_livestock_ranch
-                production_method = pm_open_air_stockyards
-            }
-            can_activate_production_method = {
-                building_type = building_livestock_ranch
-                production_method = pm_butchering_tools
-            }
-            b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_open_air_stockyards_profit_prediction
-        }
-        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction_weighted
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_livestock_ranch
-            production_method = pm_butchering_tools
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_livestock_ranch
-            b:building_livestock_ranch.occupancy > 0.01
-            is_production_method_active = {
-                building_type = building_livestock_ranch
-                production_method = pm_butchering_tools
-            }
-            can_activate_production_method = {
-                building_type = building_livestock_ranch
-                production_method = pm_slaughterhouses
-            }
-            b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_butchering_tools_profit_prediction
-        }
-        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction_weighted
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_livestock_ranch
-            production_method = pm_slaughterhouses
-        }
-    }
-    ordered_scope_state = {
-        limit = {
-            has_active_building = building_livestock_ranch
-            b:building_livestock_ranch.occupancy > 0.01
-            is_production_method_active = {
-                building_type = building_livestock_ranch
-                production_method = pm_slaughterhouses
-            }
-            can_activate_production_method = {
-                building_type = building_livestock_ranch
-                production_method = pm_mechanized_slaughtering
-            }
-            b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted > b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_slaughterhouses_profit_prediction
-        }
-        order_by = b:building_livestock_ranch.pmg_base_building_livestock_ranch_pm_mechanized_slaughtering_profit_prediction_weighted
-        max = owner.var:cnm_pm_manage_amount
-        check_range_bounds = no
-        activate_production_method = {
-            building_type = building_livestock_ranch
-            production_method = pm_mechanized_slaughtering
-        }
-    }
-    ordered_scope_state = {
-        limit = {
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch != 0
             has_active_building = building_livestock_ranch
             b:building_livestock_ranch.occupancy > 0.01
             is_production_method_active = {
@@ -1145,6 +1174,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch != 0
             has_active_building = building_livestock_ranch
             b:building_livestock_ranch.occupancy > 0.01
             is_production_method_active = {
@@ -1167,6 +1197,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard != 0
             has_active_building = building_vineyard
             b:building_vineyard.occupancy > 0.01
             is_production_method_active = {
@@ -1189,6 +1220,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine != 0
             has_active_building = building_coal_mine
             b:building_coal_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1211,6 +1243,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine != 0
             has_active_building = building_coal_mine
             b:building_coal_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1233,6 +1266,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine != 0
             has_active_building = building_coal_mine
             b:building_coal_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1255,6 +1289,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine != 0
             has_active_building = building_coal_mine
             b:building_coal_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1277,6 +1312,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine != 0
             has_active_building = building_coal_mine
             b:building_coal_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1299,6 +1335,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine != 0
             has_active_building = building_iron_mine
             b:building_iron_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1321,6 +1358,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine != 0
             has_active_building = building_iron_mine
             b:building_iron_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1343,6 +1381,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine != 0
             has_active_building = building_iron_mine
             b:building_iron_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1365,6 +1404,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine != 0
             has_active_building = building_iron_mine
             b:building_iron_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1387,6 +1427,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine != 0
             has_active_building = building_iron_mine
             b:building_iron_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1409,6 +1450,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine != 0
             has_active_building = building_lead_mine
             b:building_lead_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1431,6 +1473,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine != 0
             has_active_building = building_lead_mine
             b:building_lead_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1453,6 +1496,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine != 0
             has_active_building = building_lead_mine
             b:building_lead_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1475,6 +1519,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine != 0
             has_active_building = building_lead_mine
             b:building_lead_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1497,6 +1542,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine != 0
             has_active_building = building_lead_mine
             b:building_lead_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1519,6 +1565,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine != 0
             has_active_building = building_sulfur_mine
             b:building_sulfur_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1541,6 +1588,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine != 0
             has_active_building = building_sulfur_mine
             b:building_sulfur_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1563,6 +1611,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine != 0
             has_active_building = building_sulfur_mine
             b:building_sulfur_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1585,6 +1634,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine != 0
             has_active_building = building_sulfur_mine
             b:building_sulfur_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1607,6 +1657,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine != 0
             has_active_building = building_sulfur_mine
             b:building_sulfur_mine.occupancy > 0.01
             is_production_method_active = {
@@ -1629,116 +1680,122 @@
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_gold_mine
-            b:building_gold_mine.occupancy > 0.01
+            owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine != 0
+            has_active_building = building_copper_mine
+            b:building_copper_mine.occupancy > 0.01
             is_production_method_active = {
-                building_type = building_gold_mine
-                production_method = pm_picks_and_shovels_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_picks_and_shovels_building_copper_mine
             }
             can_activate_production_method = {
-                building_type = building_gold_mine
-                production_method = pm_atmospheric_engine_pump_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_atmospheric_engine_pump_building_copper_mine
             }
-            b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction_weighted > b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_picks_and_shovels_building_gold_mine_profit_prediction
+            b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction_weighted > b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_picks_and_shovels_building_copper_mine_profit_prediction
         }
-        order_by = b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction_weighted
+        order_by = b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_gold_mine
-            production_method = pm_atmospheric_engine_pump_building_gold_mine
+            building_type = building_copper_mine
+            production_method = pm_atmospheric_engine_pump_building_copper_mine
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_gold_mine
-            b:building_gold_mine.occupancy > 0.01
+            owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine != 0
+            has_active_building = building_copper_mine
+            b:building_copper_mine.occupancy > 0.01
             is_production_method_active = {
-                building_type = building_gold_mine
-                production_method = pm_atmospheric_engine_pump_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_atmospheric_engine_pump_building_copper_mine
             }
             can_activate_production_method = {
-                building_type = building_gold_mine
-                production_method = pm_condensing_engine_pump_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_condensing_engine_pump_building_copper_mine
             }
-            b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction_weighted > b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_atmospheric_engine_pump_building_gold_mine_profit_prediction
+            b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction_weighted > b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_atmospheric_engine_pump_building_copper_mine_profit_prediction
         }
-        order_by = b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction_weighted
+        order_by = b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_gold_mine
-            production_method = pm_condensing_engine_pump_building_gold_mine
+            building_type = building_copper_mine
+            production_method = pm_condensing_engine_pump_building_copper_mine
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_gold_mine
-            b:building_gold_mine.occupancy > 0.01
+            owner.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine != 0
+            has_active_building = building_copper_mine
+            b:building_copper_mine.occupancy > 0.01
             is_production_method_active = {
-                building_type = building_gold_mine
-                production_method = pm_condensing_engine_pump_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_condensing_engine_pump_building_copper_mine
             }
             can_activate_production_method = {
-                building_type = building_gold_mine
-                production_method = pm_diesel_pump_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_diesel_pump_building_copper_mine
             }
-            b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_diesel_pump_building_gold_mine_profit_prediction_weighted > b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_condensing_engine_pump_building_gold_mine_profit_prediction
+            b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_diesel_pump_building_copper_mine_profit_prediction_weighted > b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_condensing_engine_pump_building_copper_mine_profit_prediction
         }
-        order_by = b:building_gold_mine.pmg_mining_equipment_building_gold_mine_pm_diesel_pump_building_gold_mine_profit_prediction_weighted
+        order_by = b:building_copper_mine.pmg_mining_equipment_building_copper_mine_pm_diesel_pump_building_copper_mine_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_gold_mine
-            production_method = pm_diesel_pump_building_gold_mine
+            building_type = building_copper_mine
+            production_method = pm_diesel_pump_building_copper_mine
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_gold_mine
-            b:building_gold_mine.occupancy > 0.01
+            owner.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine != 0
+            has_active_building = building_copper_mine
+            b:building_copper_mine.occupancy > 0.01
             is_production_method_active = {
-                building_type = building_gold_mine
+                building_type = building_copper_mine
                 production_method = pm_no_explosives
             }
             can_activate_production_method = {
-                building_type = building_gold_mine
-                production_method = pm_nitroglycerin_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_nitroglycerin_building_copper_mine
             }
-            b:building_gold_mine.pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction_weighted > b:building_gold_mine.pmg_explosives_building_gold_mine_pm_no_explosives_profit_prediction
+            b:building_copper_mine.pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction_weighted > b:building_copper_mine.pmg_explosives_building_copper_mine_pm_no_explosives_profit_prediction
         }
-        order_by = b:building_gold_mine.pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction_weighted
+        order_by = b:building_copper_mine.pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_gold_mine
-            production_method = pm_nitroglycerin_building_gold_mine
+            building_type = building_copper_mine
+            production_method = pm_nitroglycerin_building_copper_mine
         }
     }
     ordered_scope_state = {
         limit = {
-            has_active_building = building_gold_mine
-            b:building_gold_mine.occupancy > 0.01
+            owner.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine != 0
+            has_active_building = building_copper_mine
+            b:building_copper_mine.occupancy > 0.01
             is_production_method_active = {
-                building_type = building_gold_mine
-                production_method = pm_nitroglycerin_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_nitroglycerin_building_copper_mine
             }
             can_activate_production_method = {
-                building_type = building_gold_mine
-                production_method = pm_dynamite_building_gold_mine
+                building_type = building_copper_mine
+                production_method = pm_dynamite_building_copper_mine
             }
-            b:building_gold_mine.pmg_explosives_building_gold_mine_pm_dynamite_building_gold_mine_profit_prediction_weighted > b:building_gold_mine.pmg_explosives_building_gold_mine_pm_nitroglycerin_building_gold_mine_profit_prediction
+            b:building_copper_mine.pmg_explosives_building_copper_mine_pm_dynamite_building_copper_mine_profit_prediction_weighted > b:building_copper_mine.pmg_explosives_building_copper_mine_pm_nitroglycerin_building_copper_mine_profit_prediction
         }
-        order_by = b:building_gold_mine.pmg_explosives_building_gold_mine_pm_dynamite_building_gold_mine_profit_prediction_weighted
+        order_by = b:building_copper_mine.pmg_explosives_building_copper_mine_pm_dynamite_building_copper_mine_profit_prediction_weighted
         max = owner.var:cnm_pm_manage_amount
         check_range_bounds = no
         activate_production_method = {
-            building_type = building_gold_mine
-            production_method = pm_dynamite_building_gold_mine
+            building_type = building_copper_mine
+            production_method = pm_dynamite_building_copper_mine
         }
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation != 0
             has_active_building = building_coffee_plantation
             b:building_coffee_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1761,6 +1818,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation != 0
             has_active_building = building_coffee_plantation
             b:building_coffee_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1783,6 +1841,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation != 0
             has_active_building = building_coffee_plantation
             b:building_coffee_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1805,6 +1864,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation != 0
             has_active_building = building_cotton_plantation
             b:building_cotton_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1827,6 +1887,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation != 0
             has_active_building = building_dye_plantation
             b:building_dye_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1849,6 +1910,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation != 0
             has_active_building = building_opium_plantation
             b:building_opium_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1871,6 +1933,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation != 0
             has_active_building = building_tea_plantation
             b:building_tea_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1893,6 +1956,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation != 0
             has_active_building = building_tobacco_plantation
             b:building_tobacco_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1915,6 +1979,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco != 0
             has_active_building = building_tobacco_plantation
             b:building_tobacco_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1937,6 +2002,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco != 0
             has_active_building = building_tobacco_plantation
             b:building_tobacco_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1959,6 +2025,76 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco != 0
+            has_active_building = building_tobacco_plantation
+            b:building_tobacco_plantation.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_tobacco_plantation
+                production_method = worker_exploitation_tobacco
+            }
+            can_activate_production_method = {
+                building_type = building_tobacco_plantation
+                production_method = default_labour_tobacco
+            }
+            b:building_tobacco_plantation.pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction_weighted > b:building_tobacco_plantation.pmg_working_conditions_tobacco_worker_exploitation_tobacco_profit_prediction
+        }
+        order_by = b:building_tobacco_plantation.pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_tobacco_plantation
+            production_method = default_labour_tobacco
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco != 0
+            has_active_building = building_tobacco_plantation
+            b:building_tobacco_plantation.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_tobacco_plantation
+                production_method = default_labour_tobacco
+            }
+            can_activate_production_method = {
+                building_type = building_tobacco_plantation
+                production_method = lectors_tobacco
+            }
+            b:building_tobacco_plantation.pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction_weighted > b:building_tobacco_plantation.pmg_working_conditions_tobacco_default_labour_tobacco_profit_prediction
+        }
+        order_by = b:building_tobacco_plantation.pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_tobacco_plantation
+            production_method = lectors_tobacco
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco != 0
+            has_active_building = building_tobacco_plantation
+            b:building_tobacco_plantation.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_tobacco_plantation
+                production_method = lectors_tobacco
+            }
+            can_activate_production_method = {
+                building_type = building_tobacco_plantation
+                production_method = radio_stations_tobacco
+            }
+            b:building_tobacco_plantation.pmg_working_conditions_tobacco_radio_stations_tobacco_profit_prediction_weighted > b:building_tobacco_plantation.pmg_working_conditions_tobacco_lectors_tobacco_profit_prediction
+        }
+        order_by = b:building_tobacco_plantation.pmg_working_conditions_tobacco_radio_stations_tobacco_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_tobacco_plantation
+            production_method = radio_stations_tobacco
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation != 0
             has_active_building = building_sugar_plantation
             b:building_sugar_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -1981,6 +2117,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation != 0
             has_active_building = building_sugar_plantation
             b:building_sugar_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2003,6 +2140,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation != 0
             has_active_building = building_sugar_plantation
             b:building_sugar_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2025,6 +2163,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation != 0
             has_active_building = building_sugar_plantation
             b:building_sugar_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2047,6 +2186,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation != 0
             has_active_building = building_banana_plantation
             b:building_banana_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2069,6 +2209,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation != 0
             has_active_building = building_silk_plantation
             b:building_silk_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2091,6 +2232,122 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_urban_center_pmg_amenities != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_urban_center
+                production_method = pm_market_stalls
+            }
+            can_activate_production_method = {
+                building_type = building_urban_center
+                production_method = pm_market_squares
+            }
+            b:building_urban_center.pmg_amenities_pm_market_squares_profit_prediction_weighted > b:building_urban_center.pmg_amenities_pm_market_stalls_profit_prediction
+        }
+        order_by = b:building_urban_center.pmg_amenities_pm_market_squares_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_urban_center
+            production_method = pm_market_squares
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_urban_center_pmg_amenities != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_urban_center
+                production_method = pm_market_squares
+            }
+            can_activate_production_method = {
+                building_type = building_urban_center
+                production_method = pm_covered_markets
+            }
+            b:building_urban_center.pmg_amenities_pm_covered_markets_profit_prediction_weighted > b:building_urban_center.pmg_amenities_pm_market_squares_profit_prediction
+        }
+        order_by = b:building_urban_center.pmg_amenities_pm_covered_markets_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_urban_center
+            production_method = pm_covered_markets
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_urban_center_pmg_amenities != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_urban_center
+                production_method = pm_covered_markets
+            }
+            can_activate_production_method = {
+                building_type = building_urban_center
+                production_method = pm_arcades
+            }
+            b:building_urban_center.pmg_amenities_pm_arcades_profit_prediction_weighted > b:building_urban_center.pmg_amenities_pm_covered_markets_profit_prediction
+        }
+        order_by = b:building_urban_center.pmg_amenities_pm_arcades_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_urban_center
+            production_method = pm_arcades
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_urban_center_pmg_street_lighting != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_urban_center
+                production_method = pm_no_street_lighting
+            }
+            can_activate_production_method = {
+                building_type = building_urban_center
+                production_method = pm_gas_streetlights
+            }
+            b:building_urban_center.pmg_street_lighting_pm_gas_streetlights_profit_prediction_weighted > b:building_urban_center.pmg_street_lighting_pm_no_street_lighting_profit_prediction
+        }
+        order_by = b:building_urban_center.pmg_street_lighting_pm_gas_streetlights_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_urban_center
+            production_method = pm_gas_streetlights
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_urban_center_pmg_street_lighting != 0
+            has_active_building = building_urban_center
+            b:building_urban_center.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_urban_center
+                production_method = pm_gas_streetlights
+            }
+            can_activate_production_method = {
+                building_type = building_urban_center
+                production_method = pm_electric_streetlights
+            }
+            b:building_urban_center.pmg_street_lighting_pm_electric_streetlights_profit_prediction_weighted > b:building_urban_center.pmg_street_lighting_pm_gas_streetlights_profit_prediction
+        }
+        order_by = b:building_urban_center.pmg_street_lighting_pm_electric_streetlights_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_urban_center
+            production_method = pm_electric_streetlights
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy != 0
             has_active_building = building_art_academy
             b:building_art_academy.occupancy > 0.01
             is_production_method_active = {
@@ -2113,6 +2370,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy != 0
             has_active_building = building_art_academy
             b:building_art_academy.occupancy > 0.01
             is_production_method_active = {
@@ -2135,6 +2393,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy != 0
             has_active_building = building_art_academy
             b:building_art_academy.occupancy > 0.01
             is_production_method_active = {
@@ -2157,6 +2416,30 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3 != 0
+            has_active_building = building_art_academy
+            b:building_art_academy.occupancy > 0.01
+            is_production_method_active = {
+                building_type = building_art_academy
+                production_method = pm_principle_freedom_of_movement_3
+            }
+            can_activate_production_method = {
+                building_type = building_art_academy
+                production_method = pm_freedom_of_movement_no_effect
+            }
+            b:building_art_academy.pmg_principle_freedom_of_movement_3_pm_freedom_of_movement_no_effect_profit_prediction_weighted > b:building_art_academy.pmg_principle_freedom_of_movement_3_pm_principle_freedom_of_movement_3_profit_prediction
+        }
+        order_by = b:building_art_academy.pmg_principle_freedom_of_movement_3_pm_freedom_of_movement_no_effect_profit_prediction_weighted
+        max = owner.var:cnm_pm_manage_amount
+        check_range_bounds = no
+        activate_production_method = {
+            building_type = building_art_academy
+            production_method = pm_freedom_of_movement_no_effect
+        }
+    }
+    ordered_scope_state = {
+        limit = {
+            owner.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp != 0
             has_active_building = building_logging_camp
             b:building_logging_camp.occupancy > 0.01
             is_production_method_active = {
@@ -2179,6 +2462,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp != 0
             has_active_building = building_logging_camp
             b:building_logging_camp.occupancy > 0.01
             is_production_method_active = {
@@ -2201,6 +2485,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation != 0
             has_active_building = building_rubber_plantation
             b:building_rubber_plantation.occupancy > 0.01
             is_production_method_active = {
@@ -2223,6 +2508,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf != 0
             has_active_building = building_fishing_wharf
             b:building_fishing_wharf.occupancy > 0.01
             is_production_method_active = {
@@ -2245,6 +2531,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf != 0
             has_active_building = building_fishing_wharf
             b:building_fishing_wharf.occupancy > 0.01
             is_production_method_active = {
@@ -2267,6 +2554,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station != 0
             has_active_building = building_whaling_station
             b:building_whaling_station.occupancy > 0.01
             is_production_method_active = {
@@ -2289,6 +2577,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station != 0
             has_active_building = building_whaling_station
             b:building_whaling_station.occupancy > 0.01
             is_production_method_active = {
@@ -2311,6 +2600,7 @@
     }
     ordered_scope_state = {
         limit = {
+            owner.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig != 0
             has_active_building = building_oil_rig
             b:building_oil_rig.occupancy > 0.01
             is_production_method_active = {

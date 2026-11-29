@@ -1,0 +1,7 @@
+﻿l_turkish:
+ je_OGAS_building_weight_manager: "OGAS $concept_construct$ $OPTIONS$"
+ je_OGAS_building_weight_manager_reason: "You can change the weight of $concept_building$ you want to build. $concept_building$ that weight <= 0 will not be selected by OGAS."
+ increase_building_OGAS_desc: "Increase weight 0.1"
+ decrease_building_OGAS_desc: "decrease weight 0.1"
+ default_all_building_weight: "$OPTION_DEFAULT$"
+ default_all_building_weight_desc: "$OPTION_DEFAULT$"

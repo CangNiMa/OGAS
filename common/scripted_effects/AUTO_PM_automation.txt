@@ -1,0 +1,2309 @@
+﻿PM_automation_release = {
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_food_industry
+                production_method = pm_manual_dough_processing
+            }
+            can_activate_production_method = {
+                building_type = building_food_industry
+                production_method = pm_automated_bakery
+            }
+        }
+        activate_production_method = {
+            building_type = building_food_industry
+            production_method = pm_automated_bakery
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_textile_mill
+                production_method = pm_traditional_looms
+            }
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_mechanized_looms
+            }
+        }
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_mechanized_looms
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_textile_mill
+                production_method = pm_mechanized_looms
+            }
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_automatic_power_looms
+            }
+        }
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_automatic_power_looms
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_watertube_boiler_building_furniture_manufactory
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_watertube_boiler_building_furniture_manufactory
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_watertube_boiler_building_furniture_manufactory
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_rotary_valve_engine_building_furniture_manufactory
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_rotary_valve_engine_building_furniture_manufactory
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_rotary_valve_engine_building_furniture_manufactory
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_assembly_lines_building_furniture_manufactory
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_assembly_lines_building_furniture_manufactory
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_glassworks
+                production_method = pm_manual_glassblowing
+            }
+            can_activate_production_method = {
+                building_type = building_glassworks
+                production_method = pm_automatic_bottle_blowers
+            }
+        }
+        activate_production_method = {
+            building_type = building_glassworks
+            production_method = pm_automatic_bottle_blowers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_watertube_boiler_building_tooling_workshop
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_watertube_boiler_building_tooling_workshop
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_watertube_boiler_building_tooling_workshop
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_rotary_valve_engine_building_tooling_workshop
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_rotary_valve_engine_building_tooling_workshop
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_rotary_valve_engine_building_tooling_workshop
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_assembly_lines_building_tooling_workshop
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_assembly_lines_building_tooling_workshop
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_paper_mill
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_paper_mill
+                production_method = pm_watertube_boiler_building_paper_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_paper_mill
+            production_method = pm_watertube_boiler_building_paper_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_paper_mill
+                production_method = pm_watertube_boiler_building_paper_mill
+            }
+            can_activate_production_method = {
+                building_type = building_paper_mill
+                production_method = pm_rotary_valve_engine_building_paper_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_paper_mill
+            production_method = pm_rotary_valve_engine_building_paper_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_steel_mill
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_steel_mill
+                production_method = pm_watertube_boiler_building_steel_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_steel_mill
+            production_method = pm_watertube_boiler_building_steel_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_steel_mill
+                production_method = pm_watertube_boiler_building_steel_mill
+            }
+            can_activate_production_method = {
+                building_type = building_steel_mill
+                production_method = pm_rotary_valve_engine_building_steel_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_steel_mill
+            production_method = pm_rotary_valve_engine_building_steel_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_watertube_boiler_building_motor_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_watertube_boiler_building_motor_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_watertube_boiler_building_motor_industry
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_rotary_valve_engine_building_motor_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_rotary_valve_engine_building_motor_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_rotary_valve_engine_building_motor_industry
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_assembly_lines_building_motor_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_assembly_lines_building_motor_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_automotive_industry
+                production_method = pm_automation_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_automotive_industry
+                production_method = pm_assembly_lines_building_automotive_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_automotive_industry
+            production_method = pm_assembly_lines_building_automotive_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_tools_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_compression_ignition_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_compression_ignition_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_tools_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_compression_ignition_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_compression_ignition_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rice_farm
+                production_method = pm_tools_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_rice_farm
+                production_method = pm_tools_building_rice_farm
+            }
+        }
+        activate_production_method = {
+            building_type = building_rice_farm
+            production_method = pm_tools_building_rice_farm
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rice_farm
+                production_method = pm_tools_building_rice_farm
+            }
+            can_activate_production_method = {
+                building_type = building_rice_farm
+                production_method = pm_steam_threshers_building_rice_farm
+            }
+        }
+        activate_production_method = {
+            building_type = building_rice_farm
+            production_method = pm_steam_threshers_building_rice_farm
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_tools_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_compression_ignition_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_compression_ignition_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_tools_disabled
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_compression_ignition_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_compression_ignition_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_standard_fences
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_barbed_wire_fences
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_barbed_wire_fences
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_barbed_wire_fences
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_electric_fencing
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_electric_fencing
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_unrefrigerated
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_storage_building_livestock_ranch
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_refrigerated_storage_building_livestock_ranch
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_storage_building_livestock_ranch
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_rail_cars_building_livestock_ranch
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_refrigerated_rail_cars_building_livestock_ranch
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_vineyard
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_vineyard
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_vineyard
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coal_mine
+                production_method = pm_no_steam_automation
+            }
+            can_activate_production_method = {
+                building_type = building_coal_mine
+                production_method = pm_steam_donkey_building_coal_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_coal_mine
+            production_method = pm_steam_donkey_building_coal_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coal_mine
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_coal_mine
+                production_method = pm_rail_transport_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_coal_mine
+            production_method = pm_rail_transport_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_iron_mine
+                production_method = pm_no_steam_automation
+            }
+            can_activate_production_method = {
+                building_type = building_iron_mine
+                production_method = pm_steam_donkey_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_iron_mine
+            production_method = pm_steam_donkey_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_iron_mine
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_iron_mine
+                production_method = pm_rail_transport_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_iron_mine
+            production_method = pm_rail_transport_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_lead_mine
+                production_method = pm_no_steam_automation
+            }
+            can_activate_production_method = {
+                building_type = building_lead_mine
+                production_method = pm_steam_donkey_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_lead_mine
+            production_method = pm_steam_donkey_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_lead_mine
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_lead_mine
+                production_method = pm_rail_transport_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_lead_mine
+            production_method = pm_rail_transport_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sulfur_mine
+                production_method = pm_no_steam_automation
+            }
+            can_activate_production_method = {
+                building_type = building_sulfur_mine
+                production_method = pm_steam_donkey_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_sulfur_mine
+            production_method = pm_steam_donkey_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sulfur_mine
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_sulfur_mine
+                production_method = pm_rail_transport_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_sulfur_mine
+            production_method = pm_rail_transport_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_copper_mine
+                production_method = pm_no_steam_automation
+            }
+            can_activate_production_method = {
+                building_type = building_copper_mine
+                production_method = pm_steam_donkey_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_copper_mine
+            production_method = pm_steam_donkey_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_copper_mine
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_copper_mine
+                production_method = pm_rail_transport_mine
+            }
+        }
+        activate_production_method = {
+            building_type = building_copper_mine
+            production_method = pm_rail_transport_mine
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coffee_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_coffee_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_coffee_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_cotton_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_cotton_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_cotton_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_dye_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_dye_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_dye_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_opium_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_opium_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_opium_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tea_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_tea_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_tea_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sugar_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_sugar_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_sugar_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_banana_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_banana_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_banana_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_silk_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_silk_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_silk_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_no_equipment
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_steam_donkey_building_logging_camp
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_steam_donkey_building_logging_camp
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_steam_donkey_building_logging_camp
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_chainsaws
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_chainsaws
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_rail_transport_building_logging_camp
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_rail_transport_building_logging_camp
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_rail_transport_building_logging_camp
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_log_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_log_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rubber_plantation
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_rubber_plantation
+                production_method = pm_steam_rail_transport
+            }
+        }
+        activate_production_method = {
+            building_type = building_rubber_plantation
+            production_method = pm_steam_rail_transport
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_unrefrigerated
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_storage_building_fishing_wharf
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_refrigerated_storage_building_fishing_wharf
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_storage_building_fishing_wharf
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_flash_freezing_building_fishing_wharf
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_flash_freezing_building_fishing_wharf
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_unrefrigerated
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_storage_building_whaling_station
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_refrigerated_storage_building_whaling_station
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_storage_building_whaling_station
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_rail_cars_building_whaling_station
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_refrigerated_rail_cars_building_whaling_station
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_rail_cars_building_whaling_station
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_flash_freezing_building_whaling_station
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_flash_freezing_building_whaling_station
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_oil_rig
+                production_method = pm_road_carts
+            }
+            can_activate_production_method = {
+                building_type = building_oil_rig
+                production_method = pm_rail_transport_building_oil_rig
+            }
+        }
+        activate_production_method = {
+            building_type = building_oil_rig
+            production_method = pm_rail_transport_building_oil_rig
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_oil_rig
+                production_method = pm_rail_transport_building_oil_rig
+            }
+            can_activate_production_method = {
+                building_type = building_oil_rig
+                production_method = pm_tanker_cars
+            }
+        }
+        activate_production_method = {
+            building_type = building_oil_rig
+            production_method = pm_tanker_cars
+        }
+    }
+}
+
+PM_automation_reduce = {
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_food_industry
+                production_method = pm_automated_bakery
+            }
+            can_activate_production_method = {
+                building_type = building_food_industry
+                production_method = pm_manual_dough_processing
+            }
+        }
+        activate_production_method = {
+            building_type = building_food_industry
+            production_method = pm_manual_dough_processing
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_textile_mill
+                production_method = pm_mechanized_looms
+            }
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_traditional_looms
+            }
+        }
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_traditional_looms
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_textile_mill
+                production_method = pm_automatic_power_looms
+            }
+            can_activate_production_method = {
+                building_type = building_textile_mill
+                production_method = pm_mechanized_looms
+            }
+        }
+        activate_production_method = {
+            building_type = building_textile_mill
+            production_method = pm_mechanized_looms
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_watertube_boiler_building_furniture_manufactory
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_rotary_valve_engine_building_furniture_manufactory
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_watertube_boiler_building_furniture_manufactory
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_watertube_boiler_building_furniture_manufactory
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_furniture_manufactory
+                production_method = pm_assembly_lines_building_furniture_manufactory
+            }
+            can_activate_production_method = {
+                building_type = building_furniture_manufactory
+                production_method = pm_rotary_valve_engine_building_furniture_manufactory
+            }
+        }
+        activate_production_method = {
+            building_type = building_furniture_manufactory
+            production_method = pm_rotary_valve_engine_building_furniture_manufactory
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_glassworks
+                production_method = pm_automatic_bottle_blowers
+            }
+            can_activate_production_method = {
+                building_type = building_glassworks
+                production_method = pm_manual_glassblowing
+            }
+        }
+        activate_production_method = {
+            building_type = building_glassworks
+            production_method = pm_manual_glassblowing
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_watertube_boiler_building_tooling_workshop
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_rotary_valve_engine_building_tooling_workshop
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_watertube_boiler_building_tooling_workshop
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_watertube_boiler_building_tooling_workshop
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tooling_workshop
+                production_method = pm_assembly_lines_building_tooling_workshop
+            }
+            can_activate_production_method = {
+                building_type = building_tooling_workshop
+                production_method = pm_rotary_valve_engine_building_tooling_workshop
+            }
+        }
+        activate_production_method = {
+            building_type = building_tooling_workshop
+            production_method = pm_rotary_valve_engine_building_tooling_workshop
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_paper_mill
+                production_method = pm_watertube_boiler_building_paper_mill
+            }
+            can_activate_production_method = {
+                building_type = building_paper_mill
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_paper_mill
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_paper_mill
+                production_method = pm_rotary_valve_engine_building_paper_mill
+            }
+            can_activate_production_method = {
+                building_type = building_paper_mill
+                production_method = pm_watertube_boiler_building_paper_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_paper_mill
+            production_method = pm_watertube_boiler_building_paper_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_steel_mill
+                production_method = pm_watertube_boiler_building_steel_mill
+            }
+            can_activate_production_method = {
+                building_type = building_steel_mill
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_steel_mill
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_steel_mill
+                production_method = pm_rotary_valve_engine_building_steel_mill
+            }
+            can_activate_production_method = {
+                building_type = building_steel_mill
+                production_method = pm_watertube_boiler_building_steel_mill
+            }
+        }
+        activate_production_method = {
+            building_type = building_steel_mill
+            production_method = pm_watertube_boiler_building_steel_mill
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_watertube_boiler_building_motor_industry
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_rotary_valve_engine_building_motor_industry
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_watertube_boiler_building_motor_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_watertube_boiler_building_motor_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_motor_industry
+                production_method = pm_assembly_lines_building_motor_industry
+            }
+            can_activate_production_method = {
+                building_type = building_motor_industry
+                production_method = pm_rotary_valve_engine_building_motor_industry
+            }
+        }
+        activate_production_method = {
+            building_type = building_motor_industry
+            production_method = pm_rotary_valve_engine_building_motor_industry
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_automotive_industry
+                production_method = pm_assembly_lines_building_automotive_industry
+            }
+            can_activate_production_method = {
+                building_type = building_automotive_industry
+                production_method = pm_automation_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_automotive_industry
+            production_method = pm_automation_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_tools_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_tools_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rye_farm
+                production_method = pm_compression_ignition_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_rye_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_rye_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_tools_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_tools_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_wheat_farm
+                production_method = pm_compression_ignition_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_wheat_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_wheat_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rice_farm
+                production_method = pm_tools_building_rice_farm
+            }
+            can_activate_production_method = {
+                building_type = building_rice_farm
+                production_method = pm_tools_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_rice_farm
+            production_method = pm_tools_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rice_farm
+                production_method = pm_steam_threshers_building_rice_farm
+            }
+            can_activate_production_method = {
+                building_type = building_rice_farm
+                production_method = pm_tools_building_rice_farm
+            }
+        }
+        activate_production_method = {
+            building_type = building_rice_farm
+            production_method = pm_tools_building_rice_farm
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_tools_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_tools_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_maize_farm
+                production_method = pm_compression_ignition_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_maize_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_maize_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_tools
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_tools_disabled
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_tools_disabled
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_steam_threshers
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_tools
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_tools
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_steam_threshers
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_steam_threshers
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_millet_farm
+                production_method = pm_compression_ignition_tractors
+            }
+            can_activate_production_method = {
+                building_type = building_millet_farm
+                production_method = pm_tractors
+            }
+        }
+        activate_production_method = {
+            building_type = building_millet_farm
+            production_method = pm_tractors
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_barbed_wire_fences
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_standard_fences
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_standard_fences
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_electric_fencing
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_barbed_wire_fences
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_barbed_wire_fences
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_storage_building_livestock_ranch
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_unrefrigerated
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_unrefrigerated
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_rail_cars_building_livestock_ranch
+            }
+            can_activate_production_method = {
+                building_type = building_livestock_ranch
+                production_method = pm_refrigerated_storage_building_livestock_ranch
+            }
+        }
+        activate_production_method = {
+            building_type = building_livestock_ranch
+            production_method = pm_refrigerated_storage_building_livestock_ranch
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_vineyard
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_vineyard
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_vineyard
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coal_mine
+                production_method = pm_steam_donkey_building_coal_mine
+            }
+            can_activate_production_method = {
+                building_type = building_coal_mine
+                production_method = pm_no_steam_automation
+            }
+        }
+        activate_production_method = {
+            building_type = building_coal_mine
+            production_method = pm_no_steam_automation
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coal_mine
+                production_method = pm_rail_transport_mine
+            }
+            can_activate_production_method = {
+                building_type = building_coal_mine
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_coal_mine
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_iron_mine
+                production_method = pm_steam_donkey_mine
+            }
+            can_activate_production_method = {
+                building_type = building_iron_mine
+                production_method = pm_no_steam_automation
+            }
+        }
+        activate_production_method = {
+            building_type = building_iron_mine
+            production_method = pm_no_steam_automation
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_iron_mine
+                production_method = pm_rail_transport_mine
+            }
+            can_activate_production_method = {
+                building_type = building_iron_mine
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_iron_mine
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_lead_mine
+                production_method = pm_steam_donkey_mine
+            }
+            can_activate_production_method = {
+                building_type = building_lead_mine
+                production_method = pm_no_steam_automation
+            }
+        }
+        activate_production_method = {
+            building_type = building_lead_mine
+            production_method = pm_no_steam_automation
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_lead_mine
+                production_method = pm_rail_transport_mine
+            }
+            can_activate_production_method = {
+                building_type = building_lead_mine
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_lead_mine
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sulfur_mine
+                production_method = pm_steam_donkey_mine
+            }
+            can_activate_production_method = {
+                building_type = building_sulfur_mine
+                production_method = pm_no_steam_automation
+            }
+        }
+        activate_production_method = {
+            building_type = building_sulfur_mine
+            production_method = pm_no_steam_automation
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sulfur_mine
+                production_method = pm_rail_transport_mine
+            }
+            can_activate_production_method = {
+                building_type = building_sulfur_mine
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_sulfur_mine
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_copper_mine
+                production_method = pm_steam_donkey_mine
+            }
+            can_activate_production_method = {
+                building_type = building_copper_mine
+                production_method = pm_no_steam_automation
+            }
+        }
+        activate_production_method = {
+            building_type = building_copper_mine
+            production_method = pm_no_steam_automation
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_copper_mine
+                production_method = pm_rail_transport_mine
+            }
+            can_activate_production_method = {
+                building_type = building_copper_mine
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_copper_mine
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_coffee_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_coffee_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_coffee_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_cotton_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_cotton_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_cotton_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_dye_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_dye_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_dye_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_opium_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_opium_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_opium_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_tea_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_tea_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_tea_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_sugar_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_sugar_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_sugar_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_banana_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_banana_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_banana_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_silk_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_silk_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_silk_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_steam_donkey_building_logging_camp
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_no_equipment
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_no_equipment
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_chainsaws
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_steam_donkey_building_logging_camp
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_steam_donkey_building_logging_camp
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_rail_transport_building_logging_camp
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_logging_camp
+                production_method = pm_log_carts
+            }
+            can_activate_production_method = {
+                building_type = building_logging_camp
+                production_method = pm_rail_transport_building_logging_camp
+            }
+        }
+        activate_production_method = {
+            building_type = building_logging_camp
+            production_method = pm_rail_transport_building_logging_camp
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_rubber_plantation
+                production_method = pm_steam_rail_transport
+            }
+            can_activate_production_method = {
+                building_type = building_rubber_plantation
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_rubber_plantation
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_storage_building_fishing_wharf
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_unrefrigerated
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_unrefrigerated
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_storage_building_fishing_wharf
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_refrigerated_storage_building_fishing_wharf
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_fishing_wharf
+                production_method = pm_flash_freezing_building_fishing_wharf
+            }
+            can_activate_production_method = {
+                building_type = building_fishing_wharf
+                production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+            }
+        }
+        activate_production_method = {
+            building_type = building_fishing_wharf
+            production_method = pm_refrigerated_rail_cars_building_fishing_wharf
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_storage_building_whaling_station
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_unrefrigerated
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_unrefrigerated
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_rail_cars_building_whaling_station
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_storage_building_whaling_station
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_refrigerated_storage_building_whaling_station
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_whaling_station
+                production_method = pm_flash_freezing_building_whaling_station
+            }
+            can_activate_production_method = {
+                building_type = building_whaling_station
+                production_method = pm_refrigerated_rail_cars_building_whaling_station
+            }
+        }
+        activate_production_method = {
+            building_type = building_whaling_station
+            production_method = pm_refrigerated_rail_cars_building_whaling_station
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_oil_rig
+                production_method = pm_rail_transport_building_oil_rig
+            }
+            can_activate_production_method = {
+                building_type = building_oil_rig
+                production_method = pm_road_carts
+            }
+        }
+        activate_production_method = {
+            building_type = building_oil_rig
+            production_method = pm_road_carts
+        }
+    }
+    if = {
+        limit = {
+            is_production_method_active = {
+                building_type = building_oil_rig
+                production_method = pm_tanker_cars
+            }
+            can_activate_production_method = {
+                building_type = building_oil_rig
+                production_method = pm_rail_transport_building_oil_rig
+            }
+        }
+        activate_production_method = {
+            building_type = building_oil_rig
+            production_method = pm_rail_transport_building_oil_rig
+        }
+    }
+}

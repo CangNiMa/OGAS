@@ -818,6 +818,88 @@ paper_price_prediction = {
     }
 }
 
+services_price_prediction = {
+    if = {
+        limit = {
+            scope:state_services_production_prediction < scope:state_services_consumption_prediction
+        }
+        value = scope:state_services_production_prediction
+        subtract = scope:state_services_consumption_prediction
+        divide = {
+            value = scope:state_services_production_prediction
+            min = 0.1
+        }
+        multiply = -0.75
+        max = 0.75
+        add = 1
+    }
+    else_if = {
+        limit = {
+            scope:state_services_production_prediction > scope:state_services_consumption_prediction
+        }
+        value = scope:state_services_production_prediction
+        subtract = scope:state_services_consumption_prediction
+        divide = {
+            value = scope:state_services_consumption_prediction
+            min = 0.1
+        }
+        multiply = -0.75
+        min = -0.75
+        add = 1
+    }
+    else = {
+        value = 1
+    }
+    multiply = {
+        value = 1
+        subtract = {
+            value = state.modifier:state_market_access_price_impact
+            multiply = state.market_access
+        }
+        multiply = services_base_price
+    }
+    add = {
+        value = state.modifier:state_market_access_price_impact
+        multiply = state.market_access
+        multiply = services_base_price
+        multiply = {
+            value = {
+                if = {
+                    limit = {
+                        scope:market_services_production_prediction < scope:market_services_consumption_prediction
+                    }
+                    value = scope:market_services_production_prediction
+                    subtract = scope:market_services_consumption_prediction
+                    divide = {
+                        value = scope:market_services_production_prediction
+                        min = 0.1
+                    }
+                    multiply = -0.75
+                    max = 0.75
+                    add = 1
+                }
+                else_if = {
+                    limit = {
+                        scope:market_services_production_prediction > scope:market_services_consumption_prediction
+                    }
+                    value = scope:market_services_production_prediction
+                    subtract = scope:market_services_consumption_prediction
+                    divide = {
+                        value = scope:market_services_consumption_prediction
+                        min = 0.1
+                    }
+                    multiply = -0.75
+                    min = -0.75
+                    add = 1
+                }
+                else = {
+                    value = 1
+                }
+            }
+        }
+    }
+}
+
 transportation_price_prediction = {
     if = {
         limit = {
@@ -1624,6 +1706,88 @@ lead_price_prediction = {
                     subtract = scope:market_lead_consumption_prediction
                     divide = {
                         value = scope:market_lead_consumption_prediction
+                        min = 0.1
+                    }
+                    multiply = -0.75
+                    min = -0.75
+                    add = 1
+                }
+                else = {
+                    value = 1
+                }
+            }
+        }
+    }
+}
+
+copper_price_prediction = {
+    if = {
+        limit = {
+            scope:state_copper_production_prediction < scope:state_copper_consumption_prediction
+        }
+        value = scope:state_copper_production_prediction
+        subtract = scope:state_copper_consumption_prediction
+        divide = {
+            value = scope:state_copper_production_prediction
+            min = 0.1
+        }
+        multiply = -0.75
+        max = 0.75
+        add = 1
+    }
+    else_if = {
+        limit = {
+            scope:state_copper_production_prediction > scope:state_copper_consumption_prediction
+        }
+        value = scope:state_copper_production_prediction
+        subtract = scope:state_copper_consumption_prediction
+        divide = {
+            value = scope:state_copper_consumption_prediction
+            min = 0.1
+        }
+        multiply = -0.75
+        min = -0.75
+        add = 1
+    }
+    else = {
+        value = 1
+    }
+    multiply = {
+        value = 1
+        subtract = {
+            value = state.modifier:state_market_access_price_impact
+            multiply = state.market_access
+        }
+        multiply = copper_base_price
+    }
+    add = {
+        value = state.modifier:state_market_access_price_impact
+        multiply = state.market_access
+        multiply = copper_base_price
+        multiply = {
+            value = {
+                if = {
+                    limit = {
+                        scope:market_copper_production_prediction < scope:market_copper_consumption_prediction
+                    }
+                    value = scope:market_copper_production_prediction
+                    subtract = scope:market_copper_consumption_prediction
+                    divide = {
+                        value = scope:market_copper_production_prediction
+                        min = 0.1
+                    }
+                    multiply = -0.75
+                    max = 0.75
+                    add = 1
+                }
+                else_if = {
+                    limit = {
+                        scope:market_copper_production_prediction > scope:market_copper_consumption_prediction
+                    }
+                    value = scope:market_copper_production_prediction
+                    subtract = scope:market_copper_consumption_prediction
+                    divide = {
+                        value = scope:market_copper_consumption_prediction
                         min = 0.1
                     }
                     multiply = -0.75
@@ -3592,88 +3756,6 @@ luxury_furniture_price_prediction = {
                     subtract = scope:market_luxury_furniture_consumption_prediction
                     divide = {
                         value = scope:market_luxury_furniture_consumption_prediction
-                        min = 0.1
-                    }
-                    multiply = -0.75
-                    min = -0.75
-                    add = 1
-                }
-                else = {
-                    value = 1
-                }
-            }
-        }
-    }
-}
-
-gold_price_prediction = {
-    if = {
-        limit = {
-            scope:state_gold_production_prediction < scope:state_gold_consumption_prediction
-        }
-        value = scope:state_gold_production_prediction
-        subtract = scope:state_gold_consumption_prediction
-        divide = {
-            value = scope:state_gold_production_prediction
-            min = 0.1
-        }
-        multiply = -0.75
-        max = 0.75
-        add = 1
-    }
-    else_if = {
-        limit = {
-            scope:state_gold_production_prediction > scope:state_gold_consumption_prediction
-        }
-        value = scope:state_gold_production_prediction
-        subtract = scope:state_gold_consumption_prediction
-        divide = {
-            value = scope:state_gold_consumption_prediction
-            min = 0.1
-        }
-        multiply = -0.75
-        min = -0.75
-        add = 1
-    }
-    else = {
-        value = 1
-    }
-    multiply = {
-        value = 1
-        subtract = {
-            value = state.modifier:state_market_access_price_impact
-            multiply = state.market_access
-        }
-        multiply = gold_base_price
-    }
-    add = {
-        value = state.modifier:state_market_access_price_impact
-        multiply = state.market_access
-        multiply = gold_base_price
-        multiply = {
-            value = {
-                if = {
-                    limit = {
-                        scope:market_gold_production_prediction < scope:market_gold_consumption_prediction
-                    }
-                    value = scope:market_gold_production_prediction
-                    subtract = scope:market_gold_consumption_prediction
-                    divide = {
-                        value = scope:market_gold_production_prediction
-                        min = 0.1
-                    }
-                    multiply = -0.75
-                    max = 0.75
-                    add = 1
-                }
-                else_if = {
-                    limit = {
-                        scope:market_gold_production_prediction > scope:market_gold_consumption_prediction
-                    }
-                    value = scope:market_gold_production_prediction
-                    subtract = scope:market_gold_consumption_prediction
-                    divide = {
-                        value = scope:market_gold_consumption_prediction
                         min = 0.1
                     }
                     multiply = -0.75

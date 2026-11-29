@@ -1,12 +1,4 @@
-﻿pm_early_trains_state_infrastructure_add = 20
-pm_steam_trains_state_infrastructure_add = 25
-pm_steam_trains_principle_transport_3_state_infrastructure_add = 30
-pm_electric_trains_state_infrastructure_add = 30
-pm_electric_trains_principle_transport_3_state_infrastructure_add = 40
-pm_diesel_trains_state_infrastructure_add = 40
-pm_diesel_trains_principle_transport_3_state_infrastructure_add = 55
-
-available_railway_infrastructure_output = {
+﻿available_railway_infrastructure_output = {
 	#find basic infrastructure output
 	if = {
 		limit = {

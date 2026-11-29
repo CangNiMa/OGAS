@@ -1,0 +1,2845 @@
+﻿OGAS_default_pm_tolerance_manager = {
+    set_variable = {
+        name = pm_tolerance_building_food_industry_pmg_base_building_food_industry
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_food_industry_pmg_canning
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_food_industry_pmg_distillery
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_glassworks_pmg_base_building_glassworks
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_chemical_plant_pmg_fertilizer_production
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_steel_mill_pmg_steelmaking_process
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_shipyard_pmg_base_building_shipyard
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_automotive_industry_pmg_automobile_production
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_automotive_industry_pmg_aeroplanes
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_automotive_industry_pmg_tanks
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_electrics_industry_pmg_telephones_category
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_electrics_industry_pmg_radios_category
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_vineyard_pmg_base_building_vineyard
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_urban_center_pmg_amenities
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_urban_center_pmg_street_lighting
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_urban_center_pmg_public_transport
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_art_academy_pmg_base_building_art_academy
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_logging_camp_pmg_hardwood
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
+        value = 0
+    }
+    set_variable = {
+        name = pm_tolerance_building_railway_pmg_passenger_trains
+        value = 0
+    }
+}
+
+OGAS_advance_all_pm_tolerance = {
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_base_building_food_industry
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_base_building_food_industry
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_base_building_food_industry
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_base_building_food_industry = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_base_building_food_industry
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_canning = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_canning
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_canning = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_canning
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_canning = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_canning
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_canning = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_canning
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_distillery = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_distillery
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_distillery = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_distillery
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_distillery = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_distillery
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_food_industry_pmg_distillery = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_food_industry_pmg_distillery
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_base_building_textile_mill = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_base_building_textile_mill
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_textile_mill_pmg_luxury_building_textile_mill
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_base_building_furniture_manufactory
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_furniture_manufactory_pmg_luxury_building_furniture_manufactory
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_base_building_glassworks
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_base_building_glassworks
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_base_building_glassworks
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_base_building_glassworks = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_base_building_glassworks
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_glassworks_pmg_luxury_building_glassworks = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_glassworks_pmg_luxury_building_glassworks
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_tooling_workshop_pmg_base_building_tooling_workshop
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_paper_mill_pmg_base_building_paper_mill = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_paper_mill_pmg_base_building_paper_mill
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_chemical_plant_pmg_fertilizer_production
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_chemical_plant_pmg_fertilizer_production
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_chemical_plant_pmg_fertilizer_production
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_chemical_plant_pmg_fertilizer_production = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_chemical_plant_pmg_fertilizer_production
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_explosives_factory_pmg_explosives_building_chemical_plant
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_dyes
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_synthetics_plant_pmg_synthetic_silk = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_synthetics_plant_pmg_synthetic_silk
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_steel_mill_pmg_steelmaking_process
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_steel_mill_pmg_steelmaking_process
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_steel_mill_pmg_steelmaking_process
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_steel_mill_pmg_steelmaking_process = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_steel_mill_pmg_steelmaking_process
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_motor_industry_pmg_base_building_motor_industry = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_motor_industry_pmg_base_building_motor_industry
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_shipyard_pmg_base_building_shipyard
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_shipyard_pmg_base_building_shipyard
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_shipyard_pmg_base_building_shipyard
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_shipyard_pmg_base_building_shipyard = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_shipyard_pmg_base_building_shipyard
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_automobile_production = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_automobile_production
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_automobile_production = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_automobile_production
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_automobile_production = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_automobile_production
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_automobile_production = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_automobile_production
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_aeroplanes
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_aeroplanes
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_aeroplanes
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_aeroplanes = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_aeroplanes
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_tanks = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_tanks
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_tanks = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_tanks
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_tanks = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_tanks
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_automotive_industry_pmg_tanks = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_automotive_industry_pmg_tanks
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_telephones_category = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_telephones_category
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_telephones_category = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_telephones_category
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_telephones_category = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_telephones_category
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_telephones_category = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_telephones_category
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_radios_category = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_radios_category
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_radios_category = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_radios_category
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_radios_category = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_radios_category
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_electrics_industry_pmg_radios_category = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_electrics_industry_pmg_radios_category
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_base_building_rye_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_base_building_rye_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_rye_farm_pmg_secondary_building_rye_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_base_building_wheat_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_wheat_farm_pmg_secondary_building_wheat_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_base_building_rice_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_base_building_rice_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_rice_farm_pmg_secondary_building_rice_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_base_building_maize_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_base_building_maize_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_maize_farm_pmg_secondary_building_maize_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_base_building_millet_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_base_building_millet_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_millet_farm_pmg_secondary_building_millet_farm
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_base_building_livestock_ranch
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_livestock_ranch_pmg_sheep_ranch = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_livestock_ranch_pmg_sheep_ranch
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_vineyard_pmg_base_building_vineyard
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_vineyard_pmg_base_building_vineyard
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_vineyard_pmg_base_building_vineyard
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_vineyard_pmg_base_building_vineyard = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_vineyard_pmg_base_building_vineyard
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_mining_equipment_building_coal_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_coal_mine_pmg_explosives_building_coal_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_mining_equipment_building_iron_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_iron_mine_pmg_explosives_building_iron_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_mining_equipment_building_lead_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_lead_mine_pmg_explosives_building_lead_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_mining_equipment_building_sulfur_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_sulfur_mine_pmg_explosives_building_sulfur_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_mining_equipment_building_copper_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_copper_mine_pmg_explosives_building_copper_mine
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_base_building_coffee_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_coffee_plantation_pmg_drying_coffee_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_cotton_plantation_pmg_base_building_cotton_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_dye_plantation_pmg_base_building_dye_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_opium_plantation_pmg_base_building_opium_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_tea_plantation_pmg_base_building_tea_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_base_building_tobacco_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_manufacture_tobacco
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_tobacco_plantation_pmg_working_conditions_tobacco
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_base_building_sugar_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_sugar_plantation_pmg_refinement_building_sugar_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_banana_plantation_pmg_base_building_banana_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_silk_plantation_pmg_base_building_silk_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_amenities = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_amenities
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_amenities = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_amenities
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_amenities = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_amenities
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_amenities = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_amenities
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_street_lighting = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_street_lighting
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_street_lighting = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_street_lighting
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_street_lighting = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_street_lighting
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_street_lighting = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_street_lighting
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_public_transport = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_public_transport
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_public_transport = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_public_transport
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_public_transport = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_public_transport
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_urban_center_pmg_public_transport = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_urban_center_pmg_public_transport
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_base_building_art_academy
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_base_building_art_academy
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_base_building_art_academy
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_base_building_art_academy = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_base_building_art_academy
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3 = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3 = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3 = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3 = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_art_academy_pmg_principle_freedom_of_movement_3
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_base_building_logging_camp = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_base_building_logging_camp
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_hardwood = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_hardwood
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_hardwood = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_hardwood
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_hardwood = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_hardwood
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_logging_camp_pmg_hardwood = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_logging_camp_pmg_hardwood
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_rubber_plantation_pmg_base_building_rubber_plantation
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_fishing_wharf_pmg_base_building_fishing_wharf
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_whaling_station_pmg_base_building_whaling_station = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_whaling_station_pmg_base_building_whaling_station
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_oil_rig_pmg_base_building_oil_rig = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_oil_rig_pmg_base_building_oil_rig
+            value = 0
+        }
+    }
+    if = {
+        limit = {
+            root.var:pm_tolerance_building_railway_pmg_passenger_trains = 0
+        }
+        set_variable = {
+            name = pm_tolerance_building_railway_pmg_passenger_trains
+            value = pm_upgrade_tolerance_high
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_railway_pmg_passenger_trains = pm_upgrade_tolerance_high
+        }
+        set_variable = {
+            name = pm_tolerance_building_railway_pmg_passenger_trains
+            value = pm_upgrade_tolerance_medium
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_railway_pmg_passenger_trains = pm_upgrade_tolerance_medium
+        }
+        set_variable = {
+            name = pm_tolerance_building_railway_pmg_passenger_trains
+            value = pm_upgrade_tolerance_low
+        }
+    }
+    else_if = {
+        limit = {
+            root.var:pm_tolerance_building_railway_pmg_passenger_trains = pm_upgrade_tolerance_low
+        }
+        set_variable = {
+            name = pm_tolerance_building_railway_pmg_passenger_trains
+            value = 0
+        }
+    }
+}

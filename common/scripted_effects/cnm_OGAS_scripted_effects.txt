@@ -1,17 +1,5 @@
 ﻿cnm_default_pm_manager = {
 	set_variable = {
-		name = cnm_upgrade_tolerance_pm_manager
-		value = pm_upgrade_tolerance_high
-	}
-	set_variable = {
-		name = cnm_upgrade_pm_manager
-		value = 0
-	}
-	set_variable = {
-		name = cnm_balance_pm_manager
-		value = 0
-	}
-	set_variable = {
 		name = cnm_workforce_employment_pm_manager
 		value = 1
 	}
@@ -32,11 +20,27 @@ cnm_default_construct_manager = {
 		value = 0
 	}
 	set_variable = {
-		name = cnm_auto_railway_manager
+		name = cnm_auto_railway_pm_manager
+		value = 0
+	}
+	set_variable = {
+		name = cnm_auto_railway_expand_manager
 		value = 0
 	}
 	set_variable = {
 		name = cnm_auto_construction_sector_manager
+		value = 0
+	}
+	set_variable = {
+		name = cnm_auto_construction_sector_pm_manager
+		value = 0
+	}
+	set_variable = {
+		name = cnm_auto_power_plant_pm_manager
+		value = 0
+	}
+	set_variable = {
+		name = cnm_auto_power_plant_expand_manager
 		value = 0
 	}
 	set_variable = {
@@ -75,4 +79,10 @@ cnm_default_construct_manager = {
 }
 cnm_default_building_manager = {
 	OGAS_default_building_weight_manager = yes
+}
+cnm_default_all = {
+	cnm_default_building_manager = yes
+	cnm_default_construct_manager = yes
+	cnm_default_pm_manager = yes
+	OGAS_default_pm_tolerance_manager = yes
 }

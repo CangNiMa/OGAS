@@ -1,6 +1,6 @@
 ﻿l_russian:
 
-je_cnm_construct_manager: "OGAS $pmg_automation$ $concept_construct$"
+je_cnm_construct_manager: "OGAS $concept_construct$"
 #je_cnm_construct_manager_status_desc: "$construction_unit_price$\n$construct_power_queue_price$\n$construct_power_cost$\n$OGAS_building_unit_config$\n$OGAS_building_queue_config$"
 je_cnm_construct_manager_status_desc: "$OGAS_building_unit_config$\n$OGAS_building_queue_config$"
 construction_unit_price: "$concept_construction$ unitprice@money![Scope.GetCountry.MakeScope.ScriptValue('cnm_current_construct_power_unit_price')|D]"
@@ -12,24 +12,10 @@ OGAS_building_queue_config: "$concept_construction_queue$ time: [Scope.GetCountr
 construct_manager: "+1 best $concept_building_balance_profit$ $concept_building$"
 construct_manager_desc: "$AUTO_EXPAND$ one highest $concept_building_balance_profit$ $concept_building$"
 
-add_best_building_construction_sector: "+1 best $building_construction_sector$"
-add_best_building_construction_sector_desc: "$AUTO_EXPAND$ one best unit cost $concept_construction$ $building_construction_sector$"
 
 active_auto_construct_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_construct_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_construct_manager_no_icon$"
-active_auto_construct_manager_no_icon: "$pmg_automation$ $concept_construct$"
-active_auto_construct_manager_desc: "OGAS will $pmg_automation$ fill the $concept_construction_queue$ with best $concept_building_balance_profit$$concept_building$. If there is no $concept_construct$, it indicates that there are too many prohibited conditions for the building. You can use $construct_manager$ for quick check.\nThis function run after vanilla $AUTO_EXPAND$ and $active_auto_railway_manager_no_icon$."
-
-active_auto_railway_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_railway_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_railway_manager_no_icon$"
-active_auto_railway_manager_no_icon: "$pmg_automation$ $building_railway$ $concept_infrastructure$"
-active_auto_railway_manager_desc: "$pmg_automation$$concept_construct$$building_railway$,$INCREASE$ $concept_infrastructure$.\nThis function run after vanilla $AUTO_EXPAND$, but run before $je_cnm_construct_manager$.\nPlease note, $building_railway$ $concept_construct$ by this function is different from $building_railway$ $concept_construct$ by $je_cnm_construct_manager$ based on $concept_building_balance_profit$."
-
-active_auto_construction_sector_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_construction_sector_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_construction_sector_manager_no_icon$"
-active_auto_construction_sector_manager_no_icon: "$pmg_automation$ $building_construction_sector$"
-active_auto_construction_sector_manager_desc: "$pmg_automation$$concept_construct$$building_construction_sector$, if you have enough $BALANCE$ and $TRIGGER_HAS_WASTED_CONSTRUCTION_NOT$。"
-
-
-add_best_contruction: "+1 Optimal $building_construction_sector$"
-add_best_contruction_desc: "$concept_construct$ one cheapest unit-price $building_construction_sector$."
+active_auto_construct_manager_no_icon: "$concept_construct$"
+active_auto_construct_manager_desc: "OGAS will fill the $concept_construction_queue$ with best $concept_building_balance_profit$$concept_building$. If there is no $concept_construct$, it indicates that there are too many prohibited conditions for the building. You can use $construct_manager$ for quick check.\nThis function run after vanilla $AUTO_EXPAND$ and $active_auto_railway_pm_manager_no_icon$."
 
 active_ban_construct_power_low: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_construct_rule_ban_construct_power_low').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]Ban $concept_construction$ low"
 active_ban_construct_power_low_desc: "$je_cnm_construct_manager$ will not select state with $state_construction_mult$ < 0"

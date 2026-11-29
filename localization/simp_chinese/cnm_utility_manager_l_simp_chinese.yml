@@ -1,0 +1,26 @@
+﻿l_simp_chinese:
+je_cnm_utility_manager: "OGAS $concept_infrastructure$"
+je_cnm_utility_manager_reason: "$pmg_automation$$CHANGE$$concept_infrastructure$及公共事业：$building_railway$、$building_power_plant$、$building_construction_sector$。"
+
+active_auto_railway_pm_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_railway_pm_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_railway_pm_manager_no_icon$"
+active_auto_railway_pm_manager_no_icon: "@ogas_auto_building_railway!$building_railway$$concept_production_method$$CHANGE$"
+active_auto_railway_pm_manager_desc: "$concept_construct$$building_railway$，$INCREASE$$concept_infrastructure$。\n本功能在原版$AUTO_EXPAND$之后、$je_cnm_construct_manager$之前运行。"
+active_auto_railway_expand_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_railway_expand_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_railway_expand_manager_no_icon$"
+active_auto_railway_expand_manager_no_icon: "@ogas_auto_building_railway!$building_railway$$AUTO_EXPAND$"
+active_auto_railway_expand_manager_desc: "$concept_construct$新的$building_railway$来补满$concept_infrastructure$。注意：这与$je_cnm_construct_manager$基于$concept_building_balance_profit$建造的$building_railway$不同。"
+
+active_auto_power_plant_pm_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_power_plant_pm_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_power_plant_pm_manager_no_icon$"
+active_auto_power_plant_pm_manager_no_icon: "@ogas_auto_building_power_plant!$building_power_plant$$concept_production_method$$CHANGE$"
+active_auto_power_plant_pm_manager_desc: "$pmg_automation$$CHANGE$$building_power_plant$$concept_production_method$为更高出力，当本地$electricity$过高时。"
+active_auto_power_plant_expand_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_power_plant_expand_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_power_plant_expand_manager_no_icon$"
+active_auto_power_plant_expand_manager_no_icon: "@ogas_auto_building_power_plant!$building_power_plant$$AUTO_EXPAND$"
+active_auto_power_plant_expand_manager_desc: "$AUTO_EXPAND$新的$building_power_plant$，当本地$electricity$过高时。"
+
+add_best_construction_sector: "+1最优@ogas_auto_building_construction_sector!$building_construction_sector$"
+add_best_construction_sector_desc: "$concept_construct$一个最便宜单价的$building_construction_sector$。"
+active_auto_construction_sector_pm_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_construction_sector_pm_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_construction_sector_pm_manager_no_icon$"
+active_auto_construction_sector_pm_manager_no_icon: "@ogas_auto_building_construction_sector!$building_construction_sector$$concept_production_method$$CHANGE$"
+active_auto_construction_sector_pm_manager_desc: "$pmg_automation$$CHANGE$$building_construction_sector$$concept_production_method$为性价比最高的一项。"
+active_auto_construction_sector_manager: "[SelectLocalization( EqualTo_CFixedPoint( Scope.GetCountry.MakeScope.Var('cnm_auto_construction_sector_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$active_auto_construction_sector_manager_no_icon$"
+active_auto_construction_sector_manager_no_icon: "@ogas_auto_building_construction_sector!$building_construction_sector$$AUTO_EXPAND$"
+active_auto_construction_sector_manager_desc: "$concept_construct$$building_construction_sector$，如果你有充足$BALANCE$并且$TRIGGER_HAS_WASTED_CONSTRUCTION_NOT$。"

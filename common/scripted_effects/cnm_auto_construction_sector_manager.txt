@@ -2,8 +2,10 @@
     if = {
         limit = {
             net_total_income > cnm_current_construct_sector_unit_price
+            construction_queue_government_duration < root.var:OGAS_building_queue_config
         }
-        if = {
+        # 轮训扩建所有可扩建的建造部门，直到不剩任何一个
+        while = {
             limit = {
                 any_scope_state = {
                     any_scope_building = {
@@ -15,12 +17,14 @@
             }
             cnm_find_best_building_construction_sector = yes
         }
-        else_if = {
+        # 没有可扩建的建造部门时，才在还没有建造部门的州新建
+        if = {
             limit = {
                 any_scope_state = {
                     cnm_state_available_workers > 5000
                     cnm_base_state_can_build_rule = yes
                     can_construct_building = building_construction_sector
+                    cnm_state_can_building_construction_sector = yes
                 }
             }
             ordered_scope_state = {
@@ -28,6 +32,7 @@
                     cnm_state_available_workers > 5000
                     cnm_base_state_can_build_rule = yes
                     can_construct_building = building_construction_sector
+                    cnm_state_can_building_construction_sector = yes
                 }
                 order_by = cnm_state_available_workers
                 max = 1

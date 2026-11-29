@@ -1,5 +1,4 @@
-﻿auto_railway_manager = {
-    clear_variable_list = OGAS_possible_railway_list
+﻿auto_railway_pm_manager = {
     every_scope_state = {
         limit = {
             infrastructure_delta <= 0
@@ -119,6 +118,22 @@
                     name = OGAS_possible_railway_list
                     target = prev
                 }
+            }
+        }
+    }
+}
+
+auto_railway_expand_manager = {
+    clear_variable_list = OGAS_possible_railway_list
+    every_scope_state = {
+        limit = {
+            infrastructure_delta <= 0
+            cnm_state_can_building_railway = yes
+        }
+        owner = {
+            add_to_variable_list = {
+                name = OGAS_possible_railway_list
+                target = prev
             }
         }
     }

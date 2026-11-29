@@ -1,0 +1,405 @@
+﻿texticon = {
+    icon = ogas_auto_building_food_industry
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/food_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_textile_mill
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/textile_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_furniture_manufactory
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/furniture_manufacturies.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_glassworks
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/glassworks.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_tooling_workshop
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/tooling_workshops.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_paper_mill
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/paper_mills.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_chemical_plant
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/chemicals_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_explosives_factory
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/explosives_factory.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_synthetics_plant
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/synthetics_plants.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_steel_mill
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/steel_mills.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_motor_industry
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/motor_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_shipyard
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/shipyards.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_automotive_industry
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/vehicles_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_electrics_industry
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/electrics_industry.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_rye_farm
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/rye_farm.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_wheat_farm
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/wheat_farm.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_rice_farm
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/rice_farm.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_maize_farm
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/maize_farm.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_millet_farm
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/millet_farm.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_livestock_ranch
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/cattle_ranch.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_vineyard
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/vineyards.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_coal_mine
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/coal_mine.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_copper_mine
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/copper_mine.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_iron_mine
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/iron_mine.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_lead_mine
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/lead_mine.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_sulfur_mine
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/sulfur_mine.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_coffee_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/coffee_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_cotton_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/cotton_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_dye_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/dye_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_opium_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/opium_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_tea_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/tea_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_tobacco_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/tobacco_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_sugar_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/sugar_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_banana_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/banana_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_silk_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/silk_plantation.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_art_academy
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/building_arts_academy.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_logging_camp
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/logging_camp.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_rubber_plantation
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/rubber_lodge.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_fishing_wharf
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/fishing_wharf.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_whaling_station
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/whaling_station.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_oil_rig
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/oil_rig.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_construction_sector
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/construction_camp.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_power_plant
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/power_plant.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_railway
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/building_railway.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
+texticon = {
+    icon = ogas_auto_building_urban_center
+    iconsize = {
+        texture = "gfx/interface/icons/building_icons/urban_center.dds"
+        size = { 25 25 }
+        offset = { 0 7 }
+        fontsize = 18
+    }
+}
