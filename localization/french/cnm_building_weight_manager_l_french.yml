@@ -1,7 +1,7 @@
 ﻿l_french:
  je_OGAS_building_weight_manager: "OGAS $concept_construct$ $OPTIONS$"
- je_OGAS_building_weight_manager_reason: "You can change the weight of $concept_building$ you want to build. $concept_building$ that weight <= 0 will not be selected by OGAS."
- increase_building_OGAS_desc: "Increase weight 0.1"
- decrease_building_OGAS_desc: "decrease weight 0.1"
+ je_OGAS_building_weight_manager_reason: "Vous pouvez modifier le poids du $concept_building$ que vous souhaitez construire. Un $concept_building$ dont le poids <= 0 ne sera pas sélectionné par OGAS."
+ increase_building_OGAS_desc: "Augmenter le poids 0.1"
+ decrease_building_OGAS_desc: "Réduire le poids 0.1"
  default_all_building_weight: "$OPTION_DEFAULT$"
  default_all_building_weight_desc: "$OPTION_DEFAULT$"

@@ -1,8 +1,8 @@
-﻿l_english:
+﻿l_spanish:
 
 je_cnm_pm_manager: "OGAS $concept_production_method$"
 cnm_pm_manager_status_desc: "$cnm_pm_manager_status_desc_pm_manage_frequency$"
-cnm_pm_manager_status_desc_pm_manage_frequency: "$CHANGE$ frequency:[AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)0'), 'none')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)1'), 'weekly')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)2'), 'monthly')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)3'), 'yearly')][Scope.GetCountry.MakeScope.Var('cnm_pm_manage_amount').GetValue] time"
+cnm_pm_manager_status_desc_pm_manage_frequency: "$CHANGE$ frecuencia:[AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)0'), 'ninguno')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)1'), 'semanal')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)2'), 'mensual')][AddTextIf(EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_pm_manage_frequency').GetValue,'(CFixedPoint)3'), 'anual')][Scope.GetCountry.MakeScope.Var('cnm_pm_manage_amount').GetValue] veces"
 
 
 pm_manage_amount_add: "+1 $CHANGE$ $AMOUNT$"
@@ -10,11 +10,11 @@ pm_manage_amount_sub: "-1 $CHANGE$ $AMOUNT$"
 pm_manage_amount_add_desc: "$pm_manage_amount_add$"
 pm_manage_amount_sub_desc: "$pm_manage_amount_sub$"
 active_workforce_employment_pm_manager: "[SelectLocalization( EqualTo_CFixedPoint(Scope.GetCountry.MakeScope.Var('cnm_workforce_employment_pm_manager').GetValue,'(CFixedPoint)0'), '@simple_box!', '@green_checkmark_box!')]$CHANGE$ $concept_workforce$"
-active_workforce_employment_pm_manager_desc: "When $concept_workforce$ < 5000, $buildings_upgrade$ $concept_production_method$ $INCREASE$ $concept_workforce$, when $concept_unemployment$ > 10% downgrade $concept_production_method$."
-pm_manage_frequency_switch: "Switch $CHANGE$ frequency"
-pm_manage_frequency_switch_desc: "$CHANGE$ frequency is: week/month/year"
+active_workforce_employment_pm_manager_desc: "Cuando $concept_workforce$ < 5000, $buildings_upgrade$ el $concept_production_method$ $INCREASE$ $concept_workforce$; cuando $concept_unemployment$ > 10% se reduce el $concept_production_method$."
+pm_manage_frequency_switch: "Cambiar la frecuencia de $CHANGE$"
+pm_manage_frequency_switch_desc: "La frecuencia de $CHANGE$ es: semana/mes/año"
 
 reset_pm_manager: "$OPTION_DEFAULT$"
 reset_pm_manager_desc: "$OPTION_DEFAULT$"
 
-je_cnm_pm_manager_reason: "You can set the function of OGAS adjust $concept_production_method$ here. The switching of each PM is controlled by a separate button."
+je_cnm_pm_manager_reason: "Aquí puedes configurar la función de OGAS para ajustar el $concept_production_method$. El cambio de cada PM se controla mediante un botón independiente."
